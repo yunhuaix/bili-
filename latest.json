@@ -1,21 +1,22 @@
 {
-  "version": "1.7.15",
+  "version": "1.7.16",
   "published_at": "2026-12-03",
-  "notes": "BiliFetch 1.7.15：检查更新首源超时放宽到 15 秒，GitHub raw 失败自动切换 jsDelivr 备用源；不再直接显示 This operation was aborted，改为中文网络提示；更新包暂停/续传和 SHA-256 校验保持不变。",
+  "notes": "BiliFetch 1.7.16：更新卡片补上完整包/补丁包选择；覆盖更新改用 WScript 启动脚本，修复退出后不重启、app.asar 不替换、版本号不更新。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.15/BiliFetch-v1.7.15-win64.zip",
-      "size": 203929883,
-      "sha256": "9bbfaf6bc2ae4cc6cd3b4503a8d6a3eb1724a05f089e81d8735359bde825a6cc"
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.16/BiliFetch-v1.7.16-win64.zip",
+      "size": 203936111,
+      "sha256": "d594e66b04fd0c6b19961046becc61da4995cda3c150d765ca5d13c688f23a73"
     },
     "patch": {
       "from": [
         "1.7.13",
-        "1.7.14"
+        "1.7.14",
+        "1.7.15"
       ],
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.15/BiliFetch-v1.7.15-patch.zip",
-      "size": 509066,
-      "sha256": "44bdb92fe47bb26dd315ac42b05f15147b558398257805b554fc43ec138e3b5e"
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.16/BiliFetch-v1.7.16-patch.zip",
+      "size": 500974,
+      "sha256": "8f21a6474fb277f4959027e37c35f849a0bfc281063b24f0c44e9fd376544ce6"
     }
   }
 }
