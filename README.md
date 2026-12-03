@@ -52,6 +52,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 - **下载与队列边界修复。** 1.8.2 起，旧临时文件只清带 B 站 id 且超过 6 小时的文件；抖音直链校验 Content-Length，双流失败先取消再清临时目录；队列满返回明确错误；设置目录先验证再落盘；更新启动标记清理失败直接取消更新。
 - **更新链路与启动加固。** 1.8.3 起，补丁包带外部文档；更新资产增加镜像并在直连失败时切换；启动初始化失败仍出窗口并提示；`latest.json` 增加独立 Ed25519 签名；更新日志页说明动态生成。
 - **文档、画质与清理收尾。** 1.8.4 起，说明书卸载段与版本同步；配置 `version` 跟随应用版本；画质选择持久化；清理已完成不再动 error 任务并保留 `.keep`；旧 Cookie 迁移移除硬编码开发机路径。
+- **1.8.5 自检补漏。** 卸载成功/失败都补最终反馈；备份补上 Chromium `Local State`；临时 Cookie 清扫不再误删活跃实例并立即清理崩溃残留；抖音 206 分段流增加完整性校验。
 - **登录态不裸奔。** Cookie 使用 Windows DPAPI（Electron `safeStorage`）加密，不启动本地 HTTP 端口，临时 Cookie 用完即删。
 
 ## 不只是下载框
@@ -76,7 +77,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 
 **系统要求：** Windows 10 / 11 64 位。不需要单独安装 ffmpeg，也不需要管理员权限。
 
-1. 打开 [Releases](https://github.com/yunhuaix/bili-/releases/latest)，下载 `BiliFetch-v1.8.4-win64.zip`。
+1. 打开 [Releases](https://github.com/yunhuaix/bili-/releases/latest)，下载 `BiliFetch-v1.8.5-win64.zip`。
 2. 解压到一个**可写目录**，例如 `D:\BiliFetch`。不要把 `BiliFetch.exe` 单独拖出来，`resources` 文件夹必须和它放在同一层。
 3. 双击 `BiliFetch.exe` 启动。首次运行如果 Windows SmartScreen 提示未知发布者，确认文件来源后选择“更多信息 → 仍要运行”。
 
@@ -117,10 +118,11 @@ npm run pack:win
 **升级提示**
 
 - **1.8.3 → 1.8.4：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
+- **1.8.4 → 1.8.5：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
 - **1.8.2 → 1.8.3：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
 - **1.8.1 → 1.8.2：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
 - **1.8.0 → 1.8.1：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
-- **1.7.17 及更早：** 建议下载 `BiliFetch-v1.8.4-win64.zip` 完整包手动覆盖一次；1.7.14 / 1.7.15 的旧更新器存在启动缺陷，尤其不要依赖旧版自动更新。
+- **1.7.17 及更早：** 建议下载 `BiliFetch-v1.8.5-win64.zip` 完整包手动覆盖一次；1.7.14 / 1.7.15 的旧更新器存在启动缺陷，尤其不要依赖旧版自动更新。
 - **1.7.13 及更早：** 使用完整包。1.7.12 第一次进入自动覆盖版本前，仍需手动替换一次 `resources/app.asar`。
 
 ## 安全与隐私
@@ -199,4 +201,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · Secure Edition · v1.8.4</sub></p>
+<p align="center"><sub>BiliFetch · Secure Edition · v1.8.5</sub></p>
