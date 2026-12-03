@@ -1,20 +1,20 @@
 {
-  "version": "1.7.13",
+  "version": "1.7.14",
   "published_at": "2026-12-03",
-  "notes": "BiliFetch 1.7.13：支持一键覆盖更新并自动重启；更新成功后自动删除旧版更新包，失败保留。1.7.12 可用补丁升级。",
+  "notes": "BiliFetch 1.7.14：软件更新包下载支持暂停/继续与 HTTP Range 断点续传；关闭后重新打开也能从已下载分片继续；完整下载后仍校验 SHA-256。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.13/BiliFetch-v1.7.13-win64.zip",
-      "sha256": "fe2571177282ad895987ea0ac54a230c111e80e992448de4f5dfbf23c227f870",
-      "size": 203927612
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.14/BiliFetch-v1.7.14-win64.zip",
+      "sha256": "9bf9f67a52142b888eefd7379a0c369a5ceb4b5ec7fd0e4a66498bece8b1acf1",
+      "size": 204732049
     },
     "patch": {
       "from": [
-        "1.7.12"
+        "1.7.13"
       ],
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.13/BiliFetch-v1.7.13-patch.zip",
-      "sha256": "640d3dcf590917fd80f7f6849c5aec3d1e93f8291c226a398f5de1df26be87ca",
-      "size": 503641
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.14/BiliFetch-v1.7.14-patch.zip",
+      "sha256": "13f9d1cc24a9bb9ea51b434856730936347826b4cffd4f069ada85278b6332e9",
+      "size": 511127
     }
   }
 }
