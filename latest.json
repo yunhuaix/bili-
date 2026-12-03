@@ -1,18 +1,20 @@
 {
-  "version": "1.7.12",
+  "version": "1.7.13",
   "published_at": "2026-12-03",
-  "notes": "BiliFetch 1.7.12：修正 B 站画质容量预估虚高。预估现在跟随实际下载编码（AV1 > VP9 > HEVC > H.264），720P 不再出现预计约 800 MB、实际约 200 MB 的偏差。1.7.11 可用补丁升级。",
+  "notes": "BiliFetch 1.7.13：支持一键覆盖更新并自动重启；更新成功后自动删除旧版更新包，失败保留。1.7.12 可用补丁升级。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.12/BiliFetch-v1.7.12-win64.zip",
-      "sha256": "8803f8992770e086cd246f31ece81d9f0fb218b9707e364462eb9e6b23fefb27",
-      "size": 204723224
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.13/BiliFetch-v1.7.13-win64.zip",
+      "sha256": "fe2571177282ad895987ea0ac54a230c111e80e992448de4f5dfbf23c227f870",
+      "size": 203927612
     },
     "patch": {
-      "from": ["1.7.11"],
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.12/BiliFetch-v1.7.12-patch.zip",
-      "sha256": "ba03e1cd2f94f9218f22b5846205b88ff024b997c132f9b6d3ca1c9610a06f63",
-      "size": 490479
+      "from": [
+        "1.7.12"
+      ],
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.13/BiliFetch-v1.7.13-patch.zip",
+      "sha256": "640d3dcf590917fd80f7f6849c5aec3d1e93f8291c226a398f5de1df26be87ca",
+      "size": 503641
     }
   }
 }
