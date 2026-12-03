@@ -1,18 +1,18 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "published_at": "2026-12-03",
-  "notes": "BiliFetch 1.8.1：卸载反馈与安全加固。卸载结束弹窗显示最终结果；备份增加抖音 Chromium 分区并说明 zip 未加密；提权 helper 先校验 SHA-256 再在内存执行；临时 Cookie 增加启动清扫；TLS 证书错误必须确认后才允许本次降级。",
+  "notes": "BiliFetch 1.8.2：下载与队列边界修复。旧临时文件只清带 B 站 id 且超过 6 小时的文件；抖音直链校验 Content-Length，双流失败先取消再清临时目录；队列满明确拒绝；设置目录先验证再落盘；更新启动标记清理失败直接取消更新。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.1/BiliFetch-v1.8.1-win64.zip",
-      "size": 204755832,
-      "sha256": "64e960cac4bebb7211711c984cfaa7e6abd160619bc004caaad0deed5c5cb0e4"
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.2/BiliFetch-v1.8.2-win64.zip",
+      "size": 204758994,
+      "sha256": "6ead0f1e19d880cd7835d927b427191042aa28714902bb49fd0fb3bff7c47efb"
     },
     "patch": {
-      "from": ["1.8.0"],
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.1/BiliFetch-v1.8.1-patch.zip",
-      "size": 517943,
-      "sha256": "4a9deead50f8740b35d0d83fae9313b89cddb3a936bfe6208cff4d34f4356ef4"
+      "from": ["1.8.1"],
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.2/BiliFetch-v1.8.2-patch.zip",
+      "size": 520530,
+      "sha256": "f69fc8021278d9c11e656a870f71cbfa22651c3518f8f4c7b327984a69aed072"
     }
   }
 }
