@@ -1,18 +1,18 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "published_at": "2026-12-03",
-  "notes": "BiliFetch 1.8.0：卸载可靠性修复。修复 app.asar.bak 残留导致程序目录无法删除；备份失败不再继续删数据并如实提示；下载目录位于数据目录时保留视频；重复卸载被锁；管理员凭据按原用户 SID/HKU 清理；启动等待放宽到 45 秒并增加 go 握手，不再误报已取消。",
+  "notes": "BiliFetch 1.8.1：卸载反馈与安全加固。卸载结束弹窗显示最终结果；备份增加抖音 Chromium 分区并说明 zip 未加密；提权 helper 先校验 SHA-256 再在内存执行；临时 Cookie 增加启动清扫；TLS 证书错误必须确认后才允许本次降级。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.0/BiliFetch-v1.8.0-win64.zip",
-      "size": 204751807,
-      "sha256": "ea0cbf5099f387b221735c6fb3119ad3ebc6d8e74dad0b81359f8f0c6779d621"
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.1/BiliFetch-v1.8.1-win64.zip",
+      "size": 204755832,
+      "sha256": "64e960cac4bebb7211711c984cfaa7e6abd160619bc004caaad0deed5c5cb0e4"
     },
     "patch": {
-      "from": ["1.7.17"],
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.0/BiliFetch-v1.8.0-patch.zip",
-      "size": 514871,
-      "sha256": "89f90164515d050667138ff45dd0c209bb8d9174bf95d4fbcbd12d4a95ee4807"
+      "from": ["1.8.0"],
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.1/BiliFetch-v1.8.1-patch.zip",
+      "size": 517943,
+      "sha256": "4a9deead50f8740b35d0d83fae9313b89cddb3a936bfe6208cff4d34f4356ef4"
     }
   }
 }
