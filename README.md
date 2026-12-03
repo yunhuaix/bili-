@@ -44,6 +44,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 - **合集一次加入队列。** 支持视频 / 合集解析，队列并发 1–4 个任务，可暂停、继续、取消、打开所在位置。
 - **下载完自动合并。** 随包附带 `yt-dlp` 和 `ffmpeg`，音视频流在本地合并；mp4 不兼容时自动改存 MKV，不把已经下完的流白白丢掉。
 - **更新包也能续传。** 1.7.14 起，软件更新下载支持暂停 / 继续；关闭后重新打开，会从已下载分片继续。
+- **更新检查有备用源。** 1.7.15 起，GitHub raw 超时或不可用会自动切换 jsDelivr；两个源都失败时才显示中文提示，不再直接弹 `This operation was aborted`。
 - **登录态不裸奔。** Cookie 使用 Windows DPAPI（Electron `safeStorage`）加密，不启动本地 HTTP 端口，临时 Cookie 用完即删。
 
 ## 不只是下载框
@@ -68,7 +69,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 
 **系统要求：** Windows 10 / 11 64 位。不需要单独安装 ffmpeg，也不需要管理员权限。
 
-1. 打开 [Releases](https://github.com/yunhuaix/bili-/releases/latest)，下载 `BiliFetch-v1.7.14-win64.zip`。
+1. 打开 [Releases](https://github.com/yunhuaix/bili-/releases/latest)，下载 `BiliFetch-v1.7.15-win64.zip`。
 2. 解压到一个**可写目录**，例如 `D:\BiliFetch`。不要把 `BiliFetch.exe` 单独拖出来，`resources` 文件夹必须和它放在同一层。
 3. 双击 `BiliFetch.exe` 启动。首次运行如果 Windows SmartScreen 提示未知发布者，确认文件来源后选择“更多信息 → 仍要运行”。
 
@@ -97,10 +98,11 @@ npm run pack:win
 - 当前版本在补丁支持列表里时，优先下载约 **0.5 MB** 的补丁包；否则下载约 **195 MB** 的完整包。
 - 下载完成后可直接“覆盖更新并重启”。更新脚本会等主进程退出后替换文件，成功则自动删除旧更新包，失败则保留包并重启旧版本。
 - 1.7.14 起支持更新包暂停 / 继续和 HTTP Range 断点续传；下载完成后仍会重新计算 SHA-256，校验失败不会把损坏的包交给覆盖流程。
+- 1.7.15 起检查更新使用双源：GitHub raw 最多等 15 秒，失败后自动尝试 jsDelivr 备用源（最多 5 秒）；两个源都失败才返回中文错误，具体原因写入主进程日志。
 
 **升级提示**
 
-- **1.7.13 → 1.7.14：** 使用补丁包即可。1.7.13 的旧更新器还没有暂停功能，所以这一次约 0.5 MB 的补丁下载不能暂停；装到 1.7.14 后，后续版本才能使用暂停 / 续传。
+- **1.7.14 / 1.7.13 → 1.7.15：** 优先使用补丁包；1.7.13 的旧更新器在下载这次约 0.5 MB 补丁时还没有暂停按钮，属于正常现象，安装后即可使用。
 - **1.7.12 及更早：** 使用完整包。1.7.12 第一次进入自动覆盖版本前，仍需手动替换一次 `resources/app.asar`。
 
 ## 安全与隐私
@@ -179,4 +181,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · Secure Edition · v1.7.14</sub></p>
+<p align="center"><sub>BiliFetch · Secure Edition · v1.7.15</sub></p>
