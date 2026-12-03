@@ -1,29 +1,29 @@
 {
-  "version": "1.8.3",
+  "version": "1.8.4",
   "published_at": "2026-12-03",
-  "notes": "BiliFetch 1.8.3：更新链路与启动加固。补丁包带 README/使用说明；更新资产增加镜像并在直连失败时切换；whenReady 初始化失败仍出窗口并提示；latest.json 增加独立 Ed25519 签名；更新日志页说明动态生成。",
+  "notes": "BiliFetch 1.8.4：文档、画质与清理收尾。说明书卸载段与版本同步；配置 version 跟随应用版本；画质选择持久化；清理已完成不再处理 error 任务且保留 .keep；旧 Cookie 迁移移除硬编码开发机路径。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.3/BiliFetch-v1.8.3-win64.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.4/BiliFetch-v1.8.4-win64.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.3/BiliFetch-v1.8.3-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.3/BiliFetch-v1.8.3-win64.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.4/BiliFetch-v1.8.4-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.4/BiliFetch-v1.8.4-win64.zip"
       ],
-      "size": 204761607,
-      "sha256": "43f1ce612c2e6703aa9f261befd3b9ac8009b83bbfdfefefbc2e1b9a6a0938a4"
+      "size": 204763116,
+      "sha256": "2d1607efb484bf39793258f1881c94f960898de4e83a383afb437ed6e445a12a"
     },
     "patch": {
       "from": [
-        "1.8.2"
+        "1.8.3"
       ],
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.3/BiliFetch-v1.8.3-patch.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.4/BiliFetch-v1.8.4-patch.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.3/BiliFetch-v1.8.3-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.3/BiliFetch-v1.8.3-patch.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.4/BiliFetch-v1.8.4-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.4/BiliFetch-v1.8.4-patch.zip"
       ],
-      "size": 534926,
-      "sha256": "ecdc06654563ed09141998871b6c6f85c816fd9259a81158107fe784e9f5f8b0"
+      "size": 536189,
+      "sha256": "7e0a2f374338b87f0ef4000867579bfec69c940a9cc941ca46809ebc5282ed35"
     }
   },
-  "signature": "lIJy05kzw2g54uWGGtm1bTHUFsdmaNxkV29i8dmenBYuqa99jqyv0OBgXDx013JBehm6bsPL2mBzXO06dU89DA=="
+  "signature": "KvmW2iNy5yGd6f7eftvTIy57qqvpIIo91donQ8mh6lKMz4HGBpml4gMLRoaBgWgNN7MkVdRxskWpUYC2So8VBQ=="
 }
