@@ -1,22 +1,20 @@
 {
-  "version": "1.7.16",
+  "version": "1.7.17",
   "published_at": "2026-12-03",
-  "notes": "BiliFetch 1.7.16：更新卡片补上完整包/补丁包选择；覆盖更新改用 WScript 启动脚本，修复退出后不重启、app.asar 不替换、版本号不更新。",
+  "notes": "BiliFetch 1.7.17：设置页新增“卸载 BiliFetch”，可备份设置与登录态到桌面，卸载时清理程序、数据目录、开机自启、卸载登记和快捷方式，不删除已下载视频。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.16/BiliFetch-v1.7.16-win64.zip",
-      "size": 203936111,
-      "sha256": "d594e66b04fd0c6b19961046becc61da4995cda3c150d765ca5d13c688f23a73"
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.17/BiliFetch-v1.7.17-win64.zip",
+      "size": 204747768,
+      "sha256": "a21e43e60a09c6b138e75b486eebc49fae13647302f73955a2702e40b19c84fe"
     },
     "patch": {
       "from": [
-        "1.7.13",
-        "1.7.14",
-        "1.7.15"
+        "1.7.16"
       ],
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.16/BiliFetch-v1.7.16-patch.zip",
-      "size": 500974,
-      "sha256": "8f21a6474fb277f4959027e37c35f849a0bfc281063b24f0c44e9fd376544ce6"
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.17/BiliFetch-v1.7.17-patch.zip",
+      "size": 511244,
+      "sha256": "6d4369875762f0ad0364a26825fe570d1c305508ae39b203af6edc82d53b9bb8"
     }
   }
 }
