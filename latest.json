@@ -1,20 +1,18 @@
 {
-  "version": "1.7.17",
+  "version": "1.8.1",
   "published_at": "2026-12-03",
-  "notes": "BiliFetch 1.7.17：设置页新增“卸载 BiliFetch”，可备份设置与登录态到桌面，卸载时清理程序、数据目录、开机自启、卸载登记和快捷方式，不删除已下载视频。",
+  "notes": "BiliFetch 1.8.1：卸载可靠性修复。修复 app.asar.bak 残留导致程序目录无法删除；备份失败不再继续删数据并如实提示；下载目录位于数据目录时保留视频；重复卸载被锁；管理员凭据按原用户 SID/HKU 清理；启动等待放宽到 45 秒并增加 go 握手，不再误报已取消。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.17/BiliFetch-v1.7.17-win64.zip",
-      "size": 204747768,
-      "sha256": "a21e43e60a09c6b138e75b486eebc49fae13647302f73955a2702e40b19c84fe"
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.1/BiliFetch-v1.8.1-win64.zip",
+      "size": 204751800,
+      "sha256": "c09fed182707e49d4c593af656e7b76ca3112c02f69b37164087fda8730b072c"
     },
     "patch": {
-      "from": [
-        "1.7.16"
-      ],
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.17/BiliFetch-v1.7.17-patch.zip",
-      "size": 511244,
-      "sha256": "6d4369875762f0ad0364a26825fe570d1c305508ae39b203af6edc82d53b9bb8"
+      "from": ["1.7.17"],
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.1/BiliFetch-v1.8.1-patch.zip",
+      "size": 514864,
+      "sha256": "5548d7a781268307c0c7eb5765cbb605a8cadfa241fbfd412eb73ceb2c626184"
     }
   }
 }
