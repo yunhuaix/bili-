@@ -1,2 +1,182 @@
-# bili-
-一款支持哔哩哔哩、抖音、油管的三合一视频下载神器，让你一站式搞定全网优质内容。✨ 核心亮点  三网通用：完美支持B站、抖音、YouTube，无需切换多个软件。  纯净无水印：一键提取抖音等平台的高清无水印视频，素材收集更省心。  高清画质：支持B站高清番剧/课程，以及油管 4K/8K 超清视频下载。  批量操作：复制链接即可极速解析，支持批量下载与断点续传。  格式转换：支持多种视频格式，还能一键提取 MP3 音频。  告别繁琐，只需复制链接，全网精彩一键离线保存！
+<div align="center">
+
+<img src="docs/icon.png" width="96" alt="BiliFetch" />
+
+<h1>BiliFetch</h1>
+
+<p><strong>把视频，干净地留在本地。</strong></p>
+
+<p>Windows 桌面视频下载器 · 哔哩哔哩 / 抖音 / YouTube</p>
+
+<p>
+  <a href="https://github.com/yunhuaix/bili-/releases/latest"><img src="https://img.shields.io/github/v/release/yunhuaix/bili-?style=flat-square&color=2ea043&label=release" alt="Release" /></a>
+  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square" alt="Windows 10 / 11" />
+  <img src="https://img.shields.io/badge/Electron-45-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron 45" />
+  <img src="https://img.shields.io/badge/yt--dlp-2026.11.23-FF6B6B?style=flat-square" alt="yt-dlp" />
+  <img src="https://img.shields.io/badge/license-MIT-97CA00?style=flat-square" alt="MIT License" />
+</p>
+
+<p>
+  <a href="https://github.com/yunhuaix/bili-/releases/latest"><strong>下载最新版</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/yunhuaix/bili-/releases">版本历史</a>
+  &nbsp;·&nbsp;
+  <a href="#快速开始">快速开始</a>
+  &nbsp;·&nbsp;
+  <a href="#常见问题">常见问题</a>
+</p>
+
+</div>
+
+---
+
+BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频和可用画质，选好保存规格，下载完成后由本地 `ffmpeg` 自动合并成可播放文件。全程在桌面窗口里完成，不跳浏览器，不依赖网页端，也不上传登录态。
+
+![BiliFetch 工作台](docs/home.png)
+
+<p align="center"><sub>工作台：粘贴链接、选择画质、管理下载队列</sub></p>
+
+## 为什么用 BiliFetch
+
+- **一个入口，三个平台。** 哔哩哔哩、抖音、YouTube 链接直接粘贴解析，不用在几个下载器之间来回切换。
+- **B 站双模式。** 账号模式使用本机加密登录态，可解析账号权限内的 4K；PiliPala 免登录模式不读取 B 站 Cookie，最高 1080P。
+- **画质和格式都能选。** 最佳画质、2160P、1440P、1080P、720P、仅音频 MP3；解析结果里会显示预计大小。
+- **合集一次加入队列。** 支持视频 / 合集解析，队列并发 1–4 个任务，可暂停、继续、取消、打开所在位置。
+- **下载完自动合并。** 随包附带 `yt-dlp` 和 `ffmpeg`，音视频流在本地合并；mp4 不兼容时自动改存 MKV，不把已经下完的流白白丢掉。
+- **更新包也能续传。** 1.7.14 起，软件更新下载支持暂停 / 继续；关闭后重新打开，会从已下载分片继续。
+- **登录态不裸奔。** Cookie 使用 Windows DPAPI（Electron `safeStorage`）加密，不启动本地 HTTP 端口，临时 Cookie 用完即删。
+
+## 不只是下载框
+
+下载目录、并发数、文件命名、B 站解析模式、抖音登录、安全选项和软件更新都在设置页里；常用操作不用翻配置文件。
+
+![BiliFetch 设置页](docs/settings.png)
+
+<p align="center"><sub>设置：下载行为、B 站双模式、抖音账号、安全与数据、软件更新</sub></p>
+
+## 支持平台
+
+| 平台 | 登录方式 | 可用画质 | 说明 |
+| --- | --- | --- | --- |
+| 哔哩哔哩 | 扫码登录 / 免登录 | 账号模式最高 4K；免登录最高 1080P；支持 MP3 | 4K 取决于账号权限和源视频本身；支持合集 |
+| 抖音 | 内置扫码登录 | 未登录最高 720P；登录后读取页面开放的清晰度 | 内置隐藏窗口解析，不读取 Edge / Chrome Cookie |
+| YouTube | 不需要登录 | 源站可用的最高画质，最高 4K；支持 MP3 | 由 `yt-dlp` 解析，部分视频需要代理网络 |
+
+> 画质最终由源站、账号权限和视频本身决定。软件只展示实际解析到的清晰度，不会把低清视频“放大”成 4K。
+
+## 快速开始
+
+**系统要求：** Windows 10 / 11 64 位。不需要单独安装 ffmpeg，也不需要管理员权限。
+
+1. 打开 [Releases](https://github.com/yunhuaix/bili-/releases/latest)，下载 `BiliFetch-v1.7.14-win64.zip`。
+2. 解压到一个**可写目录**，例如 `D:\BiliFetch`。不要把 `BiliFetch.exe` 单独拖出来，`resources` 文件夹必须和它放在同一层。
+3. 双击 `BiliFetch.exe` 启动。首次运行如果 Windows SmartScreen 提示未知发布者，确认文件来源后选择“更多信息 → 仍要运行”。
+
+> 建议不要解压到 `C:\Program Files`。覆盖更新需要写入安装目录；受保护目录会触发提示，只能改用手动解压。
+
+从源码运行：
+
+```bash
+npm install
+npm start
+```
+
+构建 Windows 便携版：
+
+```bash
+npm install
+npm run pack:win
+```
+
+产物在 `release/BiliFetch-win32-x64/`，`bin/yt-dlp.exe` 和 `bin/ffmpeg.exe` 会作为 `resources/bin` 随包附带。
+
+## 软件更新
+
+设置页“软件更新”会读取仓库里的 `latest.json`：
+
+- 当前版本在补丁支持列表里时，优先下载约 **0.5 MB** 的补丁包；否则下载约 **195 MB** 的完整包。
+- 下载完成后可直接“覆盖更新并重启”。更新脚本会等主进程退出后替换文件，成功则自动删除旧更新包，失败则保留包并重启旧版本。
+- 1.7.14 起支持更新包暂停 / 继续和 HTTP Range 断点续传；下载完成后仍会重新计算 SHA-256，校验失败不会把损坏的包交给覆盖流程。
+
+**升级提示**
+
+- **1.7.13 → 1.7.14：** 使用补丁包即可。1.7.13 的旧更新器还没有暂停功能，所以这一次约 0.5 MB 的补丁下载不能暂停；装到 1.7.14 后，后续版本才能使用暂停 / 续传。
+- **1.7.12 及更早：** 使用完整包。1.7.12 第一次进入自动覆盖版本前，仍需手动替换一次 `resources/app.asar`。
+
+## 安全与隐私
+
+- 登录态不再以明文 `cookies.txt` 放在软件目录，而是加密存到 `%LOCALAPPDATA%\BiliFetch\secrets\cookies.dat`。
+- 界面与后端通过 Electron IPC 通信，不启动本地 HTTP 端口，避免其他程序访问 `127.0.0.1` 接口。
+- 传给 `yt-dlp` 的 Cookie 只写临时目录，任务结束立即删除；日志和错误信息会过滤 `SESSDATA`、`bili_jct`、`ttwid` 等敏感字段。
+- 抖音使用内置隐藏页面解析，不读取 Edge / Chrome Cookie，也不打开可见浏览器窗口。
+- 下载文件只保存在本机，不经过中转服务器。
+
+`safeStorage` / DPAPI 能防止复制 `cookies.dat` 后直接复用登录态，也能避免误传明文 Cookie；它不能防止同一 Windows 用户权限下的恶意程序读取内存。公共电脑建议开启“退出程序时清除 B 站登录态”，并且只在自己的电脑上扫码。
+
+## 数据位置与卸载
+
+| 内容 | 位置 |
+| --- | --- |
+| 配置与登录态 | `%LOCALAPPDATA%\BiliFetch` |
+| 加密 Cookie | `%LOCALAPPDATA%\BiliFetch\secrets\cookies.dat` |
+| 默认下载目录 | `%USERPROFILE%\Downloads\Bili下载`（可在设置中修改） |
+
+BiliFetch 是绿色版，没有安装器和系统服务。退出软件后删除整个 `%LOCALAPPDATA%\BiliFetch` 目录即可完成数据清理；已经下载的视频不会被删除。
+
+## 项目结构
+
+```text
+src/main.js          Electron 主进程、窗口、IPC
+src/preload.js       受限 bridge
+src/store.js         配置、加密 Cookie 存储、迁移
+src/bili.js          B 站二维码登录与账号状态
+src/ytdlp.js         yt-dlp 解析、下载、进度
+src/downloader.js    队列与并发
+src/updater.js       更新检查、补丁下载、断点续传
+ui/                  界面
+bin/                 Windows 版 yt-dlp / ffmpeg
+assets/              图标
+test/                后端与更新下载测试
+```
+
+## 技术栈
+
+- Electron 45
+- 原生 Node.js 后端，无 Express、无本地 HTTP 服务
+- yt-dlp 2026.11.23（Windows 版）
+- ffmpeg 4.1（Windows 版）
+- qrcode
+
+## 常见问题
+
+<details>
+<summary><strong>为什么 B 站只有 1080P，没有 4K？</strong></summary>
+
+4K 需要同时满足：源视频本身有 4K 流、当前账号有对应权限（通常是大会员），并且使用的是“账号模式”。免登录模式只读取公开清晰度，最高 1080P。
+</details>
+
+<details>
+<summary><strong>抖音第一次解析为什么要等几秒？</strong></summary>
+
+抖音解析会在后台打开一个隐藏页面，读取页面自身的播放流，首次加载约 3–10 秒属于正常。它不会读取 Edge / Chrome Cookie，也不需要关闭浏览器。
+</details>
+
+<details>
+<summary><strong>下载完成后为什么是 MKV？</strong></summary>
+
+部分视频是 H.264 视频 + Opus 音频，直接封装进 MP4 会失败。BiliFetch 会优先 mp4，编码不兼容时自动改用 MKV；已经下载的音视频不会因为容器问题被丢掉。
+</details>
+
+<details>
+<summary><strong>更新下载到一半关了软件，进度还在吗？</strong></summary>
+
+1.7.14 及之后会把未完成分片和 `.part.json` 保留在更新目录。重新打开软件，再点“下载更新”或“继续下载”即可从断点续传；如果远端文件已经变化，会自动丢弃旧分片并重新下载。
+</details>
+
+## 免责声明
+
+BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已获授权的素材，或平台允许离线保存的内容。请遵守所在地区法律和各平台服务条款，不要将下载内容用于侵权传播或商业盗用。
+
+---
+
+<p align="center"><sub>BiliFetch · Secure Edition · v1.7.14</sub></p>
