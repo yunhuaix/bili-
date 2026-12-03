@@ -9,8 +9,8 @@
         "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-win64.zip",
         "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-win64.zip"
       ],
-      "size": 204765513,
-      "sha256": "9ebc3763fcf34a8cc5408fc4da02fa9c62517d48c4c8a1882cab9664d88bb08c"
+      "size": 204765509,
+      "sha256": "c7b251e77ab23ee4f877f0df2ba3ee68f8e39c71c5959a2adb9afd94855b5624"
     },
     "patch": {
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-patch.zip",
@@ -18,12 +18,12 @@
         "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-patch.zip",
         "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-patch.zip"
       ],
-      "size": 538287,
-      "sha256": "d9dc803cce619634b0199f0894bd4cf7a921d3c7af90dcedac4fd682d4d39ade",
+      "size": 538282,
+      "sha256": "a4147cb9efa0b7cd995dcee3a90aa9a4b5d642cea97c4750d38985f859c1eebd",
       "from": [
         "1.8.4"
       ]
     }
   },
-  "signature": "9SpO2vlo5TkP4phtSDLV6ZtgUq2dITzMa831VWByGFxL7Lc2BGi1MiWuSlEkZfNPFzzNWYvBwnroQ7BqgZWPDw=="
+  "signature": "fButGQOigpLZ95kh+MO+RB5ZnB8NW/P1lYi92GfFuyPEMT27FyiN2wFtP7vg/s4UGSo4+iwe7gViG4PxBFWMCg=="
 }
