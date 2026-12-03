@@ -1,1 +1,18 @@
-{}
+{
+  "version": "1.7.11",
+  "published_at": "2026-12-03",
+  "notes": "BiliFetch 1.7.11：设置页新增“软件更新”，可检查版本、下载补丁或完整包，并进行 SHA-256 校验。1.7.9/1.7.10 可用补丁升级。",
+  "files": {
+    "win64": {
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.11/BiliFetch-v1.7.11-win64.zip",
+      "sha256": "426e7d52b04b38e6e7ced49dfe57b58d8d99e3db37b00a8a10f2e7bc413c64e8",
+      "size": 204721594
+    },
+    "patch": {
+      "from": ["1.7.9", "1.7.10"],
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.7.11/BiliFetch-v1.7.11-patch.zip",
+      "sha256": "0ecdbbe347be0d7edfdf2b16d9e2d53cf8fc8331699a1db870396607f67a0e36",
+      "size": 489442
+    }
+  }
+}
