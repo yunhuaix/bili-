@@ -1,29 +1,30 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.9.0：更新下载失败但未完成文件仍在时，按钮显示“继续下载（断点续传）”，复用 .part 断点；安装包变化时才自动重新下载。版本号规则改为每 10 次小更新进一位次版本，大功能可提前进位。",
+  "notes": "BiliFetch 1.9.1：设置 → 关于新增“桌面快捷方式 · 创建 / 更新”，拒绝过首次提示或删掉快捷方式后仍可随时补建；已有同名快捷方式会更新为当前 BiliFetch.exe。顺带修复设置页侧栏和关于卡残留显示 v1.8.10 的版本号。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-win64.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.9.1/BiliFetch-v1.9.1-win64.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-win64.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.1/BiliFetch-v1.9.1-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.1/BiliFetch-v1.9.1-win64.zip"
       ],
-      "size": 204841949,
-      "sha256": "d4b9f0a7342a732a7bcec9cea84f30f2002cd5844fe5387b1ed6e5623456f875"
+      "size": 204843644,
+      "sha256": "c53d99299eebd58e34f1ef5a6c12f5e3beb23bafa234af65b64b1917df6352d8"
     },
     "patch": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-patch.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.9.1/BiliFetch-v1.9.1-patch.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-patch.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.1/BiliFetch-v1.9.1-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.1/BiliFetch-v1.9.1-patch.zip"
       ],
       "from": [
-        "1.8.10"
+        "1.8.10",
+        "1.9.0"
       ],
-      "size": 582671,
-      "sha256": "30129e316a9348406e27e8ad62531b301aa2af3eb25a0e29f56b7be3309d623c"
+      "size": 584090,
+      "sha256": "345baf5865251f75b1ef29354bc8cd0ae288fccaedafc39edd79603b8ba9d91c"
     }
   },
-  "signature": "iYiFeSsnXCC0IFg3RmXhij6y6Vq8QtOmOu/5T1QMiTxi3tbZVtdOMFMzMcudSZvNfmPOr0fBjcwYNu3R0YmlCQ=="
+  "signature": "bj5xLUbdy5pPWOVllHlDOHpO/JH7PaEfBTt4qv64JhDLJkC4KBR4JeTpuhsEoPqs9SJOQxT4J1IGT6vzFEizBA=="
 }
