@@ -1,29 +1,29 @@
 {
-  "version": "1.8.5",
+  "version": "1.8.6",
   "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.8.5：自检补漏。卸载 ready 后失败也弹窗；备份补 Chromium Local State；临时 Cookie 清扫跳过活跃实例并立即清理崩溃残留；抖音 206 分段流校验完整范围。",
+  "notes": "BiliFetch 1.8.6：稳定性专项。修复抖音下载取消卡死；yt-dlp/ffmpeg/更新脚本改用进程树终止；合并阶段取消不再误判成功，兜底成片固定写入下载目录；崩溃残留的抖音临时目录可清理；补上更新、卸载和登录态收尾。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-win64.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-win64.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-win64.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-win64.zip"
       ],
-      "size": 204765509,
-      "sha256": "c7b251e77ab23ee4f877f0df2ba3ee68f8e39c71c5959a2adb9afd94855b5624"
+      "size": 204769295,
+      "sha256": "27e8600c9eea29c762a74a32121c68c7f2a3c5689908fa3e683284e2db1bfbcb"
     },
     "patch": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-patch.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-patch.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.5/BiliFetch-v1.8.5-patch.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-patch.zip"
       ],
-      "size": 538282,
-      "sha256": "a4147cb9efa0b7cd995dcee3a90aa9a4b5d642cea97c4750d38985f859c1eebd",
+      "size": 541848,
+      "sha256": "1d953b71f0beaa0101c2a9d583573c2cf9186a805d4ae7ba746c8406a0781b14",
       "from": [
-        "1.8.4"
+        "1.8.5"
       ]
     }
   },
-  "signature": "fButGQOigpLZ95kh+MO+RB5ZnB8NW/P1lYi92GfFuyPEMT27FyiN2wFtP7vg/s4UGSo4+iwe7gViG4PxBFWMCg=="
+  "signature": "uMGSRXFVjPWBvixgCtsWNq6umqSLIV68TlDWIBdqcl2izr5EbyHAd+nOJ5xT5CvZ2Jbdp6QCOMicFDzIrhdQCg=="
 }
