@@ -1,29 +1,29 @@
 {
-  "version": "1.8.9",
+  "version": "1.8.10",
   "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.8.9：修复 B 站账号模式 4K 解析的 http.cookiejar 格式错误。旧登录态里 bilibili.com + TRUE 的无点域名会自动校正，不需要重新扫码；错误框不再回显 SESSDATA 等令牌。1.8.8 可直接用补丁包升级。",
+  "notes": "BiliFetch 1.8.10：复查卸载器的下载目录保护。下载目录在程序目录或 %TEMP%\\bilifetch-* 内时也保留视频；程序目录只删确认属于 BiliFetch 的 Electron 文件，不再递归误删下载内容。账号、设置和下载目录不受影响。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.9/BiliFetch-v1.8.9-win64.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-win64.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.9/BiliFetch-v1.8.9-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.9/BiliFetch-v1.8.9-win64.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-win64.zip"
       ],
-      "size": 204837963,
-      "sha256": "ef69903cbbbd6f23f4bd28892d345c7ebe1f8418f130c461ae134b92b1010254"
+      "size": 204839699,
+      "sha256": "191c2a2880189b929f714cf31c00e64b2f53ad6854611b6ac2082d5dc849584f"
     },
     "patch": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.9/BiliFetch-v1.8.9-patch.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-patch.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.9/BiliFetch-v1.8.9-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.9/BiliFetch-v1.8.9-patch.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-patch.zip"
       ],
       "from": [
-        "1.8.8"
+        "1.8.9"
       ],
-      "size": 579336,
-      "sha256": "e72aa7c71ed73cce9f3ecd1aa7be4d36614bb59e02b59d567f0271ea6a60e9f4"
+      "size": 580875,
+      "sha256": "10dd725ad5a3b86f576aba097bd423576a05b05bcb79db2a4739d85c0b959383"
     }
   },
-  "signature": "2xqtnobAWgGdF8h/djup8PU+Tg32p+whFUWRrk8pQCdwl4ORUu+BP7EOtEZolHv71uP6oMdRgv/STU2Y5FDoCA=="
+  "signature": "DPD3/gE98Uw0+TIvCc+JVxe4as2kGfY17DUuJuSYEE2blEVdKe14hZ0sQRc3y1y0uG2eBx7KB15S/PmoB9PFDg=="
 }
