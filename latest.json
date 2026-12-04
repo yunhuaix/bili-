@@ -1,29 +1,17 @@
 {
-  "version": "1.8.6",
+  "version": "1.8.7",
   "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.8.6：稳定性专项。修复抖音下载取消卡死；yt-dlp/ffmpeg/更新脚本改用进程树终止；合并阶段取消不再误判成功，兜底成片固定写入下载目录；崩溃残留的抖音临时目录可清理；补上更新、卸载和登录态收尾。",
+  "notes": "BiliFetch 1.8.7：更换软件图标——圆角电视 + 蓝绿渐变屏幕 + 下载箭头，7 个尺寸（16–256），exe、窗口、任务栏和 GitHub 介绍页统一。补丁机制只覆盖 app.asar，改不到 exe 图标，因此本版只提供完整包。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-win64.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.7/BiliFetch-v1.8.7-win64.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-win64.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.7/BiliFetch-v1.8.7-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.7/BiliFetch-v1.8.7-win64.zip"
       ],
-      "size": 204769295,
-      "sha256": "27e8600c9eea29c762a74a32121c68c7f2a3c5689908fa3e683284e2db1bfbcb"
-    },
-    "patch": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-patch.zip",
-      "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.6/BiliFetch-v1.8.6-patch.zip"
-      ],
-      "size": 541848,
-      "sha256": "1d953b71f0beaa0101c2a9d583573c2cf9186a805d4ae7ba746c8406a0781b14",
-      "from": [
-        "1.8.5"
-      ]
+      "size": 204831363,
+      "sha256": "2a8def406f3426480f59357f38b838dd1779aaf91aa0afdc3185963299d06a2e"
     }
   },
-  "signature": "uMGSRXFVjPWBvixgCtsWNq6umqSLIV68TlDWIBdqcl2izr5EbyHAd+nOJ5xT5CvZ2Jbdp6QCOMicFDzIrhdQCg=="
+  "signature": "7qx/JAMkPDu6HXI2Y2NZbHLjoiu6zIyxKQckz6LkRvQcV2963EeFYALvvMFxC6NxaDARSn0/mgqVWkkW0D7eDQ=="
 }
