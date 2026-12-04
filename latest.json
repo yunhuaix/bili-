@@ -1,7 +1,7 @@
 {
   "version": "1.9.2",
   "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.9.2：更新检查改走国内 ghfast 镜像，并与 GitHub raw、ghproxy、jsDelivr 并发读取，按签名校验后的最高版本选择；抖音视频/音频直链改多连接 Range 下载，B 站/YouTube 提升到 8 分片并发、4 MB Range 分块和下载重试。实际速度仍取决于源站 CDN、运营商和时段。",
+  "notes": "BiliFetch 1.9.2：这一版让没有加速器时的更新检查和视频下载更稳。检查更新改为国内镜像和多个备用源同时查询，GitHub 连不上也能较快看到新版本；抖音视频和音频分多路下载，B 站和 YouTube 增加并发分片，减少单连接限速；网络不稳时自动重试，失败不会留下半截文件。",
   "files": {
     "win64": {
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-win64.zip",
@@ -9,8 +9,8 @@
         "https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-win64.zip",
         "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-win64.zip"
       ],
-      "size": 204849751,
-      "sha256": "39d2f43e3a50ca9fd6cc25a7f2593abe25d6d3765e9d3571bb73317728ab6396"
+      "size": 204834393,
+      "sha256": "02eac46d8d9ac2759506cd54e05e8f3bcb99c81c600456ff35f1751f20c0a415"
     },
     "patch": {
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-patch.zip",
@@ -23,9 +23,9 @@
         "1.9.0",
         "1.9.1"
       ],
-      "size": 589819,
-      "sha256": "5d408c0cf55ce95a30225871b4b8cd04664cc5ea6a34cccb160477a56e02dac5"
+      "size": 577900,
+      "sha256": "c55e9fb241de56681e89a54d51655f851475f5a07b81c57bcc6167771c68b9ef"
     }
   },
-  "signature": "3BeP/MHP+NINDZ8jsx1A6heUmaRj4WS0D9Lim/VM/AR8IHGAhmHtGJGR3AcnQxe1/8gosw+L81W642tS2HaQDw=="
+  "signature": "efJJrqN610pl4/IoL085YP+H8gynOJg2BTDU/i8P43fbQnr0E7zNEWd4rugr3o7LTUaT3RYEdB0INUhscRuHBw=="
 }
