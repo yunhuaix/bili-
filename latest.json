@@ -1,32 +1,17 @@
 {
-  "version": "1.9.3",
-  "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.9.3：这一版把更新日志全部改成易懂说明，不再写改了哪段代码。以前只会说“修复了某某函数导致的下载失败”，现在直接说“修复网络超时后下载卡住的问题，现在会自动换源重试”。1.6.0 到 1.9.2 的历史记录也一并整理，旧版本升级后能直接看懂。下载、登录和更新功能不变。",
+  "version": "1.9.6",
+  "published_at": "2026-12-05",
+  "notes": "BiliFetch 1.9.6：修复应用内更新停留在 1.9.3 的问题；安装版、便携版和源代码包统一版本号同步发布。安全加固：只接受主窗口主页面调用，错误提示隐藏本机路径、登录参数和邮箱，窗口启用系统沙箱。建议升级。",
   "files": {
     "win64": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-win64.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-portable.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-win64.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-win64.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-portable.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-portable.zip"
       ],
-      "size": 204653731,
-      "sha256": "63684909c9150a5c1d47e8870dbe04703b1b5f73f0f4fc643f0b0cff2d2d3a25"
-    },
-    "patch": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-patch.zip",
-      "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-patch.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-patch.zip"
-      ],
-      "from": [
-        "1.8.10",
-        "1.9.0",
-        "1.9.1",
-        "1.9.2"
-      ],
-      "size": 575300,
-      "sha256": "0fc6e080a89d33983a3fc107977591dae18204890877fd38345bb149db11a08e"
+      "size": 198278595,
+      "sha256": "877e2887fbdb4888e2be80d134d99abdb796c794a557386cbed731a0abe82997"
     }
   },
-  "signature": "nSvhNf2lHIwF8nUzNzGmZzOu+odkXIdiLrj7nwUt/KODOObq9e1OxD3d6B+XBB83Nktm+qQIIdinWdSVdOzACQ=="
+  "signature": "onVZrNGNkw5D8hTK3RQESK3VHXzJgZCe2Pchg1+cGG97EFZtAWs3s3ztL+vkN/9JVV0OZ4AaJxLVResq2laXDA=="
 }
