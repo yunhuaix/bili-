@@ -1,29 +1,29 @@
 {
-  "version": "1.8.10",
+  "version": "1.9.0",
   "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.8.10：卸载与启动清扫都不再删除下载目录中的视频。下载目录位于程序目录、数据目录或 %TEMP%\\bilifetch-* 内时均保留；程序目录只删除确认属于 BiliFetch 的 Electron 文件。账号、设置和已下载视频不受影响。",
+  "notes": "BiliFetch 1.9.0：更新下载失败但未完成文件仍在时，按钮显示“继续下载（断点续传）”，复用 .part 断点；安装包变化时才自动重新下载。版本号规则改为每 10 次小更新进一位次版本，大功能可提前进位。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-win64.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-win64.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-win64.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-win64.zip"
       ],
-      "size": 204839970,
-      "sha256": "0bed06f032fc8b27556a58a0a6c42a8875517df0e9b10d748622822e8cc9fff3"
+      "size": 204841949,
+      "sha256": "d4b9f0a7342a732a7bcec9cea84f30f2002cd5844fe5387b1ed6e5623456f875"
     },
     "patch": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-patch.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-patch.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.10/BiliFetch-v1.8.10-patch.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.0/BiliFetch-v1.9.0-patch.zip"
       ],
       "from": [
-        "1.8.9"
+        "1.8.10"
       ],
-      "size": 581146,
-      "sha256": "fdbc2e1648d4e6feda0965e1b7a45e7e38874988ec0f2f4327b44cfdb146d746"
+      "size": 582671,
+      "sha256": "30129e316a9348406e27e8ad62531b301aa2af3eb25a0e29f56b7be3309d623c"
     }
   },
-  "signature": "t3UdP6n5nFezPzMVwHQk5A0cvwVKYdXN0m6hv0EsVq4oPMFRfeN2ojIR7txLiaIUhvsYzrnK3qw8qOZ3jHW2DQ=="
+  "signature": "iYiFeSsnXCC0IFg3RmXhij6y6Vq8QtOmOu/5T1QMiTxi3tbZVtdOMFMzMcudSZvNfmPOr0fBjcwYNu3R0YmlCQ=="
 }
