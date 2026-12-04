@@ -2,8 +2,8 @@
   "version": "1.1.0",
   "versionCode": 2,
   "published_at": "2026-12-04T19:30:00+08:00",
-  "announcement": "BiliFetch Android 1.1.0 已发布：新增抖音、YouTube、Telegram 解析，加入应用内更新和更新公告。",
-  "notes": "1. 新增抖音、YouTube、Telegram 公开链接解析。\n2. 主界面新增平台切换，粘贴分享文案自动识别。\n3. 新增应用内检查更新、更新公告、断点下载和 SHA-256 校验。\n4. 旧 1.0.0 任务自动兼容为 B 站任务；下载队列显示平台标签。\n5. 已知限制：抖音可能受风控影响；YouTube 仅支持明文 MP4 直链；Telegram 仅支持公开频道视频。",
+  "announcement": "BiliFetch 1.1.0：新增抖音、YouTube、Telegram 视频下载，支持应用内更新。",
+  "notes": "1. 新增抖音、YouTube、Telegram 公开视频下载，粘贴链接会自动识别平台。\n2. 主界面可手动切换平台，下载队列会标出来源，统一输出 MP4。\n3. 旧版本没下完的 B 站任务会保留；私密、付费或需要登录的视频会直接说明原因。\n4. 新增应用内更新：首页提示新版本，设置页可看说明、下载并安装，支持断点续传和文件校验。\n5. 1.0.0 没有更新功能，这次需要手动安装一次 1.1.0。",
   "apk": {
     "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.1.0/BiliFetch-Android-1.1.0.apk",
     "urls": [
