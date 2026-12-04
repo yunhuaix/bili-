@@ -3,6 +3,20 @@
   "published_at": "2026-12-05",
   "notes": "BiliFetch 1.9.6：修复应用内更新停留在 1.9.3 的问题；安装版、便携版和源代码包统一版本号同步发布。安全加固：只接受主窗口主页面调用，错误提示隐藏本机路径、登录参数和邮箱，窗口启用系统沙箱。建议升级。",
   "files": {
+    "patch": {
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-patch.zip",
+      "mirrors": [
+        "https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-patch.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-patch.zip"
+      ],
+      "from": [
+        "1.9.3",
+        "1.9.4",
+        "1.9.5"
+      ],
+      "size": 587886,
+      "sha256": "d9e2517ae11787620a3af397817c26a99d94c3b0139ef2ed5aa2c1631dd1e830"
+    },
     "win64": {
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-portable.zip",
       "mirrors": [
@@ -13,5 +27,5 @@
       "sha256": "877e2887fbdb4888e2be80d134d99abdb796c794a557386cbed731a0abe82997"
     }
   },
-  "signature": "onVZrNGNkw5D8hTK3RQESK3VHXzJgZCe2Pchg1+cGG97EFZtAWs3s3ztL+vkN/9JVV0OZ4AaJxLVResq2laXDA=="
+  "signature": "BmOIyzHnbwru6v8vJJq22GVfDUc12LtZWFjqXc1KIsX8sQlMEqqtbmKWzE18Yv54VbtXrE7Fs7BpBGLhZ1cXAA=="
 }
