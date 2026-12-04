@@ -1,31 +1,32 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.9.2：这一版让没有加速器时的更新检查和视频下载更稳。检查更新改为国内镜像和多个备用源同时查询，GitHub 连不上也能较快看到新版本；抖音视频和音频分多路下载，B 站和 YouTube 增加并发分片，减少单连接限速；网络不稳时自动重试，失败不会留下半截文件。",
+  "notes": "BiliFetch 1.9.3：这一版把更新日志全部改成易懂说明，不再写改了哪段代码。以前只会说“修复了某某函数导致的下载失败”，现在直接说“修复网络超时后下载卡住的问题，现在会自动换源重试”。1.6.0 到 1.9.2 的历史记录也一并整理，旧版本升级后能直接看懂。下载、登录和更新功能不变。",
   "files": {
     "win64": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-win64.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-win64.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-win64.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-win64.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-win64.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-win64.zip"
       ],
-      "size": 204834393,
-      "sha256": "02eac46d8d9ac2759506cd54e05e8f3bcb99c81c600456ff35f1751f20c0a415"
+      "size": 204653731,
+      "sha256": "63684909c9150a5c1d47e8870dbe04703b1b5f73f0f4fc643f0b0cff2d2d3a25"
     },
     "patch": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-patch.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-patch.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-patch.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.2/BiliFetch-v1.9.2-patch.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-patch.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.3/BiliFetch-v1.9.3-patch.zip"
       ],
       "from": [
         "1.8.10",
         "1.9.0",
-        "1.9.1"
+        "1.9.1",
+        "1.9.2"
       ],
-      "size": 577900,
-      "sha256": "c55e9fb241de56681e89a54d51655f851475f5a07b81c57bcc6167771c68b9ef"
+      "size": 575300,
+      "sha256": "0fc6e080a89d33983a3fc107977591dae18204890877fd38345bb149db11a08e"
     }
   },
-  "signature": "efJJrqN610pl4/IoL085YP+H8gynOJg2BTDU/i8P43fbQnr0E7zNEWd4rugr3o7LTUaT3RYEdB0INUhscRuHBw=="
+  "signature": "nSvhNf2lHIwF8nUzNzGmZzOu+odkXIdiLrj7nwUt/KODOObq9e1OxD3d6B+XBB83Nktm+qQIIdinWdSVdOzACQ=="
 }
