@@ -56,6 +56,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 - **1.8.6 稳定性加固。** 抖音取消主动结算 Promise；yt-dlp/ffmpeg/更新脚本改用进程树终止；合并阶段取消不再误判成功，兜底成片固定写入下载目录；崩溃残留的抖音临时目录可清理；补上更新、卸载和登录态收尾。
 - **1.8.7 新图标。** 软件图标换成电视 + 下载箭头的新标识（蓝绿渐变）：exe 文件、窗口、任务栏和 GitHub 介绍页统一；本次只提供完整包，因为旧补丁机制只替换 `app.asar`，改不到 exe 内嵌图标。
 - **1.8.8 界面配色与桌面快捷方式。** 设置页新增 6 套预设和任意自定义强调色，按钮、侧栏高亮、进度条、更新日志和背景光晕同步变化；首次启动会询问是否创建桌面快捷方式，设置页也能随时创建或更新。颜色存入本地配置，快捷方式创建只改桌面 `.lnk`，不写注册表。
+- **1.8.9 修复 B 站 4K Cookie 解析。** 校正 Netscape cookies.txt 的域名前导点与子域名标记，解决旧登录态触发的 `http.cookiejar` LoadError；错误提示也不再回显 SESSDATA 等令牌。
 - **登录态不裸奔。** Cookie 使用 Windows DPAPI（Electron `safeStorage`）加密，不启动本地 HTTP 端口，临时 Cookie 用完即删。
 
 ## 不只是下载框
@@ -80,7 +81,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 
 **系统要求：** Windows 10 / 11 64 位。不需要单独安装 ffmpeg，也不需要管理员权限。
 
-1. 打开 [Releases](https://github.com/yunhuaix/bili-/releases/latest)，下载 `BiliFetch-v1.8.8-win64.zip`。
+1. 打开 [Releases](https://github.com/yunhuaix/bili-/releases/latest)，下载 `BiliFetch-v1.8.9-win64.zip`。
 2. 解压到一个**可写目录**，例如 `D:\BiliFetch`。不要把 `BiliFetch.exe` 单独拖出来，`resources` 文件夹必须和它放在同一层。
 3. 双击 `BiliFetch.exe` 启动。首次运行如果 Windows SmartScreen 提示未知发布者，确认文件来源后选择“更多信息 → 仍要运行”；如果没有桌面快捷方式，软件会询问是否创建一个。
 
@@ -121,6 +122,7 @@ npm run pack:win
 
 **升级提示**
 
+- **1.8.8 → 1.8.9：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启；Cookie 修复在 `app.asar` 内。
 - **1.8.7 → 1.8.8：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启；主题和快捷方式逻辑都在 `app.asar` 内。
 - **1.8.6 → 1.8.7：** 图标写在 exe 里，补丁改不到，请下载约 195 MB 完整包覆盖一次；1.8.7 起后续版本恢复补丁更新。
 - **1.8.3 → 1.8.4：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
@@ -128,7 +130,7 @@ npm run pack:win
 - **1.8.2 → 1.8.3：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
 - **1.8.1 → 1.8.2：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
 - **1.8.0 → 1.8.1：** 可直接下载约 0.5 MB 补丁包覆盖更新并重启。
-- **1.7.17 及更早：** 建议下载 `BiliFetch-v1.8.8-win64.zip` 完整包手动覆盖一次；1.7.14 / 1.7.15 的旧更新器存在启动缺陷，尤其不要依赖旧版自动更新。
+- **1.7.17 及更早：** 建议下载 `BiliFetch-v1.8.9-win64.zip` 完整包手动覆盖一次；1.7.14 / 1.7.15 的旧更新器存在启动缺陷，尤其不要依赖旧版自动更新。
 - **1.7.13 及更早：** 使用完整包。1.7.12 第一次进入自动覆盖版本前，仍需手动替换一次 `resources/app.asar`。
 
 ## 安全与隐私
@@ -207,4 +209,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · Secure Edition · v1.8.8</sub></p>
+<p align="center"><sub>BiliFetch · Secure Edition · v1.8.9</sub></p>
