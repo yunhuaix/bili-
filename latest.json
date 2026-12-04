@@ -1,17 +1,29 @@
 {
-  "version": "1.8.7",
+  "version": "1.8.8",
   "published_at": "2026-12-04",
-  "notes": "BiliFetch 1.8.7：更换软件图标——圆角电视 + 蓝绿渐变屏幕 + 下载箭头，7 个尺寸（16–256），exe、窗口、任务栏和 GitHub 介绍页统一。补丁机制只覆盖 app.asar，改不到 exe 图标，因此本版只提供完整包。",
+  "notes": "BiliFetch 1.8.8：设置页新增“界面颜色”，6 套预设（原野绿、海盐蓝、暮光紫、珊瑚橙、玫瑰粉、石墨蓝）加任意取色器，全局按钮、侧栏、进度条、更新日志和背景光晕同步变化；颜色存本地配置，可一键恢复默认绿。首次启动若无桌面快捷方式会询问是否创建，设置→关于也可随时创建或更新；只写桌面 .lnk，不写注册表。1.8.7 可直接用补丁包升级。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.7/BiliFetch-v1.8.7-win64.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.8/BiliFetch-v1.8.8-win64.zip",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.7/BiliFetch-v1.8.7-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.7/BiliFetch-v1.8.7-win64.zip"
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.8/BiliFetch-v1.8.8-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.8/BiliFetch-v1.8.8-win64.zip"
       ],
-      "size": 204831363,
-      "sha256": "2a8def406f3426480f59357f38b838dd1779aaf91aa0afdc3185963299d06a2e"
+      "size": 204836093,
+      "sha256": "785c99257b2efe2317cbc1c163b8d396bd5394888e0ab3eac3364bc0b120642b"
+    },
+    "patch": {
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.8.8/BiliFetch-v1.8.8-patch.zip",
+      "mirrors": [
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.8.8/BiliFetch-v1.8.8-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.8.8/BiliFetch-v1.8.8-patch.zip"
+      ],
+      "from": [
+        "1.8.7"
+      ],
+      "size": 577677,
+      "sha256": "6f099bc1f74fae8e013ece4f7c9696a6daddb17d130505ab909bb1069f3956bf"
     }
   },
-  "signature": "7qx/JAMkPDu6HXI2Y2NZbHLjoiu6zIyxKQckz6LkRvQcV2963EeFYALvvMFxC6NxaDARSn0/mgqVWkkW0D7eDQ=="
+  "signature": "cfhVeR25Ji6eeIXcYnqxxsrdJHylD9PvbcWJUrpled7UlULQaCVXbLQBPisUHZLTmZ6Jy9hCbOb+3USyGKqEDQ=="
 }
