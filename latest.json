@@ -1,16 +1,17 @@
 {
-  "version": "1.11.3",
+  "version": "1.11.4",
   "published_at": "2026-12-06",
-  "notes": "BiliFetch 1.11.3：修复 1.11.2 补丁包下载 404；更新下载改为多镜像测速、按大小 2–16 段并发、单段失败换源、断点续传和 SHA-256 校验，完整包下载更快更稳。",
+  "title": "抖音动态图与图集数量修复；安装器中文许可",
+  "notes": "修复抖音图集实际 11 张却显示 28 张、动态图片和动态图片视频无法下载；安装向导许可页改为中文。",
   "files": {
     "patch": {
-      "size": 643854,
-      "sha256": "796be6504de0ae9791d2f260f384d3100fed088e2aa46b621fca73fa4388464c",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-v1.11.3-patch.zip",
+      "size": 646604,
+      "sha256": "5222c18a57b48cf178952e1d505aad4cc90279188255312083f60f55c6bf2021",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-v1.11.4-patch.zip",
       "mirrors": [
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-v1.11.3-patch.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-v1.11.3-patch.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-v1.11.3-patch.zip"
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-v1.11.4-patch.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-v1.11.4-patch.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-v1.11.4-patch.zip"
       ],
       "from": [
         "1.9.2",
@@ -31,20 +32,34 @@
         "1.10.7",
         "1.11.0",
         "1.11.1",
-        "1.11.2"
+        "1.11.2",
+        "1.11.3"
       ]
     },
     "win64": {
-      "size": 204909202,
-      "sha256": "2236559ab827373bdc63b9ff357c70ab207ff10600c7762b3da7cfaf115f25b7",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-1.11.3-portable.zip",
+      "size": 204912339,
+      "sha256": "5dffb70e4f439e25965552e20b241b93f34941d7dfb4d1f886d0dd5c367323cc",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-1.11.4-portable.zip",
+      "name": "BiliFetch-1.11.4-portable.zip",
       "mirrors": [
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-1.11.3-portable.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-1.11.3-portable.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-1.11.3-portable.zip"
-      ],
-      "name": "BiliFetch-1.11.3-portable.zip"
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-1.11.4-portable.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-1.11.4-portable.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-1.11.4-portable.zip"
+      ]
+    },
+    "setup": {
+      "size": 204620940,
+      "sha256": "9b042cc64f9323a26b0651bab2f90152d5615eb5816d03f026793bb0c2fd6caf",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-Setup-1.11.4.exe",
+      "name": "BiliFetch-Setup-1.11.4.exe",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-Setup-1.11.4.exe",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-Setup-1.11.4.exe",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.4/BiliFetch-Setup-1.11.4.exe"
+      ]
     }
   },
-  "signature": "BRhrqEC8Z1dl/0df7wW6Ihov950evBg63+WzRC0CdpLXNMXhq4X1tjRcaaPXFZ8AiAY/kBiQYu/i8+CB2zGcAQ=="
+  "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.11.4",
+  "manifest": "https://raw.githubusercontent.com/yunhuaix/bili-/main/latest.json",
+  "signature": "9SByrKBVFHxCdM9UAz9EhcNu59FBW2MTM2QiPPedB0lLJHd73iSpFd0RyKvC9Gujbdx78LaDTeM19dbDw06SCg=="
 }

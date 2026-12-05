@@ -1,8 +1,44 @@
 {
-  "current": "1.11.3",
-  "range": "v1.6.0 → v1.11.3",
+  "current": "1.11.4",
+  "range": "v1.6.0 → v1.11.4",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.11.4",
+      "date": "2026-12-06",
+      "title": "抖音动态图与图集数量修复；安装器中文许可",
+      "tags": [
+        "修复",
+        "抖音",
+        "安装"
+      ],
+      "summary": "修复抖音图集实际 11 张却显示 28 张、动态图片和动态图片视频无法下载；安装向导许可页改为中文。",
+      "sections": [
+        {
+          "label": "抖音图集",
+          "items": [
+            "图集优先读取作品自己的 image_post_info.images，并用图片 uri 去重；推荐位、预加载图和同图多 CDN 不再被算成作品图片。",
+            "页面解析、详情接口和 HTML 兜底统一使用同一套作品图集选择逻辑；摘要对象和完整对象同时出现时，只保留完整对象那一组。",
+            "图集数量现在与作品实际张数一致，11 张就显示 11 张。"
+          ]
+        },
+        {
+          "label": "动态图片",
+          "items": [
+            "动态图片优先读取每张图片自己的 video 地址，静态图保存为 01、02...，动态部分保存为 01_动态.mp4 等同序号文件。",
+            "兼容 video 为字符串、数组、play_addr、play_addr_h264、play_addr_265、download_addr 等不同返回结构。",
+            "动态视频下载支持多 CDN 地址回退；静态图和动态视频分别记录失败，不会因为一个动态视频失败而丢掉整组图片。"
+          ]
+        },
+        {
+          "label": "安装器",
+          "items": [
+            "安装向导的许可页改为中文，正文为 MIT 许可证中文译文，并保留英文原文在安装目录 license/LICENSE。",
+            "安装器版本同步为 1.11.4，安装版和便携版同版本发布。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.11.3",
       "date": "2026-12-06",
@@ -1048,5 +1084,5 @@
       ]
     }
   ],
-  "signature": "gRRSccnyamcCq345bIheoUCVfPzpEqi6trTv4yrs1LuodrmzIhpXcRQui5GdiQIonn7o6YbMcuhVDr6KO7bBAA=="
+  "signature": "be7urH9yah0zW9dkA87kPmMJ/sBA9JfKcNDrGDda4quMjd2MnEEF0qJ4bPwl2tATHjGvNXU10HpYjGTeFtjTBQ=="
 }
