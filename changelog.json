@@ -1,8 +1,29 @@
 {
-  "current": "1.10.7",
-  "range": "v1.6.0 → v1.10.7",
-  "updated": "2026-12-05",
+  "current": "1.11.0",
+  "range": "v1.6.0 → v1.11.0",
+  "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.11.0",
+      "date": "2026-12-06",
+      "title": "抖音图文图集下载",
+      "tags": [
+        "功能",
+        "抖音"
+      ],
+      "summary": "抖音图文和只有几张图片的作品也能直接下载：按作品标题创建文件夹，原图按顺序保存，背景音乐单独保存。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "抖音图文、图集作品现在可以解析和下载，不再只能下载视频流。",
+            "下载后按作品标题创建文件夹，原图按 01、02... 顺序保存，不合成 MP4。",
+            "图集带背景音乐时会单独保存音频；没有音乐时只保存图片。",
+            "解析结果会显示原图数量和背景音乐状态，下载队列显示图集任务。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.10.7",
       "date": "2026-12-05",
@@ -956,5 +977,5 @@
       ]
     }
   ],
-  "signature": "QTB/a0iGpJsRYGpz+mA0qjmNGi7xvoS75IcbwwEEY0uAvFFS9CuIOyg/1b6jYGD4IkyC8/Qv7Fu8G4dmrBaTAw=="
+  "signature": "2gSfh3bx8/pqAihOFjVvMBqSMiT4ZAxEzBhNRCJAFCOXguSmQ3H1ErPj1R/WaVkBJ0rBRr8OIqlpaMeDD8U4CA=="
 }
