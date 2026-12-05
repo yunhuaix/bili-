@@ -17,8 +17,8 @@
   },
   "files": {
     "patch": {
-      "size": 612915,
-      "sha256": "380913765a9919f6561498a185ecec21532b09859271940153f68fda93bfc208",
+      "size": 612934,
+      "sha256": "cd1e5ee47d88d90b38a30445a3b3d3382072fa10dbca5bcce3058f2b87d04fb6",
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-patch.zip",
       "mirrors": [
         "https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-patch.zip",
@@ -41,8 +41,8 @@
       ]
     },
     "win64": {
-      "size": 204876548,
-      "sha256": "cd3d30b98d6adb9ff7964bf4882a788213212f85f76796bcca96d4e7d0599499",
+      "size": 204876567,
+      "sha256": "f91127bde16d9b3bfbb594d889ca29bae9912061fa83c4ce775ba6572e51f5a7",
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-portable.zip",
       "mirrors": [
         "https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-portable.zip",
@@ -50,5 +50,5 @@
       ]
     }
   },
-  "signature": "RVKdzqKDA+LijEuuNkq1LKKS2mbWzUxc9VIwGcIeHcOBZK4prRYM05428w9vKw/+2JUr+AQG7LPwnUNE649LBg=="
+  "signature": "UahBUmPwv69ZV2hCvCGmHhEVTgtNAo5QUPNArgx0h8ydI3ajJqiE4IEsaJTgx4cUxwwW2hZ+qygUDd84t2QDCw=="
 }
