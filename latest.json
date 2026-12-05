@@ -1,16 +1,16 @@
 {
-  "version": "1.10.1",
+  "version": "1.10.2",
   "published_at": "2026-12-05",
-  "notes": "BiliFetch 1.10.1：抖音电脑版有多档清晰度时，解析会尽量列出 1080P、720P 等；解析时探测视频大小，能探测到就显示约 xx MB。",
+  "notes": "BiliFetch 1.10.2：安装向导统一使用微软雅黑，安装时只显示总进度，不再滚动显示解压文件。",
   "files": {
     "patch": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.1/BiliFetch-1.10.1-patch.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.2/BiliFetch-1.10.2-patch.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.10.1/BiliFetch-1.10.1-patch.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.1/BiliFetch-1.10.1-patch.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.10.2/BiliFetch-1.10.2-patch.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.2/BiliFetch-1.10.2-patch.zip"
       ],
-      "size": 597419,
-      "sha256": "3f0654aad03acb39736b9a8440dd0a57f97f4281001602abea13a1081d23fd2b",
+      "size": 597947,
+      "sha256": "025d7801ee23d28748b76a123c35f30ec6f17fbba658e8d97c4a224fa36dd4b2",
       "from": [
         "1.9.2",
         "1.9.3",
@@ -20,18 +20,19 @@
         "1.9.7",
         "1.9.8",
         "1.9.9",
-        "1.10.0"
+        "1.10.0",
+        "1.10.1"
       ]
     },
     "win64": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.1/BiliFetch-1.10.1-portable.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.2/BiliFetch-1.10.2-portable.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.10.1/BiliFetch-1.10.1-portable.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.1/BiliFetch-1.10.1-portable.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.10.2/BiliFetch-1.10.2-portable.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.2/BiliFetch-1.10.2-portable.zip"
       ],
-      "size": 204057995,
-      "sha256": "00694575b30eed16a6994c2087ad86c587aab9bd5b4a96cc9b5888f20cd103ac"
+      "size": 204058704,
+      "sha256": "1995c32de835084507fb786f60c573a5b1d028b59988748d2c6773a899c8d372"
     }
   },
-  "signature": "uCevvExIcWfA2Nbi8eC/3AAIo1pVwTKURphy646zuhFTo+2YEG7lszkFtj5QeAapa8sHYi/1q81BNLW96xmSDw=="
+  "signature": "Tmu4ktrb7qewf4eISthI8hvQt5S58nprFV0OzG+FRXD0m+KIj37U2VZeSHFJdokya9zlJTXGIuGNqYkaz4urCw=="
 }
