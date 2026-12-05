@@ -9,8 +9,8 @@
         "https://github.com/yunhuaix/bili-/releases/download/v1.10.0/BiliFetch-1.10.0-patch.zip",
         "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.0/BiliFetch-1.10.0-patch.zip"
       ],
-      "size": 597907,
-      "sha256": "55f3c63ca55f97a32053846074c0c871a90accf89bcf5903fe3626a9ae17d96c",
+      "size": 597970,
+      "sha256": "aa5ee497d24a184fb79de38d7c8e574869fe360dea341147a044b2c1eca96e31",
       "from": [
         "1.9.2",
         "1.9.3",
@@ -28,9 +28,9 @@
         "https://github.com/yunhuaix/bili-/releases/download/v1.10.0/BiliFetch-1.10.0-portable.zip",
         "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.0/BiliFetch-1.10.0-portable.zip"
       ],
-      "size": 204856604,
-      "sha256": "e1a3588ee7ea1147a0887be7958f5198f8f3832cfd35561d5cf3b2c53222659c"
+      "size": 204856667,
+      "sha256": "d677a35170a1a50073287ee5478acc1aaceb9d835f1fcc7ec7b0505a616191aa"
     }
   },
-  "signature": "Nvdr9YZzbrduMrMvPH5OCcNQm0kvmLXyWxR3eSi+SdooxBWLTTwPELAxXEaUtKYd+9bYK84YRuN7iO6+t/TlAg=="
+  "signature": "zWrv7wjdLzAqfLyPpWIynihn7a/VjgjlSjnX0NrDYkRkp7MTi8TShagcdJ1dCal/RTdWzTHrAhnagQBK6MZ7Bg=="
 }
