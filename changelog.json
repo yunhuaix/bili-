@@ -1,8 +1,37 @@
 {
-  "current": "1.11.2",
-  "range": "v1.6.0 → v1.11.2",
+  "current": "1.11.3",
+  "range": "v1.6.0 → v1.11.3",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.11.3",
+      "date": "2026-12-06",
+      "title": "更新下载加速与 404 修复",
+      "tags": [
+        "更新",
+        "修复"
+      ],
+      "summary": "修复 1.11.2 补丁包下载 404；更新下载改为多镜像测速、分段并发、失败换源和断点续传，完整包下载更快更稳。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "修复 1.11.2 补丁包文件名错误导致的 404；更新清单和 GitHub Release 资产地址会逐项校验后再发布。",
+            "更新清单改为多源并发读取，给地址加时间戳绕过 CDN 旧缓存；GitHub Release 直链会自动展开到多个镜像，不再依赖手工列全。",
+            "完整包先对候选源做 512KB Range 吞吐探测，只保留支持 206 且总大小正确的源；按文件大小拆成 2–16 段并发下载。",
+            "每段独立 Range，某段失败只切换该段到下一个源，不重下整包；停止、断网或重启后从 .chunk 文件续传，最后按顺序拼装并校验 SHA-256。",
+            "小于 8MB 的补丁包继续单连接下载，减少分段开销；下载界面显示实时速度。"
+          ]
+        },
+        {
+          "label": "修复",
+          "items": [
+            "修复更新源返回 404 时没有明确提示的问题；现在会说明镜像缓存或文件未发布，并保留未完成文件。",
+            "发布流程新增镜像自检：清单源、补丁包、完整包都至少有一个可用 206 源，避免再次把草稿 Release 或错误文件名写进 latest.json。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.11.2",
       "date": "2026-12-06",
@@ -1019,5 +1048,5 @@
       ]
     }
   ],
-  "signature": "bh9IBseVLtxcbt7kp9ZALuSeaoQUIZyIlK0oqEaiXPYHE6JKcuyrRNct55E67E83mGXwqiy+UZyw6M8sB8mIAA=="
+  "signature": "gRRSccnyamcCq345bIheoUCVfPzpEqi6trTv4yrs1LuodrmzIhpXcRQui5GdiQIonn7o6YbMcuhVDr6KO7bBAA=="
 }
