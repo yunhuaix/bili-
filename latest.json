@@ -8,6 +8,8 @@
       "sha256": "796be6504de0ae9791d2f260f384d3100fed088e2aa46b621fca73fa4388464c",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-v1.11.3-patch.zip",
       "mirrors": [
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-v1.11.3-patch.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-v1.11.3-patch.zip",
         "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-v1.11.3-patch.zip"
       ],
       "from": [
@@ -37,10 +39,12 @@
       "sha256": "2236559ab827373bdc63b9ff357c70ab207ff10600c7762b3da7cfaf115f25b7",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-1.11.3-portable.zip",
       "mirrors": [
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-1.11.3-portable.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-1.11.3-portable.zip",
         "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.3/BiliFetch-1.11.3-portable.zip"
       ],
       "name": "BiliFetch-1.11.3-portable.zip"
     }
   },
-  "signature": "MAgixPF+GKWBqawg0C+ROzl9+TlOg949SOd/GnC5zuy9s2NvTKnEcJN7nIv+iW9VkCel092PCdjw1/r5lWXtDA=="
+  "signature": "BRhrqEC8Z1dl/0df7wW6Ihov950evBg63+WzRC0CdpLXNMXhq4X1tjRcaaPXFZ8AiAY/kBiQYu/i8+CB2zGcAQ=="
 }
