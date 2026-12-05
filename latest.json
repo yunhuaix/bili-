@@ -4,8 +4,8 @@
   "notes": "BiliFetch 1.11.2：抖音图集只统计作品本身图片，不再把推荐位/同图多 CDN 算成几十张；图集下载遇到 403 自动换地址并继续下载剩余图片；动态图片会同时保存静态图和动态视频。",
   "files": {
     "patch": {
-      "size": 636098,
-      "sha256": "f0486c860a4119f6ad4eb28946d034eb63f4d9beca12d6e4ce64017829456b28",
+      "size": 636674,
+      "sha256": "53010c247503b2d5436f9a683c01e5996f3a6a921e285a51893065afe707fc3c",
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-patch.zip",
       "mirrors": [
         "https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-patch.zip",
@@ -33,14 +33,15 @@
       ]
     },
     "win64": {
-      "size": 204901166,
-      "sha256": "2b49ec58251066046da35f3e4d502b64dd8ba808f3f0936df683fb22b5a3eac0",
+      "size": 204901743,
+      "sha256": "0023fe9eae581adf52a5b28c707585ff773814bd129d7dfc3dbc78258b4e3a01",
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip",
       "mirrors": [
         "https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip",
         "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip"
-      ]
+      ],
+      "name": "BiliFetch-1.11.2-portable.zip"
     }
   },
-  "signature": "euy6pVehx81cLIWDP68oga++L8tgleCnc+EMtGauPRr8rRvUcc5glbE7SWtUmnN0uFqNGjwniefKYcCSwU8WAA=="
+  "signature": "OtAJRyG97EYDGhYPP+/wY5khSWV6Vu3/bd/kxx3qM5qN++HglGv61KZAWmGv8uZUbOrjAUqpgcIKoDzG0xr8Bw=="
 }
