@@ -1,28 +1,15 @@
 {
-  "version": "1.10.5",
+  "version": "1.10.6",
   "published_at": "2026-12-05",
-  "notes": "BiliFetch 1.10.5：软件更新移到工作台，启动自动检查新版本并显示小红点；设置可关闭自动检查或隐藏小红点；功能公告跟随 GitHub 更新清单刷新，不安装新版本也能看到最新说明。",
-  "announcement": {
-    "id": "2026-12-05-workbench-update-center",
-    "title": "更新中心搬到工作台，功能公告改为 GitHub 同步",
-    "version": "1.10.5",
-    "date": "2026-12-05",
-    "summary": "软件更新从设置移到工作台；启动自动检查新版本，发现更新显示小红点；功能公告不需要安装新版本就能刷新。",
-    "items": [
-      "软件更新卡移到工作台，放在功能公告和下载队列上方，不再占用设置页。",
-      "启动时自动检查新版本，发现更新后在工作台侧栏和更新卡片标题显示小红点。",
-      "设置新增“启动时自动检查更新”和“显示新版本小红点”两个开关，想一直用当前版本时可以关闭自动检查。",
-      "功能公告改为跟随 GitHub 更新清单刷新，不安装新版本也能看到最新版本说明和变更项。"
-    ]
-  },
+  "notes": "BiliFetch 1.10.6：软件更新移到侧栏独立页面，功能公告移除；更新日志改为从 GitHub 实时读取，进入页面自动同步，也可手动刷新。",
   "files": {
     "patch": {
-      "size": 612934,
-      "sha256": "cd1e5ee47d88d90b38a30445a3b3d3382072fa10dbca5bcce3058f2b87d04fb6",
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-patch.zip",
+      "size": 613264,
+      "sha256": "705f4ade42fbf921afd172175618858041b88df5bfd3407fcf2bad33d095f85f",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.6/BiliFetch-1.10.6-patch.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-patch.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-patch.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.10.6/BiliFetch-1.10.6-patch.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.6/BiliFetch-1.10.6-patch.zip"
       ],
       "from": [
         "1.9.2",
@@ -37,18 +24,19 @@
         "1.10.1",
         "1.10.2",
         "1.10.3",
-        "1.10.4"
+        "1.10.4",
+        "1.10.5"
       ]
     },
     "win64": {
-      "size": 204876567,
-      "sha256": "f91127bde16d9b3bfbb594d889ca29bae9912061fa83c4ce775ba6572e51f5a7",
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-portable.zip",
+      "size": 204877083,
+      "sha256": "08a8d07beb1d069c1de21ac70d565727515f625e815c9e50714a4bce16579730",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.6/BiliFetch-1.10.6-portable.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-portable.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.5/BiliFetch-1.10.5-portable.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.10.6/BiliFetch-1.10.6-portable.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.10.6/BiliFetch-1.10.6-portable.zip"
       ]
     }
   },
-  "signature": "UahBUmPwv69ZV2hCvCGmHhEVTgtNAo5QUPNArgx0h8ydI3ajJqiE4IEsaJTgx4cUxwwW2hZ+qygUDd84t2QDCw=="
+  "signature": "eiErfX98IjY94nVXpP0wRXRiKMPiE/W4fEomHbm6QX3B6WeVuGzvpFl+HKbAx2pFTYsxn2d9Io3jNourUK1kAQ=="
 }
