@@ -1,8 +1,29 @@
 {
-  "current": "1.11.0",
-  "range": "v1.6.0 → v1.11.0",
+  "current": "1.11.1",
+  "range": "v1.6.0 → v1.11.1",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.11.1",
+      "date": "2026-12-06",
+      "title": "B 站 4K 补流与抖音图文重试",
+      "tags": [
+        "修复",
+        "B站",
+        "抖音"
+      ],
+      "summary": "修复部分大会员 B 站稿件只解析到 1080P 的问题；抖音图文页连接中断时自动重试。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "B 站账号模式解析时额外请求一次 4K DASH 播放信息，大会员稿件可以显示并下载 4K 超清。",
+            "4K 直链继续使用 B 站多连接下载，视频流和音频流并行拉取。",
+            "抖音图文链接带上分享页参数，并在页面连接被重置时自动重试一次，减少 ERR_CONNECTION_CLOSED。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.11.0",
       "date": "2026-12-06",
@@ -977,5 +998,5 @@
       ]
     }
   ],
-  "signature": "2gSfh3bx8/pqAihOFjVvMBqSMiT4ZAxEzBhNRCJAFCOXguSmQ3H1ErPj1R/WaVkBJ0rBRr8OIqlpaMeDD8U4CA=="
+  "signature": "CR27aZMAa/hrDaksJv81OJ6jLDIkH2sBtB6WbB8+9KOoS81YeTZmFHQxtGGfBaZuSI111UjwrQdZ+SaqFVjeCA=="
 }

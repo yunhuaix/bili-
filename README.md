@@ -38,6 +38,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 
 ## 为什么用 BiliFetch
 
+- **1.11.1 B 站 4K 补流与抖音图文重试。** 账号模式下额外请求一次 4K DASH 播放信息，大会员稿件可以显示并下载 4K 超清；抖音图文页连接中断时自动重试，减少 `ERR_CONNECTION_CLOSED`。
 - **1.11.0 抖音图文图集。** 抖音图文和只有几张图片的作品也能直接下载：按作品标题创建文件夹，原图按 01、02... 顺序保存，不合成 MP4；有背景音乐时单独保存音频。
 - **一个入口，三个平台。** 哔哩哔哩、抖音、YouTube 链接直接粘贴解析，不用在几个下载器之间来回切换。
 - **B 站双模式。** 账号模式使用本机加密登录态，可解析账号权限内的 4K；PiliPala 免登录模式不读取 B 站 Cookie，最高 1080P。
@@ -236,4 +237,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · Secure Edition · v1.11.0</sub></p>
+<p align="center"><sub>BiliFetch · Secure Edition · v1.11.1</sub></p>
