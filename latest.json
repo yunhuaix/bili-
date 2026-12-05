@@ -1,31 +1,33 @@
 {
-  "version": "1.9.6",
+  "version": "1.9.7",
   "published_at": "2026-12-05",
-  "notes": "BiliFetch 1.9.6：修复应用内更新停留在 1.9.3 的问题；安装版、便携版和源代码包统一版本号同步发布。安全加固：只接受主窗口主页面调用，错误提示隐藏本机路径、登录参数和邮箱，窗口启用系统沙箱。更新通道的备用地址也改为固定分支，避免旧缓存。建议升级。",
+  "notes": "BiliFetch 1.9.7：更新下载更稳。完整包遇到慢源会自动切换，换源或暂停后可从已下载位置续传；1.9.2 起可直接使用小补丁更新。",
   "files": {
     "patch": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-patch.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.7/BiliFetch-1.9.7-patch.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-patch.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-patch.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.9.7/BiliFetch-1.9.7-patch.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.9.7/BiliFetch-1.9.7-patch.zip"
       ],
       "from": [
+        "1.9.2",
         "1.9.3",
         "1.9.4",
-        "1.9.5"
+        "1.9.5",
+        "1.9.6"
       ],
-      "size": 552446,
-      "sha256": "5054c136fe890ab9f91dfa1ec098caf27b97e35f1b26b802c7f279cdef0d9ba1"
+      "size": 553878,
+      "sha256": "9852112c75db4701772cff0a2248553e7ac9120498205adec7128fd11ce28c90"
     },
     "win64": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-portable.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.9.7/BiliFetch-1.9.7-portable.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-portable.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.9.6/BiliFetch-1.9.6-portable.zip"
+        "https://github.com/yunhuaix/bili-/releases/download/v1.9.7/BiliFetch-1.9.7-portable.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.9.7/BiliFetch-1.9.7-portable.zip"
       ],
-      "size": 198275223,
-      "sha256": "f888e1efb42157975d0aa27d26deb6cf5467318e365c056480d61cfb0ca8f933"
+      "size": 198276866,
+      "sha256": "f4bbb13cd688f01c0bbeaf621077800488373e79057753adcd71298c0b95c368"
     }
   },
-  "signature": "AkhmnxY8xatWDp6k/ajLYzDpptHI/MgqAl7hPNRE9ciagi5eBVh1THNSWsGKNVaunGWpHmTHg23IFTJn/CGjCg=="
+  "signature": "DVSxhCdhS/VZA+uUal1xnG26tOCyYNz25QqdtJNJ+3xCmfjdHbQRTdd9NANSMGisuVSpGRTBFnGQ42LMkUPXCg=="
 }
