@@ -1,8 +1,29 @@
 {
-  "current": "1.11.1",
-  "range": "v1.6.0 → v1.11.1",
+  "current": "1.11.2",
+  "range": "v1.6.0 → v1.11.2",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.11.2",
+      "date": "2026-12-06",
+      "title": "图集数量与动态图片修复",
+      "tags": [
+        "修复",
+        "抖音"
+      ],
+      "summary": "修复抖音图集把推荐位图片算成作品图片、图集后半段 403，以及动态图片只保存封面不保存动态视频的问题。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "图集只读取作品本身的 images，不再把页面推荐位、头像、评论图和同一张图的多 CDN 版本算进张数，8 张就显示 8 张。",
+            "同一张图保留多个 CDN 地址，下载遇到 403、过期或连接重置时自动换地址；单张失败不再删除已下载图片，会继续下载剩余图片并记录警告。",
+            "动态图片支持同时保存静态图和动态视频：静态图保存为 01、02...，动态部分保存为 01_动态.mp4 等同序号文件。",
+            "解析结果和下载队列会标注动态图片数量；图片下载失败提示从“视频流失败”改为具体的“图片失败”。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.11.1",
       "date": "2026-12-06",
@@ -998,5 +1019,5 @@
       ]
     }
   ],
-  "signature": "CR27aZMAa/hrDaksJv81OJ6jLDIkH2sBtB6WbB8+9KOoS81YeTZmFHQxtGGfBaZuSI111UjwrQdZ+SaqFVjeCA=="
+  "signature": "bh9IBseVLtxcbt7kp9ZALuSeaoQUIZyIlK0oqEaiXPYHE6JKcuyrRNct55E67E83mGXwqiy+UZyw6M8sB8mIAA=="
 }
