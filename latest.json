@@ -4,8 +4,8 @@
   "notes": "BiliFetch 1.11.0：抖音图文/图集可以直接下载，按作品标题建文件夹，原图按顺序保存，背景音乐单独保存；不合成 MP4。",
   "files": {
     "patch": {
-      "size": 628595,
-      "sha256": "7ecf904bb395ae661367995aa1e8347cdf171f1b19ca7b2698c13878680547dc",
+      "size": 628673,
+      "sha256": "c2bb8af49ba80c82f7a89576c880d431d769680528b6ab0a8658c854a18a5b44",
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.0/BiliFetch-1.11.0-patch.zip",
       "mirrors": [
         "https://github.com/yunhuaix/bili-/releases/download/v1.11.0/BiliFetch-1.11.0-patch.zip",
@@ -31,8 +31,8 @@
       ]
     },
     "win64": {
-      "size": 204893126,
-      "sha256": "a93732b35b0f3b779359dfb9b3a07c6432e53ec3e8b50c795d005648fa1d0d3c",
+      "size": 204893202,
+      "sha256": "e6e98f4987d4991bde62f1c8f483f1ea4821191a3f05ecd55ce6eb8513158598",
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.0/BiliFetch-1.11.0-portable.zip",
       "mirrors": [
         "https://github.com/yunhuaix/bili-/releases/download/v1.11.0/BiliFetch-1.11.0-portable.zip",
@@ -40,5 +40,5 @@
       ]
     }
   },
-  "signature": "WN6v1tEJsgDIoSas4CwJ3eywbGpIK5wdSfBuFSWQK3125syvGLsXjfWKxM6sMlI3DxMczFI+hcXxa6Stu90gBg=="
+  "signature": "YVdXrcp9RJDTFVB6/hxghTQTjgQKaNLBSJhTJ+H80ag6fk2nNzu0aRDZLRrvPFtwI+Xcfv0Rr5VOi4ZxLGljBg=="
 }
