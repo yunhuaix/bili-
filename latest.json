@@ -4,8 +4,8 @@
   "notes": "BiliFetch 1.10.7：恢复 B 站登录后的 4K/HDR/杜比/8K 画质识别，画质下拉按真实档位显示；B 站下载改为多连接并行，减少单连接限速。",
   "files": {
     "patch": {
-      "size": 622180,
-      "sha256": "bc7dfbd2a8587ec3ab7911f61f73d7303d99d1dee85e572a32cbbb94ed5e5438",
+      "size": 622331,
+      "sha256": "69e1391a859c961329417f63f880fbfd2be3cfa7566a9946e00e681aa74c55ee",
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.7/BiliFetch-1.10.7-patch.zip",
       "mirrors": [
         "https://github.com/yunhuaix/bili-/releases/download/v1.10.7/BiliFetch-1.10.7-patch.zip",
@@ -30,8 +30,8 @@
       ]
     },
     "win64": {
-      "size": 204886408,
-      "sha256": "aa07fb53378b12378aaa5ae4a97c8242fb915eac1bc7dbe27e66248435fad3ed",
+      "size": 204886559,
+      "sha256": "b20325bd72e40d5732c9ff0afc508c2fb400ecacf38ccd6cafac3d4e21928cf8",
       "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.10.7/BiliFetch-1.10.7-portable.zip",
       "mirrors": [
         "https://github.com/yunhuaix/bili-/releases/download/v1.10.7/BiliFetch-1.10.7-portable.zip",
@@ -39,5 +39,5 @@
       ]
     }
   },
-  "signature": "lXI28qrIgYcaxePMN4AR4NQrOeTllWfQ2S0fhl/mNBJeFJMLNHTUgTkD6eesc3fCZHN+Jm24SA/cywnYLsz5Ag=="
+  "signature": "k+go/yGorkiS11jnJUfndbobW+Ea8r9jIh6a3c6QoErCgBnW+t9H55TNo7xOViyOgLhAjawwZDEeVd2SMKKMDQ=="
 }
