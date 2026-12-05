@@ -6,10 +6,11 @@
     "patch": {
       "size": 636674,
       "sha256": "53010c247503b2d5436f9a683c01e5996f3a6a921e285a51893065afe707fc3c",
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-patch.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-v1.11.2-patch.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-patch.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-patch.zip"
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-v1.11.2-patch.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-v1.11.2-patch.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-v1.11.2-patch.zip"
       ],
       "from": [
         "1.9.2",
@@ -35,13 +36,14 @@
     "win64": {
       "size": 204901743,
       "sha256": "0023fe9eae581adf52a5b28c707585ff773814bd129d7dfc3dbc78258b4e3a01",
-      "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip",
       "mirrors": [
-        "https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip"
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.11.2/BiliFetch-1.11.2-portable.zip"
       ],
       "name": "BiliFetch-1.11.2-portable.zip"
     }
   },
-  "signature": "OtAJRyG97EYDGhYPP+/wY5khSWV6Vu3/bd/kxx3qM5qN++HglGv61KZAWmGv8uZUbOrjAUqpgcIKoDzG0xr8Bw=="
+  "signature": "VLvgklSGBbwxp7iUyMegXp11jPaagy9j3vMg2KhFJHUzDqST98dEKGLWGJGxTuBPrcraeYWDHKjHyEr/euPiBQ=="
 }
