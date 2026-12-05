@@ -1,8 +1,31 @@
 {
-  "current": "1.10.6",
-  "range": "v1.6.0 → v1.10.6",
+  "current": "1.10.7",
+  "range": "v1.6.0 → v1.10.7",
   "updated": "2026-12-05",
   "entries": [
+    {
+      "version": "1.10.7",
+      "date": "2026-12-05",
+      "title": "B站 4K/HDR 画质恢复，下载提速",
+      "tags": [
+        "修复",
+        "B站",
+        "下载"
+      ],
+      "summary": "修复登录后 B 站 4K/HDR/杜比/8K 档位识别不到、画质被固定在 2K 的问题；B 站下载改为多连接并行，减少单连接限速。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "解析 B 站时补上 fourk=1 请求参数，登录后重新识别 4K 超清、HDR 真彩、杜比视界和 8K 超高清。",
+            "画质下拉和结果卡片按 B 站真实 qn 档位显示，不再只按高度合并；4K、HDR、杜比、8K 可以单独选择。",
+            "顶部画质不再被旧版保存的 1440P/2K 固定，解析后按视频实际档位自动选中。",
+            "下载选择器按 qn 精确指定，避免选了 HDR 却下到普通 4K。",
+            "B 站视频改为多连接 Range 下载，视频流和音频流并行拉取；直链失效时自动回退到 yt-dlp。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.10.6",
       "date": "2026-12-05",
@@ -933,5 +956,5 @@
       ]
     }
   ],
-  "signature": "0xwjgqPjNpx2hIrhEiOknADiKvZtORFFVOMOhRkGodzl9KuWCfXwZ+iFRPIkiI+hGBfnQd1SRCjQFacegpuNCA=="
+  "signature": "QTB/a0iGpJsRYGpz+mA0qjmNGi7xvoS75IcbwwEEY0uAvFFS9CuIOyg/1b6jYGD4IkyC8/Qv7Fu8G4dmrBaTAw=="
 }
