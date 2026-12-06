@@ -1,8 +1,35 @@
 {
-  "current": "1.14.0",
-  "range": "v1.6.0 → v1.14.0",
+  "current": "1.14.1",
+  "range": "v1.6.0 → v1.14.1",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.14.1",
+      "date": "2026-12-07",
+      "title": "代码结构整理与维护性优化",
+      "tags": [
+        "优化",
+        "维护"
+      ],
+      "summary": "更新中心、抖音解析和 yt-dlp 下载链路完成模块化整理，功能与界面保持不变，后续维护和问题定位更清晰。",
+      "sections": [
+        {
+          "label": "结构整理",
+          "items": [
+            "软件更新页的检查、下载、暂停、取消和覆盖更新逻辑独立成更新中心模块，页面行为和按钮状态保持不变。",
+            "抖音解析拆分为媒体解析与下载两层，登录、隐藏窗口和预热流程保持原样。",
+            "yt-dlp 按进程、解析、下载、临时文件和错误提示拆分，对外调用方式和下载结果不变。"
+          ]
+        },
+        {
+          "label": "稳定性",
+          "items": [
+            "回归覆盖更新下载、抖音解析与图集、B 站兜底、IPC 安全和卸载等流程。",
+            "安装版与便携版继续使用同一版本号同步发布，旧版本可直接用补丁包更新。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.14.0",
       "date": "2026-12-07",
@@ -1610,5 +1637,5 @@
       ]
     }
   ],
-  "signature": "bz7Fv2vbZbMlAaQo7PAzFs82dtTBIP9JqiqN7CbSFTELVq8Uzglj6HySa9rh4O1h74MCxXZaeKyRRxBk4YgyAQ=="
+  "signature": "ZK6v5XXExfsLUoX3d9d9zzXFVj/qAZ+041P8w97Ta/9CQI7SS73HCyqHTPJ/a7ooGGwuCMsomzZnxEKFbU9sBA=="
 }
