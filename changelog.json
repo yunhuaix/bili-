@@ -1,8 +1,28 @@
 {
-  "current": "1.13.3",
-  "range": "v1.6.0 → v1.13.3",
+  "current": "1.13.4",
+  "range": "v1.6.0 → v1.13.4",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.13.4",
+      "date": "2026-12-06",
+      "title": "YouTube 验证提示更清楚",
+      "tags": [
+        "优化",
+        "提示"
+      ],
+      "summary": "YouTube 要求登录验证时改为中文说明，并提示导入 YouTube Cookie，不再直接显示底层英文报错。",
+      "sections": [
+        {
+          "label": "错误提示",
+          "items": [
+            "遇到“Sign in to confirm you're not a bot”时，提示当前没有可用的 YouTube 登录状态。",
+            "提示在“设置 → 安全与数据 → 导入 cookies.txt”导入 YouTube Cookie 后重试。",
+            "网络不可达、证书失败等提示保持原有中文说明。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.13.3",
       "date": "2026-12-06",
@@ -1382,5 +1402,5 @@
       ]
     }
   ],
-  "signature": "Q1VJ8GnIQ9zDXyKBzAG3SbwuBI5rH5U3K8BVsAK7TRbgEGzczQ5/V+IzfftNQgYFGwYtFBTZXQgeTW2MS8UYDg=="
+  "signature": "BpyDhXbNUFLBkV+QlGspsVwXhn/qpS0HQlitFEWYff6VgvSDSEkWFUjzx3FfOQhwwzGNSIeWXAcWe76F+KceAA=="
 }

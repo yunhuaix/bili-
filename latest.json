@@ -1,18 +1,18 @@
 {
-  "version": "1.13.3",
+  "version": "1.13.4",
   "published_at": "2026-12-06",
-  "title": "取消自动系统代理",
-  "notes": "移除自动读取 Windows 系统代理和向 yt-dlp 注入代理参数，避免代理证书拦截导致解析中断；需要代理时请使用 TUN/全局模式。",
+  "title": "YouTube 验证提示更清楚",
+  "notes": "YouTube 要求登录验证时改为中文说明，并提示导入 YouTube Cookie；不再直接显示底层英文报错。",
   "files": {
     "patch": {
-      "size": 671387,
-      "sha256": "20a83472b207716cd82e7df05b8e1e1e9eab24f0b294459fd87adcb3d07fa64a",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-v1.13.3-patch.zip",
-      "name": "BiliFetch-v1.13.3-patch.zip",
+      "size": 672007,
+      "sha256": "e0d580d451ee8cd6438b00344b437e6f7ff8773a2f0f40e609f2aa8665322bb6",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-v1.13.4-patch.zip",
+      "name": "BiliFetch-v1.13.4-patch.zip",
       "mirrors": [
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-v1.13.3-patch.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-v1.13.3-patch.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-v1.13.3-patch.zip"
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-v1.13.4-patch.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-v1.13.4-patch.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-v1.13.4-patch.zip"
       ],
       "from": [
         "1.12.0",
@@ -45,33 +45,34 @@
         "1.12.1",
         "1.13.0",
         "1.13.1",
-        "1.13.2"
+        "1.13.2",
+        "1.13.3"
       ]
     },
     "win64": {
-      "size": 204945603,
-      "sha256": "eb71a32b2e177f40e70a52332d9ee57e0c60d13e89782ad3337d7cffe67dae14",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-1.13.3-portable.zip",
-      "name": "BiliFetch-1.13.3-portable.zip",
+      "size": 204946369,
+      "sha256": "32c84a68da200eb7c67d48f3be0268c7fbbca9640ac9358324a576281e08ea3f",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-1.13.4-portable.zip",
+      "name": "BiliFetch-1.13.4-portable.zip",
       "mirrors": [
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-1.13.3-portable.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-1.13.3-portable.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-1.13.3-portable.zip"
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-1.13.4-portable.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-1.13.4-portable.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-1.13.4-portable.zip"
       ]
     },
     "setup": {
-      "size": 204657279,
-      "sha256": "2b79c53d86ddc7bbdde079776eb3d4cf8e39375b2c756a52d62a56fc7fd24934",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-Setup-1.13.3.exe",
-      "name": "BiliFetch-Setup-1.13.3.exe",
+      "size": 204658122,
+      "sha256": "2202740cccda7a42cc919810ae2f875899784b6d1b80502f69e95d7a5e3e17c1",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-Setup-1.13.4.exe",
+      "name": "BiliFetch-Setup-1.13.4.exe",
       "mirrors": [
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-Setup-1.13.3.exe",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-Setup-1.13.3.exe",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.3/BiliFetch-Setup-1.13.3.exe"
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-Setup-1.13.4.exe",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-Setup-1.13.4.exe",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.4/BiliFetch-Setup-1.13.4.exe"
       ]
     }
   },
-  "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.13.3",
+  "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.13.4",
   "manifest": "https://raw.githubusercontent.com/yunhuaix/bili-/main/latest.json",
-  "signature": "/RY67Di1WKDBEb/42Sq3HBC/37b+YDI1jGD6WTj/m0M+uMljGaYetyRQJ6BasWQ3YNw57oxXULPhjGD3zGzwBw=="
+  "signature": "kYNsk0Qb5EPo9P/5J6VuV/wEb78kTIrJLAt4QBCsoreNTFHtFZoom2HHEOtcUof++7nonK1Jab84mxQM2E2aDg=="
 }
