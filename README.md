@@ -12,7 +12,7 @@
   <a href="https://github.com/yunhuaix/bili-/releases/latest"><img src="https://img.shields.io/github/v/release/yunhuaix/bili-?style=flat-square&color=2ea043&label=release" alt="Release" /></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square" alt="Windows 10 / 11" />
   <img src="https://img.shields.io/badge/Electron-45-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron 45" />
-  <img src="https://img.shields.io/badge/yt--dlp-2026.11.23-FF6B6B?style=flat-square" alt="yt-dlp" />
+  <img src="https://img.shields.io/badge/yt--dlp-2026.12.06-FF6B6B?style=flat-square" alt="yt-dlp" />
   <img src="https://img.shields.io/badge/license-MIT-97CA00?style=flat-square" alt="MIT License" />
 </p>
 
@@ -38,6 +38,8 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 
 ## 为什么用 BiliFetch
 
+- **1.13.0 作者主页与开机自启动。** 设置 → 关于新增“作者主页”，点击用系统浏览器打开 GitHub；设置页新增“启动与更新 → 开机自启动”，登录 Windows 后自动启动 BiliFetch。
+- **1.12.1 B 站解析兜底。** yt-dlp 因 B 站页面改版读取失败时，自动改用 B 站公开接口继续解析和下载；内置 yt-dlp 更新到 2026.12.06。
 - **1.12.0 设置自动保存与深色模式。** 设置页改完即自动保存，不再需要点“保存设置”；外观支持跟随 Windows 系统、浅色和深色三种模式，系统切换深浅色时界面会立即同步，侧栏、卡片、弹窗、更新页和更新日志都已适配深色。
 - **1.11.9 更新下载进度优化。** 点下载后立即显示准备、连接和选源状态，进度条不再长时间不动；复用已验签清单并把镜像探测改为首个成功后 0.8 秒内开始，减少开始前的等待。
 - **1.11.8 抖音首次解析稳定性修复。** 第一次页面空白时复用已验证的临时会话重建解析窗，解析失败自动补一次，短链失败自动重试；只有空白页才重建，已经出现标题或视频的慢页面继续等图片，不再在 9 秒时被打断。
@@ -210,7 +212,7 @@ test/                后端与更新下载测试
 
 - Electron 45
 - 原生 Node.js 后端，无 Express、无本地 HTTP 服务
-- yt-dlp 2026.11.23（Windows 版）
+- yt-dlp 2026.12.06（Windows 版）
 - ffmpeg 4.1（Windows 版）
 - qrcode
 
@@ -246,4 +248,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · Secure Edition · v1.12.0</sub></p>
+<p align="center"><sub>BiliFetch · Secure Edition · v1.13.0</sub></p>
