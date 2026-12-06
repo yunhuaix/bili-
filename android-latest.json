@@ -1,23 +1,23 @@
 {
-  "version": "1.2.0",
-  "versionCode": 3,
-  "published_at": "2026-12-06T18:53:00+08:00",
-  "announcement": "BiliFetch Android 1.2.0：B 站 4K/HDR/杜比/8K 画质补齐，默认最高画质。",
-  "notes": "1. B 站画质列表补齐 8K 超高清、杜比视界、HDR 真彩和 4K 超清，不再只显示到 1080P。\n2. 默认画质改为“最高画质”，解析后自动选择当前账号可用的最高档位。\n3. 未登录时如果高清 DASH 只给到 480P，会自动尝试 720P 单文件播流。\n4. 同时请求网页播流和旧版播流接口，减少登录后仍看不到 4K/HDR 的情况。\n5. 4K/HDR/8K 需要登录大会员账号；没有权限时会自动回退并提示。",
+  "version": "1.2.1",
+  "versionCode": 4,
+  "published_at": "2026-12-06T19:45:00+08:00",
+  "announcement": "BiliFetch Android 1.2.1：修复 1.2.0 解析大概率失败，补 WBI、412 与移动页兜底，保留 4K/HDR/8K。",
+  "notes": "1. 修复 1.2.0 把播流 data 对象当成完整响应、导致解析直接报“播流数据为空”的问题。\n2. 修正 WBI 64 位混淆表，登录态请求不再因为签名错误被判定为风控。\n3. 解析改为旧播流接口优先，登录态再用 WBI 补 4K/HDR/杜比/8K。\n4. 遇到 412 自动刷新访客标识、补浏览器 Cookie 后重试，并增加移动页 720P 兜底。\n5. 某一路视频流地址为空时自动换编码或下一档，durl 多条地址逐条查找。\n6. 继续支持 8K、杜比视界、HDR、4K，默认“最高画质”。",
   "apk": {
-    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.0/BiliFetch-Android-1.2.0.apk",
+    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk",
     "urls": [
-      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.0/BiliFetch-Android-1.2.0.apk",
-      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.0/BiliFetch-Android-1.2.0.apk",
-      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.0/BiliFetch-Android-1.2.0.apk",
-      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.0/BiliFetch-Android-1.2.0.apk"
+      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk",
+      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk",
+      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk",
+      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk"
     ],
-    "size": 5938778,
-    "sha256": "0c491b805e69bc63a44ea095b4f1ad471a56aeed334894052d631747f6d98be6"
+    "size": 5947134,
+    "sha256": "431d420ff1f30fd44e5f659a97e0ea7ca4160807b15c4f9b2b9552c0b94a0c5b"
   },
   "source": {
-    "name": "BiliFetch-Android-1.2.0-source.zip",
-    "size": 652948,
-    "sha256": "6c01ef246b2e0ec51b0c00b7784cb40d2bf4a35076ec0f771e0c1d8f07ff57a8"
+    "name": "BiliFetch-Android-1.2.1-source.zip",
+    "size": 507351,
+    "sha256": "881ae93b25443e05e5e261abc6d4e737748eeb3eccf11ceb03d9b5110cdf0a0f"
   }
 }
