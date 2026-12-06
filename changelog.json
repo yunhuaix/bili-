@@ -1,10 +1,36 @@
 {
-  "current": "1.11.7",
-  "range": "v1.6.0 → v1.11.7",
+  "current": "1.11.8",
+  "range": "v1.6.0 → v1.11.8",
   "updated": "2026-12-06",
   "entries": [
     {
-      "version": "1.11.7",
+      "version": "1.11.8",
+      "date": "2026-12-06",
+      "title": "抖音首次解析稳定性修复",
+      "tags": [
+        "修复",
+        "抖音"
+      ],
+      "summary": "修复抖音图文第一次解析偶尔失败、需要点第二次才成功的问题。",
+      "sections": [
+        {
+          "label": "首次解析",
+          "items": [
+            "第一次页面空白时，复用已经通过验证的临时会话重建解析窗，不再新建会话丢掉验证 Cookie。",
+            "解析失败会自动补一次，等同于用户点第二次，但不会先把失败结果抛出来。",
+            "短链第一次打开失败也会自动重试；图文页不再跳转到没有图片数据的移动分享页。"
+          ]
+        },
+        {
+          "label": "等待策略",
+          "items": [
+            "只有页面完全空白才重建解析窗；已经出现标题或视频的慢页面继续等图片，不再在 9 秒时被打断。"
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.11.8",
       "date": "2026-12-06",
       "title": "抖音图集无水印、下载提速与首解析修复",
       "tags": [
@@ -1172,5 +1198,5 @@
       ]
     }
   ],
-  "signature": "JT/gbsxBWFpWlq+kHo/LKkqQc7Y1uRBodrwxn8IXNzWU2RLV8RLXrkMlGrnxy3v4LrfHz7COJDsMugri0BxKBA=="
+  "signature": "ZlXJPlihiZIpgiJK27CVrg9f6FdZPWojZ6x5mV+FdDryO42AcVbQXZ72UvmadCpSVxVr/ZhTLoMSI/idwf4tCw=="
 }
