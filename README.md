@@ -38,6 +38,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 
 ## 为什么用 BiliFetch
 
+- **1.13.2 抖音解析提速。** 隐藏解析窗提前读取页面 SSR，轮询间隔缩短；清晰度菜单和大小探测设置等待上限，粘贴链接后更快出现下载选项。
 - **1.13.1 下载并发与网络兼容。** B 站 DASH 视频提升到 8 路、音频 4 路；yt-dlp 分片并发提升到 12、8 MB Range 分块；自动复用 Windows 系统代理，YouTube 解析失败时提示网络不可达。
 - **1.13.0 作者主页与开机自启动。** 设置 → 关于新增“作者主页”，点击用系统浏览器打开 GitHub；设置页新增“启动与更新 → 开机自启动”，登录 Windows 后自动启动 BiliFetch。
 - **1.12.1 B 站解析兜底。** yt-dlp 因 B 站页面改版读取失败时，自动改用 B 站公开接口继续解析和下载；内置 yt-dlp 更新到 2026.12.06。
@@ -249,4 +250,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · Secure Edition · v1.13.1</sub></p>
+<p align="center"><sub>BiliFetch · Secure Edition · v1.13.2</sub></p>
