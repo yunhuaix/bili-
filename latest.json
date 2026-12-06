@@ -5,8 +5,8 @@
   "notes": "下载前自动测速并排序镜像，按实测速度把分段分配给前几条线路；慢线路自动降权，分段从断点切换到更快线路。",
   "files": {
     "patch": {
-      "size": 676885,
-      "sha256": "eda916e945c810ab983d6ff7c055b96b138cca72e5e9002c20e287e4383b964d",
+      "size": 676883,
+      "sha256": "0958f3cf67687a33a4bed275d3d691a6d3771b55218c673fa2e25019627af4c2",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.9/BiliFetch-v1.13.9-patch.zip",
       "name": "BiliFetch-v1.13.9-patch.zip",
       "mirrors": [
@@ -56,7 +56,7 @@
     },
     "win64": {
       "size": 204951875,
-      "sha256": "a4010045a367c55998847d0d6dc031d5fc754b2fc999a487771a3a878e271c8b",
+      "sha256": "956aee6cde6477f3dfb997f9ab132ebe06b09b8190eb1e9e95318b339aa19446",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.9/BiliFetch-1.13.9-portable.zip",
       "name": "BiliFetch-1.13.9-portable.zip",
       "mirrors": [
@@ -66,8 +66,8 @@
       ]
     },
     "setup": {
-      "size": 204662328,
-      "sha256": "828e99e08da01aa441014492a8b0209f5ee0ec2804a4c1487afee717327ab9e5",
+      "size": 204662331,
+      "sha256": "a0adc4e9f848762d19741e0b939d143fb9f9d58a8185a299412d94eda049900c",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.13.9/BiliFetch-Setup-1.13.9.exe",
       "name": "BiliFetch-Setup-1.13.9.exe",
       "mirrors": [
@@ -79,5 +79,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.13.9",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
-  "signature": "njWok/tHB6QRtKAJ9QQdoyWgtiYP+CdNUVVUEbGbsPV7XlykUaYaXccyX7jg6WK2tlqB4tGW3FKfVcSC+6FUAw=="
+  "signature": "iCaI7lxa29iXBE0TI4xkarKRCIayDmFcrcrU8YxgKaJmW1hgjxWlu33o5zDDNu3KAcwWQsplObzWMEr1p5prCg=="
 }
