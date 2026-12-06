@@ -1,8 +1,35 @@
 {
-  "current": "1.13.0",
-  "range": "v1.6.0 → v1.13.0",
+  "current": "1.13.1",
+  "range": "v1.6.0 → v1.13.1",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.13.1",
+      "date": "2026-12-06",
+      "title": "下载并发与网络兼容",
+      "tags": [
+        "优化",
+        "网络"
+      ],
+      "summary": "B 站多连接和 yt-dlp 分片并发提升；自动复用 Windows 系统代理，YouTube 网络不可达时给出明确提示。",
+      "sections": [
+        {
+          "label": "下载速度",
+          "items": [
+            "B 站 DASH 直链视频并发从 4 路提升到 8 路，音频从 3 路提升到 4 路，减少单连接被限速。",
+            "yt-dlp 分片并发从 8 提升到 12，HTTP Range 块从 4 MB 提升到 8 MB，并放宽重试次数和连接超时。",
+            "多连接下载的分段失败会自动重试当前分段，不再因为一个小分段失败重下整段。"
+          ]
+        },
+        {
+          "label": "网络兼容",
+          "items": [
+            "自动读取 Windows 系统代理（Internet 选项）并传递给 yt-dlp，减少系统浏览器能打开、软件却解析不到的情况。",
+            "YouTube 在当前网络不可达时，提示需要可访问 YouTube 的网络或系统代理，不再只显示底层超时。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.13.0",
       "date": "2026-12-06",
@@ -1303,5 +1330,5 @@
       ]
     }
   ],
-  "signature": "BpyDhXbNUFLBkV+QlGspsVwXhn/qpS0HQlitFEWYff6VgvSDSEkWFUjzx3FfOQhwwzGNSIeWXAcWe76F+KceAA=="
+  "signature": "OXcNHwOKJjgG0GR00/Ijnsly5h9bQbOXbfvcS7eDutpUmeBXycw8sP7NouPLS7AwSPV9Ai3I4WhDfw/k7GRVAw=="
 }
