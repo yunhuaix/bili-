@@ -5,8 +5,8 @@
   "notes": "修复抖音图文第一次解析偶尔失败、需要点第二次才成功的问题；空白页会复用已验证会话重建，解析失败自动补一次，短链失败也会重试。",
   "files": {
     "patch": {
-      "size": 655293,
-      "sha256": "a2d70946547dcf44da7391531d07137068a1ed0c26b083c47eaa3cf620133665",
+      "size": 655518,
+      "sha256": "3cf2003a639f1b236eda623eb9a451533b2070d3bd7aba639ab980ac352f7887",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.8/BiliFetch-v1.11.8-patch.zip",
       "from": [
         "1.10.0",
@@ -41,8 +41,8 @@
       ]
     },
     "win64": {
-      "size": 204921906,
-      "sha256": "fb3d687dcd8c473e26ddbc12a7055d46b363babd9b676ffb7aa83de1fe9402d1",
+      "size": 204922266,
+      "sha256": "f69ecbfb17ecfdd984bdb5613da14406010042b73c65cb05590d66009f797bb1",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.8/BiliFetch-1.11.8-portable.zip",
       "name": "BiliFetch-1.11.8-portable.zip",
       "mirrors": [
@@ -52,8 +52,8 @@
       ]
     },
     "setup": {
-      "size": 204630927,
-      "sha256": "541da23ad05512cc0f6920153b6a5793444f03f9a9a926a40e01b66ff14bb60f",
+      "size": 204630868,
+      "sha256": "6b95e649251a17b388a98fa28090cb9b1456d3b282317fa84f8ace132797723e",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.11.8/BiliFetch-Setup-1.11.8.exe",
       "name": "BiliFetch-Setup-1.11.8.exe",
       "mirrors": [
@@ -65,5 +65,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.11.8",
   "manifest": "https://raw.githubusercontent.com/yunhuaix/bili-/main/latest.json",
-  "signature": "cOf/wXfXXkxq6Z5oHv8oKBW0zkArGMuv9QhJNG5nAvmQsUrGzOs3mQer5KULvFqbMy0wkf+PW0R+3iBUB4XOAQ=="
+  "signature": "xJFvsHzULEGSN67pLEDS47iCyJLI+4LQWGlad2wdqSylkA5tRQAGkMvOqK7kwPlwIi2fdU3WRENsjpMMfo3JBg=="
 }
