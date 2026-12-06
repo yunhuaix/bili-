@@ -1,8 +1,40 @@
 {
-  "current": "1.13.8",
-  "range": "v1.6.0 → v1.13.8",
+  "current": "1.13.9",
+  "range": "v1.6.0 → v1.13.9",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.13.9",
+      "date": "2026-12-06",
+      "title": "更新线路自动测速",
+      "tags": [
+        "优化",
+        "更新"
+      ],
+      "summary": "下载前自动测速所有镜像，按实测速度把分段分配给前几条线路，慢线路自动切换。",
+      "sections": [
+        {
+          "label": "自动选路",
+          "items": [
+            "完整包下载前并发测速，按实际传输速度排序，不再固定依赖某一条镜像。",
+            "首个线路探测成功后继续收集一小段其他线路，避免只拿到一条慢线路就开跑。"
+          ]
+        },
+        {
+          "label": "分段调度",
+          "items": [
+            "分段按速度比例分配给前几条可用线路，不再让所有分段挤在同一条线路上。",
+            "某条线路持续低于速度阈值时，该分段自动换到更快的线路，并从已下载位置续传。"
+          ]
+        },
+        {
+          "label": "界面提示",
+          "items": [
+            "准备阶段显示“正在自动测速选择最快线路”，不用再手动改镜像地址。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.13.8",
       "date": "2026-12-06",
@@ -1504,5 +1536,5 @@
       ]
     }
   ],
-  "signature": "AupV8NKJMpJlr7hse3vvcazH4a6xkiqeqFVXoht2pBIOMByXJdebx5OM1DeIH3OmfocQ0hzI6x5UGulagq2tBA=="
+  "signature": "stV3bP8GXk2Eg2LV2uKKl+UbsMRc9CsIdwBeGQJE0QL5navqQW+i3OFaW7p1AGWqNFUUAEeUAa4GiTcRjjqtBw=="
 }
