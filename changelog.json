@@ -1,8 +1,33 @@
 {
-  "current": "1.12.0",
-  "range": "v1.6.0 → v1.12.0",
+  "current": "1.12.1",
+  "range": "v1.6.0 → v1.12.1",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.12.1",
+      "date": "2026-12-06",
+      "title": "B 站解析兜底",
+      "tags": [
+        "修复",
+        "解析"
+      ],
+      "summary": "yt-dlp 读不到 B 站页面信息时自动切换公开接口，避免解析直接失败。",
+      "sections": [
+        {
+          "label": "B 站解析",
+          "items": [
+            "当 yt-dlp 因 B 站页面改版报 “Unable to extract initial state” 时，自动改用 B 站 view + playurl 公开接口继续解析。",
+            "兜底解析同样支持视频标题、UP 主、封面、时长和可用画质的下载，不再把 yt-dlp 的 GitHub 报错直接丢给用户。"
+          ]
+        },
+        {
+          "label": "解析引擎",
+          "items": [
+            "内置 yt-dlp 更新到 2026.12.06，其他站点的解析兼容性一并更新。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.12.0",
       "date": "2026-12-06",
@@ -1251,5 +1276,5 @@
       ]
     }
   ],
-  "signature": "Cd1Qpo7DM6avm2J6wSo+MXaL8y56QX2WA/BzLKJHcA9mtShjWOZS5tRbfMnfk+9gjOQ8Sz2otxHKRteQLf0nDQ=="
+  "signature": "66jMNL81OIXEB7PDqNVIYy5ogMdJCB7c4jisxEiOYlvY9cOqjmAQfUKnMlli8XwTvtXpzCARx6kXSUQ3W2UFAg=="
 }
