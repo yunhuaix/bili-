@@ -1,8 +1,43 @@
 {
-  "current": "1.11.6",
-  "range": "v1.6.0 → v1.11.6",
+  "current": "1.11.7",
+  "range": "v1.6.0 → v1.11.7",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.11.7",
+      "date": "2026-12-06",
+      "title": "抖音图集无水印、下载提速与首解析修复",
+      "tags": [
+        "修复",
+        "抖音",
+        "下载"
+      ],
+      "summary": "修复抖音图集保存到带作者抖音号的水印图、图集下载慢，以及第一次解析容易失败、耗时过长的问题。",
+      "sections": [
+        {
+          "label": "无水印原图",
+          "items": [
+            "图片地址优先使用 origin_url、image_no_watermark_url、url_list 等干净地址，~tplv-dy-water-v2 水印地址只作为最后兜底。",
+            "即使接口把水印地址排在前面，保存的 01、02... 原图也会先取无水印版本，不再带别人的抖音号。"
+          ]
+        },
+        {
+          "label": "图集下载",
+          "items": [
+            "图集图片和动态视频改为 4 路并发下载，文件名仍按作品原始顺序 01、02... 和 02_动态.mp4 生成。",
+            "11 张图集实测下载时间明显缩短；进度、失败重试和取消逻辑保持不变。"
+          ]
+        },
+        {
+          "label": "首次解析",
+          "items": [
+            "图文页改用独立临时会话并复用，避开主会话积累的风控状态；第一次解析就不再返回空白页。",
+            "解析页允许 about:blank、blob、data 子框架，修复验证页被导航拦截后只剩空白 HTML 的问题。",
+            "隐藏页只保留脚本和数据请求，拦截图片、视频、字体和样式表；失败时自动重建解析窗。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.11.6",
       "date": "2026-12-06",
@@ -1137,5 +1172,5 @@
       ]
     }
   ],
-  "signature": "io04i0L9SziWNj/4/WJFrBgztDnz4Wd66LMgEYGjMRFnBUh5NfmG1VTiB5IsTQvFqdpYF1rwySCW1n9SSAmOAg=="
+  "signature": "JT/gbsxBWFpWlq+kHo/LKkqQc7Y1uRBodrwxn8IXNzWU2RLV8RLXrkMlGrnxy3v4LrfHz7COJDsMugri0BxKBA=="
 }
