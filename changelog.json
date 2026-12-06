@@ -1,8 +1,34 @@
 {
-  "current": "1.13.7",
-  "range": "v1.6.0 → v1.13.7",
+  "current": "1.13.8",
+  "range": "v1.6.0 → v1.13.8",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.13.8",
+      "date": "2026-12-06",
+      "title": "更新日志同步地址修复",
+      "tags": [
+        "修复",
+        "优化"
+      ],
+      "summary": "在线日志和更新清单改用 refs/heads/main 地址，绕过 GitHub 分支缓存，避免读到旧签名日志。",
+      "sections": [
+        {
+          "label": "同步地址",
+          "items": [
+            "在线日志和更新清单改用 refs/heads/main 直链，不再使用可能命中缓存的分支地址。",
+            "保留 ghfast、gh-proxy 和 jsDelivr 镜像，仍按版本号取最高的一份。"
+          ]
+        },
+        {
+          "label": "回退体验",
+          "items": [
+            "1.13.7 的本地缓存、内置日志回退和中性提示继续保留。",
+            "网络不可用时不会显示“同步失败”红色提示。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.13.7",
       "date": "2026-12-06",
@@ -1477,5 +1503,5 @@
       ]
     }
   ],
-  "signature": "gAH+Dmayi2h0kS+aD1zTcJ1g5uU7klCRk56MXvbcNdwOwQwaww9PHkDFySx1OIejuVbJrr2xRMfgjB7hlLgoAA=="
+  "signature": "Y2f/5r9RghksACPVUD9xz5RdEaDc+GVp2n9+U8egJw3Rts0yF/bknsLFTlDUMpqxT+3dwMd1/qWY1v1DC20yBg=="
 }
