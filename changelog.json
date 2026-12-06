@@ -1,8 +1,34 @@
 {
-  "current": "1.14.1",
-  "range": "v1.6.0 → v1.14.1",
+  "current": "1.14.2",
+  "range": "v1.6.0 → v1.14.2",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.14.2",
+      "date": "2026-12-07",
+      "title": "下载传输层统一与稳定性优化",
+      "tags": [
+        "优化",
+        "稳定性"
+      ],
+      "summary": "B 站、抖音、多连接下载和更新包下载统一使用同一套 HTTP 传输层，Range、超时和取消处理更一致，下载行为和提示保持原样。",
+      "sections": [
+        {
+          "label": "传输层统一",
+          "items": [
+            "B 站接口、抖音直链、多连接下载和更新包分段下载共用一套请求、Range 校验、超时和取消逻辑，减少重复实现。",
+            "B 站请求、抖音图片和视频、yt-dlp 多连接下载、更新包断点续传的下载方式与错误提示保持原样。"
+          ]
+        },
+        {
+          "label": "稳定性",
+          "items": [
+            "完善跳转、连接提前关闭、分段内容不完整和取消下载的处理，失败时及时清理残片。",
+            "新增 HTTP 传输层回归测试，覆盖超时、跳转、Range、截断和取消。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.14.1",
       "date": "2026-12-07",
@@ -1637,5 +1663,5 @@
       ]
     }
   ],
-  "signature": "ZK6v5XXExfsLUoX3d9d9zzXFVj/qAZ+041P8w97Ta/9CQI7SS73HCyqHTPJ/a7ooGGwuCMsomzZnxEKFbU9sBA=="
+  "signature": "zo6K+e4Psey6OsVB1yuJumDv2XQXEgze3eGmSpz1Id7XFMXZjgHhuN3KHxOjYunsJFQC8nte39QaGSnxVjGoCw=="
 }
