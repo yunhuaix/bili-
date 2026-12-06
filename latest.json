@@ -5,8 +5,8 @@
   "notes": "已下载更新可跨重启恢复，下载可取消；检查更新更快，镜像探测更省流量。",
   "files": {
     "patch": {
-      "size": 681952,
-      "sha256": "1811349551fbec6ec1d499727067746e68f605435769484b2d83f8775434df8c",
+      "size": 682692,
+      "sha256": "4bebaad74339c8d07cd46aaca15b04479e836143bdd8e7871077d257924502e9",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.14.0/BiliFetch-v1.14.0-patch.zip",
       "name": "BiliFetch-v1.14.0-patch.zip",
       "mirrors": [
@@ -57,8 +57,8 @@
       ]
     },
     "win64": {
-      "size": 204957107,
-      "sha256": "118daac079753f7da6df08f659dc6f74b586e908d6da5e99ccd5c17e20bc9624",
+      "size": 204958032,
+      "sha256": "ee84ecfdba2cfc259b6ebfb31b408409ebd25b03d24d2e736ff253dc31fe88a9",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.14.0/BiliFetch-1.14.0-portable.zip",
       "name": "BiliFetch-1.14.0-portable.zip",
       "mirrors": [
@@ -68,8 +68,8 @@
       ]
     },
     "setup": {
-      "size": 204665764,
-      "sha256": "054d5f1541fc873ead91697e02d5683259172a55307a4e1b963106a76ba164e7",
+      "size": 204666889,
+      "sha256": "c1455f75e085feac7b99e2466d0aa70ee5b4dac44ae66ff8a7d04907406f9105",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.14.0/BiliFetch-Setup-1.14.0.exe",
       "name": "BiliFetch-Setup-1.14.0.exe",
       "mirrors": [
@@ -81,5 +81,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.14.0",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
-  "signature": "fO6cRIFqvMW1+8++eNlZi/2tl86TGSENv3rQxIJ0nIJSt8Gfu0SUcP3PUn0XzfAX5TmLkzp5hP00RNdE0g45Bg=="
+  "signature": "cEZ40iit2wGhNksSo1XmHh6Qh4r86UnJorsVAEFL7Wgbed3I9kqR2SIba4K5Yb5vwDfW2liFHGs3rE8PVfXpAg=="
 }
