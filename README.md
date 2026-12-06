@@ -38,6 +38,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 
 ## 为什么用 BiliFetch
 
+- **1.11.6 抖音动态图识别修复。** 动态图作品同时带 image_post_info.images 静态摘要和 images[].video 动态条目时，优先识别含动态视频的 images，不再被静态封面覆盖；动态部分按 01_动态.mp4 同序号保存。
 - **1.11.5 抖音图文数量与动态图修复。** 新版 note 页直接解析 React Flight 里的完整作品详情，图片数量只按作品自己的 images 统计；表情包、贴纸、头像和评论图会被过滤，实际 11 张就显示 11 张。动态图视频兼容 playAddr[].src 和 video_list 动图1/动图2，静态图与 01_动态.mp4 同序号保存。
 - **1.11.4 抖音动态图与图集数量修复。** 图集优先读取作品自己的 image_post_info.images 并按图片 uri 去重，实际 11 张不再显示 28 张；动态图片会同时保存静态图和 01_动态.mp4 等同序号视频；安装向导许可页改为中文。
 - **1.11.3 更新下载加速与 404 修复。** 修复 1.11.2 补丁包地址导致的 404；更新包下载改为清单多源读取、512KB Range 测速、按大小 2–16 段并发、单段失败换源、断点续传和 SHA-256 校验，完整包不再只靠一条连接。
@@ -241,4 +242,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · Secure Edition · v1.11.5</sub></p>
+<p align="center"><sub>BiliFetch · Secure Edition · v1.11.6</sub></p>
