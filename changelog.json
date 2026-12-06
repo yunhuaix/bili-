@@ -17,7 +17,8 @@
           "label": "同步地址",
           "items": [
             "在线日志和更新清单优先读取 releases/latest/download 固定地址，资产随版本发布，不受分支缓存影响。",
-            "保留 ghfast、gh-proxy、refs 直链和 jsDelivr 回退，多源同时返回时按版本号取最高的一份。"
+            "保留 ghfast、gh-proxy、refs 直链和 jsDelivr 回退，多源同时返回时按版本号取最高的一份。",
+            "更新包下载首选改为实测更快的镜像，ghfast、gh-proxy 仅作备用线路。"
           ]
         },
         {
@@ -1503,5 +1504,5 @@
       ]
     }
   ],
-  "signature": "QpPXdn8PR5v3qDaLU0yBcuXKvdbYkUdx5SyOoIbOK1Rfp8Mwbxr6J8bq8Lre5xlg7W4r9vgbo51uJbVdWm73DA=="
+  "signature": "AupV8NKJMpJlr7hse3vvcazH4a6xkiqeqFVXoht2pBIOMByXJdebx5OM1DeIH3OmfocQ0hzI6x5UGulagq2tBA=="
 }
