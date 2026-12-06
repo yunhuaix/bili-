@@ -5,8 +5,8 @@
   "notes": "设置页新增作者主页入口，点击用系统默认浏览器打开 GitHub；设置页“启动与更新”新增开机自启动开关，登录 Windows 后自动启动 BiliFetch，并跟随系统真实启动项状态。",
   "files": {
     "patch": {
-      "size": 668548,
-      "sha256": "1f05bcb3f2e837fb990359f7f2f2009b8ea0295c10f261001d2255bbae8fab81",
+      "size": 668576,
+      "sha256": "c80f3d6f6491fe185176dcc13f9f9b492fa2054e3cfd5078ac677a4515f595bf",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.0/BiliFetch-v1.13.0-patch.zip",
       "name": "BiliFetch-v1.13.0-patch.zip",
       "mirrors": [
@@ -46,8 +46,8 @@
       ]
     },
     "win64": {
-      "size": 204942282,
-      "sha256": "68a3a2ec8202b1edc98f3de04a86776c1f7c27b680ffc7a794bb9392cd75bbdd",
+      "size": 204942324,
+      "sha256": "c934441766d962a9891d81eb1c34d6cbe921fc0dcb1ad79ea54593b5b00b52ae",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.0/BiliFetch-1.13.0-portable.zip",
       "name": "BiliFetch-1.13.0-portable.zip",
       "mirrors": [
@@ -57,8 +57,8 @@
       ]
     },
     "setup": {
-      "size": 204653529,
-      "sha256": "16114196f9ca29e18632861d2bc64dfa463d8c2588bb46f34fb983c4a9b1230d",
+      "size": 204653515,
+      "sha256": "94398c976f04550209ba69fbd53242fa4e57b8a3b2b6c34c35d32cccc1473d42",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.0/BiliFetch-Setup-1.13.0.exe",
       "name": "BiliFetch-Setup-1.13.0.exe",
       "mirrors": [
@@ -70,5 +70,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.13.0",
   "manifest": "https://raw.githubusercontent.com/yunhuaix/bili-/main/latest.json",
-  "signature": "3wx9E1dCXeb+5M1ZF5GmYvq+P0eDZv+fvfD3kYCUyfEZiX0vyIMLS9uXxDntF0UHT4WJetw0IBU5wFPZYMIdBg=="
+  "signature": "TBt+rCw5OzdDj8TBNu5B9gsvDkOVYlh7yxp94nj+H4G7RHEUQJZjfxrwPIVHG6MPIo91w/qgT3PaakCzGRVjDQ=="
 }
