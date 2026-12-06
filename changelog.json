@@ -11,13 +11,13 @@
         "修复",
         "优化"
       ],
-      "summary": "在线日志和更新清单改用 refs/heads/main 地址，绕过 GitHub 分支缓存，避免读到旧签名日志。",
+      "summary": "在线日志和更新清单优先读取 Release 固定地址，并保留 refs 直链与多镜像回退，避开 GitHub 分支缓存。",
       "sections": [
         {
           "label": "同步地址",
           "items": [
-            "在线日志和更新清单改用 refs/heads/main 直链，不再使用可能命中缓存的分支地址。",
-            "保留 ghfast、gh-proxy 和 jsDelivr 镜像，仍按版本号取最高的一份。"
+            "在线日志和更新清单优先读取 releases/latest/download 固定地址，资产随版本发布，不受分支缓存影响。",
+            "保留 ghfast、gh-proxy、refs 直链和 jsDelivr 回退，多源同时返回时按版本号取最高的一份。"
           ]
         },
         {
@@ -1503,5 +1503,5 @@
       ]
     }
   ],
-  "signature": "Y2f/5r9RghksACPVUD9xz5RdEaDc+GVp2n9+U8egJw3Rts0yF/bknsLFTlDUMpqxT+3dwMd1/qWY1v1DC20yBg=="
+  "signature": "QpPXdn8PR5v3qDaLU0yBcuXKvdbYkUdx5SyOoIbOK1Rfp8Mwbxr6J8bq8Lre5xlg7W4r9vgbo51uJbVdWm73DA=="
 }

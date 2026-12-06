@@ -2,11 +2,11 @@
   "version": "1.13.8",
   "published_at": "2026-12-06",
   "title": "更新日志同步地址修复",
-  "notes": "在线日志和更新清单改用 refs/heads 直链，绕过 GitHub 分支缓存；本地缓存和本地日志回退继续保留。",
+  "notes": "在线日志和更新清单优先读取 Release 固定地址，并保留 refs 直链和多镜像回退，避开 GitHub 分支缓存；本地缓存与内置日志回退继续保留。",
   "files": {
     "patch": {
-      "size": 676527,
-      "sha256": "f413b5ec611cfb84d47a959ef98a08c09fbc2fe2b4ec8873a4713dfd536a6136",
+      "size": 676635,
+      "sha256": "b0b8c71f5f51ed66e89db8ffc3dd1216484ea4ec8e7ad666b9d2de1707813fe4",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.8/BiliFetch-v1.13.8-patch.zip",
       "name": "BiliFetch-v1.13.8-patch.zip",
       "mirrors": [
@@ -54,8 +54,8 @@
       ]
     },
     "win64": {
-      "size": 204951357,
-      "sha256": "2dc521578b2becec0b1f5e35c08bcfe92e50d46e75bf65a66e190ef1d2789cc0",
+      "size": 204951477,
+      "sha256": "b5d1a8f3fd5e4fee5667cda4fd25bcde2a3963aeadbcba56e0f64b88ed7c7ffa",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.8/BiliFetch-1.13.8-portable.zip",
       "name": "BiliFetch-1.13.8-portable.zip",
       "mirrors": [
@@ -65,8 +65,8 @@
       ]
     },
     "setup": {
-      "size": 204661387,
-      "sha256": "ff696ad34618bbb6a3bdb015e9d99c6591b39ef80cec2e54a4cc9b75e961b109",
+      "size": 204661292,
+      "sha256": "f708fd922268195ad40caf7b8bc30950ad681176a0441bb1244d2d1f29dc7373",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.13.8/BiliFetch-Setup-1.13.8.exe",
       "name": "BiliFetch-Setup-1.13.8.exe",
       "mirrors": [
@@ -77,6 +77,6 @@
     }
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.13.8",
-  "manifest": "https://raw.githubusercontent.com/yunhuaix/bili-/refs/heads/main/latest.json",
-  "signature": "5fJgKNal+ebu6dz1LaQ8YOYqqMlyBLTfmWDnKl5GZ7l2TETRfcKi3C2od9EG2MzArlS1YFraAuaEpy9FHtufDQ=="
+  "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
+  "signature": "XWSvA9HvEkZV4ap0PNH+p+6kZokkQXFfVUNE4x2dXV6DUCqqs5FzwuYImk7pyjPh0vKQtdM69iK9KvAOqmNMDg=="
 }
