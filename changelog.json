@@ -1,8 +1,35 @@
 {
-  "current": "1.11.4",
-  "range": "v1.6.0 → v1.11.4",
+  "current": "1.11.5",
+  "range": "v1.6.0 → v1.11.5",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.11.5",
+      "date": "2026-12-06",
+      "title": "抖音图文数量与动态图修复",
+      "tags": [
+        "修复",
+        "抖音"
+      ],
+      "summary": "修复抖音图文把表情包算进图片数量、图片数量仍对不上，以及动态图片只保存固定封面的问题。",
+      "sections": [
+        {
+          "label": "抖音图文",
+          "items": [
+            "新版 note 页从 React Flight 流读取完整作品 aweme.detail，不再退回整页扫描；图片数量只按作品自己的 images 统计。",
+            "过滤表情包、贴纸、头像、评论图和小尺寸图片；作品实际 11 张就显示 11 张。",
+            "HTML 兜底不再扫描整页 douyinpic 地址，找不到精确作品图集时不再拿评论表情凑数。"
+          ]
+        },
+        {
+          "label": "动态图片",
+          "items": [
+            "动态图视频兼容 images[].video、playAddr[].src、video_list 动图1/动图2 等结构。",
+            "静态图照常保存，动态部分按同序号保存为 01_动态.mp4 等文件，不再只剩封面。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.11.4",
       "date": "2026-12-06",
@@ -1084,5 +1111,5 @@
       ]
     }
   ],
-  "signature": "be7urH9yah0zW9dkA87kPmMJ/sBA9JfKcNDrGDda4quMjd2MnEEF0qJ4bPwl2tATHjGvNXU10HpYjGTeFtjTBQ=="
+  "signature": "cPHXSGxkdXasXHvFSkGMg7HCV5dP8TV51jc/hoXVc6/PAC03C54u1RmBaOOlQorCEuLCAJQT5hn9K+LNQKQTBg=="
 }
