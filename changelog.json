@@ -1,8 +1,34 @@
 {
-  "current": "1.13.2",
-  "range": "v1.6.0 → v1.13.2",
+  "current": "1.13.3",
+  "range": "v1.6.0 → v1.13.3",
   "updated": "2026-12-06",
   "entries": [
+    {
+      "version": "1.13.3",
+      "date": "2026-12-06",
+      "title": "取消自动系统代理",
+      "tags": [
+        "调整",
+        "网络"
+      ],
+      "summary": "移除自动读取 Windows 系统代理和向 yt-dlp 注入 --proxy 的逻辑，避免代理证书拦截导致解析中断。",
+      "sections": [
+        {
+          "label": "网络行为",
+          "items": [
+            "BiliFetch 不再自动读取 Internet 选项或 HTTPS_PROXY，也不再自行给 yt-dlp 添加代理参数。",
+            "代理证书拦截不会再因为软件自动走代理而触发；需要代理时请让加速器使用 TUN/全局模式。"
+          ]
+        },
+        {
+          "label": "保持不变",
+          "items": [
+            "B 站、抖音下载和 1.13.2 的抖音解析提速继续保留。",
+            "YouTube 仍然需要可访问的网络；TUN 模式下不受这次调整影响。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.13.2",
       "date": "2026-12-06",
@@ -1356,5 +1382,5 @@
       ]
     }
   ],
-  "signature": "evUQ8vnQvQV3kdssw8DqjPZPm622bhcBYEg5pxASNCbgrubqGdV6G6f0LtTTkCnJmYi4fh/qQWeqzVRmuHtDCg=="
+  "signature": "Q1VJ8GnIQ9zDXyKBzAG3SbwuBI5rH5U3K8BVsAK7TRbgEGzczQ5/V+IzfftNQgYFGwYtFBTZXQgeTW2MS8UYDg=="
 }
