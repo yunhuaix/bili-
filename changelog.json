@@ -1,8 +1,35 @@
 {
-  "current": "1.15.5",
-  "range": "v1.6.0 → v1.15.5",
+  "current": "1.15.6",
+  "range": "v1.6.0 → v1.15.6",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.15.6",
+      "date": "2026-12-07",
+      "title": "超清输出尺寸与模型识别修正",
+      "tags": [
+        "修复",
+        "显示"
+      ],
+      "summary": "修复超清完成页把预览缩略图尺寸当成实际输出尺寸的问题；原图长边已达到目标 K 时明确提示尺寸不变并建议 8K，同时收紧自动模型识别，减少照片误判为动漫或文字。",
+      "sections": [
+        {
+          "label": "输出尺寸",
+          "items": [
+            "完成页改为显示“原图尺寸 → 实际输出尺寸”；此前显示的是 1600px 预览缩略图尺寸，容易被误认为没有放大。",
+            "目标卡下方提前显示预计输出尺寸；原图长边已达到或超过目标 K 时提示“只增强细节、不增加分辨率”，并建议选 8K 或开启双重增强。",
+            "处理队列在尺寸未增加时显示明确警告，不再只留下一个变大的文件。"
+          ]
+        },
+        {
+          "label": "模型识别",
+          "items": [
+            "收紧自动识别阈值，降低低饱和照片被误判为文字/截图、平坦照片被误判为动漫的概率。",
+            "自动模型仍可在下拉框手动切换；自动结果会显示“图片类型 → 模型名”，方便核对。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.15.5",
       "date": "2026-12-07",
@@ -1812,5 +1839,5 @@
       ]
     }
   ],
-  "signature": "D5bZeXSqG7RgQJGsRLlGmocboBlZeTOAJ1KF4n/0rlR4Xw1+xftsyxoHkSUQdy9SZ+9oQkGnhOiIxjjxgzVpBw=="
+  "signature": "OEj5FN0FQtl3FIRBO7b+pCjRNQCog/huGrMAS/TaYcMmIAj0EKLDoI4sbvmu9gAsTRpnTU2EZFoV5x3RoVklAg=="
 }
