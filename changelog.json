@@ -1,8 +1,27 @@
 {
-  "current": "1.15.7",
-  "range": "v1.6.0 → v1.15.7",
+  "current": "1.15.8",
+  "range": "v1.6.0 → v1.15.8",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.15.8",
+      "date": "2026-12-07",
+      "title": "Real-ESRGAN 细节增强",
+      "tags": [
+        "优化",
+        "超清"
+      ],
+      "summary": "Standard 显式标注为 Real-ESRGAN x4plus（BSD-3-Clause），作为细节增强选项；修复手动选择 High Fidelity 后重启回落到自动的问题。",
+      "sections": [
+        {
+          "label": "模型",
+          "items": [
+            "Standard 改为「Real-ESRGAN x4plus · 细节增强」，权重与官方 NCNN 文件逐字节一致，复用已有模型文件，不重复下载或占用额外空间。",
+            "修复手动选择 High Fidelity 后重启回落到自动的问题。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.15.7",
       "date": "2026-12-07",
@@ -1865,5 +1884,5 @@
       ]
     }
   ],
-  "signature": "Y+6rBRvbaNqdrY0xBZmBBgwJ3fdcMIOCinBkY3GtBNGDSdDHyErK9gsuI2KHfa9RV50YccGu3nOpLiJeDlfsCA=="
+  "signature": "CvgWo8M4iOWw+Bzo5V5UW7tgHnLr0b7ESS2XpQ6q+SZKdGlAXLQ+DDLmwyKI+UhV0NcOTvvOhh2aVBCxqdNXBA=="
 }

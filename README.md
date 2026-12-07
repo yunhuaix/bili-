@@ -38,6 +38,7 @@ BiliFetch 是一个原生 Electron 桌面下载器：粘贴链接，解析视频
 
 ## 为什么用 BiliFetch
 
+- **1.15.8 Real-ESRGAN 细节增强模型。** 将现有 Standard 模型显式标注为 Real-ESRGAN x4plus（BSD-3-Clause），权重与官方 NCNN 文件逐字节一致，不重复占用下载空间；同时修复手动选择 High Fidelity 后重启回落到自动的问题。
 - **1.15.7 超清模型与倍率提示。** 新增 High Fidelity，默认用于写实/人像；Remacri、UltraSharp 标注非商业；低分辨率高倍率时显示实际倍率并建议先试 2K。
 - **1.15.6 超清输出尺寸与模型识别修正。** 完成页显示原图到实际输出尺寸，原图长边已达到 4K 时提前提示“只增强细节、不放大”并建议 8K；同时收紧自动模型识别，减少照片误判。
 - **1.15.5 超清图片时间估算修正。** 预计时间改为按输出像素计算，并按引擎实时进度动态反推；1200 万像素输出 4K 从约 4 分钟修正到约 30 秒。
@@ -269,4 +270,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · Secure Edition · v1.15.7</sub></p>
+<p align="center"><sub>BiliFetch · Secure Edition · v1.15.8</sub></p>
