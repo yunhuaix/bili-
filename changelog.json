@@ -1,8 +1,28 @@
 {
-  "current": "1.15.2",
-  "range": "v1.6.0 → v1.15.2",
+  "current": "1.15.3",
+  "range": "v1.6.0 → v1.15.3",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.15.3",
+      "date": "2026-12-07",
+      "title": "Upscayl 下载线路扩容",
+      "tags": [
+        "优化",
+        "下载"
+      ],
+      "summary": "超清组件的下载线路从 4 条扩到 14 条，安装前自动测速并优先走最快的一条；超过 20 MB 的模型跳过 jsDelivr，继续由代理线路承载。",
+      "sections": [
+        {
+          "label": "下载线路",
+          "items": [
+            "新增 gh-proxy.org、chenc、xzhouqd、1ms、880824、jjj、tianrld、ednovas、ikgy、ihnic 等可用镜像，加上官方源和 jsDelivr 共 14 条；线路失效时自动换下一条。",
+            "测速改成每条线路固定取样窗口，按实际收到字节算吞吐，连接慢但传输快的线路不会被误判；测速结果 30 分钟内复用。",
+            "所有文件仍按清单里的 SHA-256 逐文件校验，第三方镜像无法替换文件内容。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.15.2",
       "date": "2026-12-07",
@@ -1745,5 +1765,5 @@
       ]
     }
   ],
-  "signature": "BGBjZk1CsivEw8z/MtxZEhFlRhxCnUwel07uZ+EL6c6xeXZwCodCR5UwoobSyDgtE6pYrVaLr2eNMNUD3UI6Dg=="
+  "signature": "z2pRzlJYPbCN/USt4kPrGDo6UGVu215QQdFlgrTtwpB0Vy/kCj/6YO41jbgh3VuFf9n3u8tECmI8QghCrlttDw=="
 }
