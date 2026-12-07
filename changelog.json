@@ -1,8 +1,34 @@
 {
-  "current": "1.15.6",
-  "range": "v1.6.0 → v1.15.6",
+  "current": "1.15.7",
+  "range": "v1.6.0 → v1.15.7",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.15.7",
+      "date": "2026-12-07",
+      "title": "超清模型与倍率提示",
+      "tags": [
+        "优化",
+        "超清"
+      ],
+      "summary": "新增 High Fidelity 写实/人像模型并设为自动默认；Remacri、UltraSharp 标注非商业；低分辨率高倍率显示实际倍率并建议先试 2K。",
+      "sections": [
+        {
+          "label": "模型",
+          "items": [
+            "新增 High Fidelity（HFA2k，CC BY 4.0），自动识别照片默认使用；Remacri、UltraSharp 改为手动选项并标注非商业。",
+            "模型下拉框与安装卡片同步显示 6 个模型，总下载体积约 145 MB；已安装旧版 5 个模型的用户会补下载 High Fidelity。"
+          ]
+        },
+        {
+          "label": "倍率提示",
+          "items": [
+            "目标卡显示实际放大倍率；源图长边低于 2048px 且放大达到 3× 时，提示高倍率会生成细节并建议先试 2K。",
+            "768×1024 选 4K 时显示实际 3.75×，完成页和队列仍显示真实输出尺寸。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.15.6",
       "date": "2026-12-07",
@@ -1839,5 +1865,5 @@
       ]
     }
   ],
-  "signature": "OEj5FN0FQtl3FIRBO7b+pCjRNQCog/huGrMAS/TaYcMmIAj0EKLDoI4sbvmu9gAsTRpnTU2EZFoV5x3RoVklAg=="
+  "signature": "Y+6rBRvbaNqdrY0xBZmBBgwJ3fdcMIOCinBkY3GtBNGDSdDHyErK9gsuI2KHfa9RV50YccGu3nOpLiJeDlfsCA=="
 }
