@@ -1,8 +1,27 @@
 {
-  "current": "1.15.9",
-  "range": "v1.6.0 → v1.15.9",
+  "current": "1.16.0",
+  "range": "v1.6.0 → v1.16.0",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.16.0",
+      "date": "2026-12-07",
+      "title": "预览与入口优化",
+      "tags": [
+        "优化",
+        "超清"
+      ],
+      "summary": "超清图片页放大效果预览并加入模糊背景，减少竖图两侧空白；移除侧栏“可选”标签，“选择图片”改为更醒目的主按钮。",
+      "sections": [
+        {
+          "label": "超清",
+          "items": [
+            "效果对比区改为更大的方形容器，竖图两侧用原图模糊背景填充，减少大片空白。",
+            "移除侧栏“超清图片”旁的“可选”标签；“选择图片”改为带上传图标的主按钮。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.15.9",
       "date": "2026-12-07",
@@ -1903,5 +1922,5 @@
       ]
     }
   ],
-  "signature": "H/NgwsG2iZNgJ/Imam2YPH5ZFTZdCUwQhefK1Egw5iq+9nwGwDf5FqKaAdHADmU12O9YRd7pDWvV7NQpUK/dBw=="
+  "signature": "R1mfeNq8vXq3KX9qWoxHiT9OdBCnl48n7417k1LakQl2if1tDqaj2rVzGpOXQfMrno4pYVO1By8KPqQyUh0cCg=="
 }
