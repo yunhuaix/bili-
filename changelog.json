@@ -1,8 +1,34 @@
 {
-  "current": "1.16.0",
-  "range": "v1.6.0 → v1.16.0",
+  "current": "1.16.1",
+  "range": "v1.6.0 → v1.16.1",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.16.1",
+      "date": "2026-12-07",
+      "title": "暂停续传与 B 站提速",
+      "tags": [
+        "修复",
+        "下载"
+      ],
+      "summary": "修复暂停后立即继续仍提示正在暂停的问题；B 站直链下载增加多 CDN 测速和备用地址，视频流最多 12 连接。",
+      "sections": [
+        {
+          "label": "下载",
+          "items": [
+            "暂停后立即点继续会先排队，等旧下载进程收尾后从断点自动续传，不再提示“正在暂停，请稍后再继续”。",
+            "哔哩哔哩 DASH 直链同时记录主地址和备用 CDN，下载前对可用地址测速并优先使用最快的线路。",
+            "B 站视频流使用最多 12 个 Range 连接，音频 4 个；高清流请求会带上 B 站登录 Cookie。"
+          ]
+        },
+        {
+          "label": "稳定性",
+          "items": [
+            "新增暂停/继续回归测试，覆盖旧进程尚未退出时立即继续的场景。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.16.0",
       "date": "2026-12-07",
@@ -1922,5 +1948,5 @@
       ]
     }
   ],
-  "signature": "R1mfeNq8vXq3KX9qWoxHiT9OdBCnl48n7417k1LakQl2if1tDqaj2rVzGpOXQfMrno4pYVO1By8KPqQyUh0cCg=="
+  "signature": "87OMmZwX+nI8i0vaTzWexT/iFq9yowxmfVeIEuBAFjzB4vLHxf/GL3dcoW36tXGjrAl3ZZOyRNq8g6Zzx24TBQ=="
 }
