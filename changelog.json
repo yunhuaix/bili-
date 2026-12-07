@@ -1,8 +1,27 @@
 {
-  "current": "1.15.8",
-  "range": "v1.6.0 → v1.15.8",
+  "current": "1.15.9",
+  "range": "v1.6.0 → v1.15.9",
   "updated": "2026-12-07",
   "entries": [
+    {
+      "version": "1.15.9",
+      "date": "2026-12-07",
+      "title": "同图重新生成",
+      "tags": [
+        "修复",
+        "超清"
+      ],
+      "summary": "已完成的图片在目标分辨率、模型、输出格式或双重增强变化后标记为“待重新生成”，直接再次开始即可，不需要换图。",
+      "sections": [
+        {
+          "label": "超清",
+          "items": [
+            "同一张图片完成 2K 后改 4K、切换模型/格式或开启双重增强，开始按钮会重新启用并显示“重新生成 · N 张”。",
+            "完成结果会记录对应的目标、模型和格式；设置匹配时不重复处理，新增图片仍只处理新增项。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.15.8",
       "date": "2026-12-07",
@@ -1884,5 +1903,5 @@
       ]
     }
   ],
-  "signature": "CvgWo8M4iOWw+Bzo5V5UW7tgHnLr0b7ESS2XpQ6q+SZKdGlAXLQ+DDLmwyKI+UhV0NcOTvvOhh2aVBCxqdNXBA=="
+  "signature": "H/NgwsG2iZNgJ/Imam2YPH5ZFTZdCUwQhefK1Egw5iq+9nwGwDf5FqKaAdHADmU12O9YRd7pDWvV7NQpUK/dBw=="
 }
