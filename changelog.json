@@ -1,8 +1,36 @@
 {
-  "current": "1.17.3",
-  "range": "v1.6.0 → v1.17.3",
+  "current": "1.18.0",
+  "range": "v1.6.0 → v1.18.0",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.18.0",
+      "date": "2026-12-08",
+      "title": "设置页分类导航",
+      "tags": [
+        "新增",
+        "界面",
+        "设置"
+      ],
+      "summary": "设置页拆分为系统、存储、界面、账号、关于五个大类，点击分类才显示对应设置；关于 BiliFetch 固定在分类列表最底部。",
+      "sections": [
+        {
+          "label": "分类导航",
+          "items": [
+            "设置页改为左侧分类导航，系统、存储、界面、账号分别进入独立设置面板；窄窗口自动切换为横向分类栏。",
+            "系统包含开机自启动、启动时自动检查更新和新版本小红点；存储包含下载目录、硬盘占用明细和卸载软件。",
+            "界面包含深浅色、强调色和简约版；账号包含 B 站解析、独立出来的抖音解析以及安全与数据。"
+          ]
+        },
+        {
+          "label": "交互与保持",
+          "items": [
+            "关于 BiliFetch 作为第五个分类固定在列表最底部，保留作者主页、桌面快捷方式、诊断日志、更新日志和使用说明。",
+            "自动记住上次打开的分类，支持鼠标点击和键盘方向键切换；硬盘占用只在进入存储页时统计，避免每次打开设置都扫描文件。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.17.3",
       "date": "2026-12-08",
@@ -2070,5 +2098,5 @@
       ]
     }
   ],
-  "signature": "l16OnOPVeUmf3EmrwAVnZ4CfTfBWfJ1iUQe0202Dsg8At2Cx1pomfh+wQIo7sb32UWZE4ULaFn+GCbVqOHAWBg=="
+  "signature": "WPKm7Ocohy8qOsOYqwvaHDqPuOzLz12y6/r8QsoaJOwzvVTOS9f77TMLJapGq1I8+hi/hQTooov0De/Br7qpDg=="
 }
