@@ -97,8 +97,8 @@
       ]
     },
     "source": {
-      "size": 53408851,
-      "sha256": "d217e9680797c021ec2c8b89e52c6a1805043f193d7fc185d48d817e9a8d0d77",
+      "size": 53408925,
+      "sha256": "74cedd172df609429bb295af63f858e7ae8ee92616e6a9ba0d30a0d3181d62f1",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.19.6/BiliFetch-v1.19.6-source.zip",
       "name": "BiliFetch-v1.19.6-source.zip",
       "mirrors": [
@@ -132,5 +132,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/download/v1.19.6",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
-  "signature": "GT9Z3hxFV61oCM0NRFGINADFqIYOAa35pGqm/xJIn43k22Rh8VaVr9cMSYTu0xUDd6HMt5r25qvUdy95fpIdDQ=="
+  "signature": "/kKb/uGwMJB4NcsIXXmwz7hZdBRdmKCiCyz8K0Hco5ckd0+yXvAVWANAqtjPrmlgs3m+T2lNHwO3vOkhAQBrCQ=="
 }
