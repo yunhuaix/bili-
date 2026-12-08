@@ -1,8 +1,18 @@
 {
-  "current": "1.20.4",
-  "range": "v1.6.0 → v1.20.4",
+  "current": "1.20.5",
+  "range": "v1.6.0 → v1.20.5",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.20.5",
+      "date": "2026-12-09",
+      "title": "抖音清晰度标签与精简模式文案修复",
+      "tags": [
+        "修复",
+        "界面"
+      ],
+      "summary": "抖音解析不再显示 normal_1080_0 这类内部档位名，同清晰度自动合并为 1080P；精简模式说明移除 Upscayl 英文。"
+    },
     {
       "version": "1.20.4",
       "date": "2026-12-09",
@@ -2296,5 +2306,5 @@
       ]
     }
   ],
-  "signature": "T4S+xvbmmBmVIm7sN0j9R+ztlRS8LrlIBquOMWVkjc7HA+80ON3W5NBropug2KSe6aJzFVKVd/Fp0otMN7EkBQ=="
+  "signature": "fH9Hc2oMmLk+AA0ZheIHQqwXjCq8/ZqHM7QivP6CdrivRcqq2y+W5OOMQP7steb/F6nYay4sHqsX5LrOCb7bAg=="
 }
