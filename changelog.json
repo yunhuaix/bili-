@@ -11,12 +11,13 @@
         "修复",
         "卸载"
       ],
-      "summary": "模型卸载改为真实删除，并补齐软件卸载残留清理。",
+      "summary": "模型卸载改为真实删除，旧版残留可单独清理，并补齐软件卸载残留清理。",
       "sections": [
         {
           "label": "卸载",
           "items": [
-            "照片修复/视频超清卸载会删除后端与共享 Real-ESRGAN 权重；软件卸载补齐本地增强后端、虚拟环境、模型和临时文件清理。"
+            "照片修复/视频超清卸载会删除后端与共享 Real-ESRGAN 权重；旧版假卸载留下的残留会显示“清理残留”。",
+            "软件卸载补齐本地增强后端、虚拟环境、模型和临时文件清理。"
           ]
         }
       ]
@@ -2049,5 +2050,5 @@
       ]
     }
   ],
-  "signature": "9gSpwkVlhcK5ggoJxvZH66BcWUporImO0MSMAt4Jaoljj7NgiP+xtJAirM4IAKxyG9wI+BEf9DkdRH0YE56rAA=="
+  "signature": "KFRH8NX+NXxVQQp8JZqFEHoc7HfzdBc1OQL95lbErbKS5ZokTTFw7BEF/PixRK5QD1J5Y0Gm5E1K05mQzzYXDg=="
 }
