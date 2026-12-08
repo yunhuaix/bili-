@@ -1,8 +1,18 @@
 {
-  "current": "1.20.5",
-  "range": "v1.6.0 → v1.20.5",
+  "current": "1.20.6",
+  "range": "v1.6.0 → v1.20.6",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.20.6",
+      "date": "2026-12-09",
+      "title": "本地增强运行环境卸载清理",
+      "tags": [
+        "修复",
+        "清理"
+      ],
+      "summary": "卸载运行环境现在会删除 Python/PyTorch、项目内 pip 缓存和旧版临时 wheel；模型权重、设置与输出文件仍保留。"
+    },
     {
       "version": "1.20.5",
       "date": "2026-12-09",
@@ -2306,5 +2316,5 @@
       ]
     }
   ],
-  "signature": "fH9Hc2oMmLk+AA0ZheIHQqwXjCq8/ZqHM7QivP6CdrivRcqq2y+W5OOMQP7steb/F6nYay4sHqsX5LrOCb7bAg=="
+  "signature": "+pNTIyUayDMDw+ok2wWvyQ7KZVpVIitew6ohimL0hlgr3v8BXfHtZbTmEMfLeyXkieKCYlw7ToGFqpezxSmWBg=="
 }

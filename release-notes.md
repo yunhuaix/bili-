@@ -1,3 +1,3 @@
-# BiliFetch 1.20.5
+# BiliFetch 1.20.6
 
-抖音解析不再显示 normal_1080_0 这类内部档位名，同清晰度自动合并为 1080P；精简模式说明移除 Upscayl 英文。
+卸载运行环境现在会删除 Python/PyTorch、项目内 pip 缓存和旧版临时 wheel；模型权重、设置与输出文件仍保留。
