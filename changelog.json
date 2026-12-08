@@ -1,8 +1,18 @@
 {
-  "current": "1.20.3",
-  "range": "v1.6.0 → v1.20.3",
-  "updated": "2026-12-08",
+  "current": "1.20.4",
+  "range": "v1.6.0 → v1.20.4",
+  "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.20.4",
+      "date": "2026-12-09",
+      "title": "PyTorch 下载改为多线程并显示速度",
+      "tags": [
+        "优化",
+        "本地增强"
+      ],
+      "summary": "配置本地增强环境时，PyTorch CUDA 包改为 12 路分段并行下载，并显示实时下载速度；保留暂停/继续和下载失败回退。"
+    },
     {
       "version": "1.20.3",
       "date": "2026-12-08",
@@ -2286,5 +2296,5 @@
       ]
     }
   ],
-  "signature": "tmA8ajB4L+NagphqWnXgDMwkndfTjBIoKRF3J0e/HXwJFy2dRnx58A4u7eK0uoQnmG/t9Lr4owXXnEOOcPSQAw=="
+  "signature": "T4S+xvbmmBmVIm7sN0j9R+ztlRS8LrlIBquOMWVkjc7HA+80ON3W5NBropug2KSe6aJzFVKVd/Fp0otMN7EkBQ=="
 }
