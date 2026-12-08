@@ -1,8 +1,18 @@
 {
-  "current": "1.19.7",
-  "range": "v1.6.0 → v1.19.7",
+  "current": "1.19.8",
+  "range": "v1.6.0 → v1.19.8",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.19.8",
+      "date": "2026-12-08",
+      "title": "修复配置脚本 Test-Path 参数错误",
+      "tags": [
+        "修复",
+        "本地增强"
+      ],
+      "summary": "修复 Test-Path 条件缺少括号、-and 被 PowerShell 当成 cmdlet 参数并报 NamedParameterNotFound 的问题；安装版与便携版同版本发布。"
+    },
     {
       "version": "1.19.7",
       "date": "2026-12-08",
@@ -2226,5 +2236,5 @@
       ]
     }
   ],
-  "signature": "Rz3Dh8Bcq+UlWYc21C6E4bxXmDTOgljV2Bc8k7sj6Xx6GuJYK3TEUDjAlpE8BsB+M1tCqnvhywddbUh9EWRBDQ=="
+  "signature": "s6hOSxnoo5FOJVjyvaCSFFizauxyxGjRSwG7vD03+EOkSYEZ2Xo0LG4WEPrKWoEdfwtQW8Qj7QQnzNcjeytvBg=="
 }
