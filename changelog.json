@@ -1,8 +1,18 @@
 {
-  "current": "1.19.3",
-  "range": "v1.6.0 → v1.19.3",
+  "current": "1.19.4",
+  "range": "v1.6.0 → v1.19.4",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.19.4",
+      "date": "2026-12-08",
+      "title": "本地增强环境一键配置",
+      "tags": [
+        "修复",
+        "本地增强"
+      ],
+      "summary": "照片修复和视频超清首次使用会自动配置 Python 3.11 与 PyTorch 运行环境，不再要求手动安装 Python 或放置 real-esrgan-src；运行环境就绪后按需下载模型。"
+    },
     {
       "version": "1.19.3",
       "date": "2026-12-08",
@@ -2186,5 +2196,5 @@
       ]
     }
   ],
-  "signature": "jJ/rzNTh3LLAL7dySiwpDCG2azFxUvIX7jpv2JYZi1FWDwBRfvqNN5nzzRwziQLEBFdCdi62SY7yAN7S7wXQDw=="
+  "signature": "QZAaWts+rKCXrlv+u2LODF3lOPmhJL6raLsQVEC1c8Rs9YWScPr6N5OFD4oADFqPmKssO49IN/KqzNZOIRp0Bw=="
 }
