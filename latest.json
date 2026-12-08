@@ -164,7 +164,7 @@
       ]
     }
   },
-  "release_url": "https://github.com/yunhuaix/bili-/releases/download/v1.20.5",
+  "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.20.5",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
-  "signature": "GH6yziOlAUT/IKuyqgIam86+azePRCs1m4uVA19yie7ks5Eh3AmdqgfR+DEJt7Y9mXhj2e/HkqW+uQcNF2tFCQ=="
+  "signature": "0ytVPny+VTKIU7wDDkST8pJprrLvhDfYsJLrn6gjLqzsrLuAY7PkddBXk831w7o2n4fSDaRWk/AkLvKoOErCAQ=="
 }
