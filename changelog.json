@@ -1,8 +1,27 @@
 {
-  "current": "1.16.3",
-  "range": "v1.6.0 → v1.16.3",
-  "updated": "2026-12-07",
+  "current": "1.17.0",
+  "range": "v1.6.0 → v1.17.0",
+  "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.17.0",
+      "date": "2026-12-08",
+      "title": "视频超清与照片修复",
+      "tags": [
+        "新增",
+        "本地增强"
+      ],
+      "summary": "侧栏新增视频超清、照片修复两个独立入口，接入 Real-ESRGAN 本地子进程。",
+      "sections": [
+        {
+          "label": "本地增强",
+          "items": [
+            "视频超清与照片修复使用独立模型、队列和输出目录；模型包按需下载，可单独卸载。",
+            "两个入口分别打开独立窗口，不共用状态。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.16.3",
       "date": "2026-12-07",
@@ -1994,5 +2013,5 @@
       ]
     }
   ],
-  "signature": "i0HIFHnxrPTFXsa2YOXwksDlrVrhcnpY9r1VM86K7tQ1lrj6+AO2eVJ9ZgL0IpXRKX4f5iHb8khDf9+zj/8FAQ=="
+  "signature": "odhK6QvwoSDAoYXRawBa9mfxMMjdfzodOF7QYGYsZPv4IYNgxlHf95vm8NZ7vLThzSL6gMJaca4EcmE8gP2XCw=="
 }
