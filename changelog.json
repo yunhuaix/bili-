@@ -1,8 +1,37 @@
 {
-  "current": "1.18.1",
-  "range": "v1.6.0 → v1.18.1",
+  "current": "1.19.0",
+  "range": "v1.6.0 → v1.19.0",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.19.0",
+      "date": "2026-12-08",
+      "title": "照片修复与视频超清整合",
+      "tags": [
+        "新增",
+        "界面",
+        "本地增强"
+      ],
+      "summary": "照片修复和视频超清不再打开独立小窗，改为在主窗口内使用与超清图片一致的导航、主题和卡片模板；模型、队列与输出目录能力保留。",
+      "sections": [
+        {
+          "label": "主窗口页面",
+          "items": [
+            "侧栏的视频超清、照片修复改为普通页面入口，点击后不再创建独立 BrowserWindow；处理期间切回其他页面，任务仍继续运行。",
+            "两个页面沿用超清图片的引擎状态卡、拖拽上传区、预览卡、任务队列和右侧设置卡，浅色、深色与窄窗口布局同步。",
+            "照片修复保留模型选择、人脸增强和修复前后对比；视频超清保留 2× / 4×、视频模型、去噪和视频预览。",
+            "两个页面分别保留模型按需下载 / 卸载、输出目录、独立任务队列和开始 / 取消。"
+          ]
+        },
+        {
+          "label": "接口与状态",
+          "items": [
+            "主窗口直接复用 Real-ESRGAN 的状态、安装、开始、取消和输出目录 IPC，不再依赖工具窗口专用 preload。",
+            "任务进度事件同步回主窗口；输出目录选择结果写回配置，重启后仍保留。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.18.1",
       "date": "2026-12-08",
@@ -2126,5 +2155,5 @@
       ]
     }
   ],
-  "signature": "tIRv6lYTn5jmh34OC3ufENf1uSGGXq9jv6+WC8CsKTcMoOXvZ8kOQ+w5jK1bDSfafKPRgcTUDYi6xmzm+YSjBQ=="
+  "signature": "dYiR+okA9Ch4nxwdRv5NlYUC9alTPnhdDK87geAKZCIkYvqxlZTUMRsw8ZbyS8XZoqKHCclQdRKgqgcmYYwbBQ=="
 }
