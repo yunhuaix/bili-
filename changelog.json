@@ -1,8 +1,18 @@
 {
-  "current": "1.19.6",
-  "range": "v1.6.0 → v1.19.6",
+  "current": "1.19.7",
+  "range": "v1.6.0 → v1.19.7",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.19.7",
+      "date": "2026-12-08",
+      "title": "修复本地增强环境配置后续问题",
+      "tags": [
+        "修复",
+        "本地增强"
+      ],
+      "summary": "修复配置完成后 Python 探测缓存不失效、Windows PowerShell 5.1 下载未强制 TLS 1.2、BasicSR 补丁定位依赖导入等问题；安装版与便携版同版本发布。"
+    },
     {
       "version": "1.19.6",
       "date": "2026-12-08",
@@ -2216,5 +2226,5 @@
       ]
     }
   ],
-  "signature": "JyCSY3FtjplvEXQ34qoIuERl6jGfWi3ppdrHcEDmHhWiRpePJ4YuRH0ZDuPkmpJffmtR2IohTfjkEXHelZjsAA=="
+  "signature": "Rz3Dh8Bcq+UlWYc21C6E4bxXmDTOgljV2Bc8k7sj6Xx6GuJYK3TEUDjAlpE8BsB+M1tCqnvhywddbUh9EWRBDQ=="
 }
