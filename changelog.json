@@ -1,8 +1,26 @@
 {
-  "current": "1.17.1",
-  "range": "v1.6.0 → v1.17.1",
+  "current": "1.17.2",
+  "range": "v1.6.0 → v1.17.2",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.17.2",
+      "date": "2026-12-08",
+      "title": "卸载清理修复",
+      "tags": [
+        "修复",
+        "卸载"
+      ],
+      "summary": "模型卸载改为真实删除，并补齐软件卸载残留清理。",
+      "sections": [
+        {
+          "label": "卸载",
+          "items": [
+            "照片修复/视频超清卸载会删除后端与共享 Real-ESRGAN 权重；软件卸载补齐本地增强后端、虚拟环境、模型和临时文件清理。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.17.1",
       "date": "2026-12-08",
@@ -2031,5 +2049,5 @@
       ]
     }
   ],
-  "signature": "PaDfb8ZABnlerxyXd5bORoh0RCNoEwsGOmeuzot9Y7k5d4vuApcpDX97eUUfCAJVa0eF6HOUufrjaN67PRAFDg=="
+  "signature": "9gSpwkVlhcK5ggoJxvZH66BcWUporImO0MSMAt4Jaoljj7NgiP+xtJAirM4IAKxyG9wI+BEf9DkdRH0YE56rAA=="
 }
