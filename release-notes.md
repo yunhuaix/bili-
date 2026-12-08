@@ -1,3 +1,3 @@
-# BiliFetch 1.20.1
+# BiliFetch 1.20.2
 
-修复本地增强环境配置卡在 22%：pip 初始化改用国内镜像并增加多源回退，该阶段会明确显示正在初始化 pip，不再长时间等待 pypi.org。
+CUDA 版 PyTorch 优先使用阿里云镜像；torch 与 torchvision 分开安装并增加阶段进度，38% 阶段明确提示 CUDA 包约 3.2GB。

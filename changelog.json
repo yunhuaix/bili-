@@ -1,8 +1,18 @@
 {
-  "current": "1.20.1",
-  "range": "v1.6.0 → v1.20.1",
+  "current": "1.20.2",
+  "range": "v1.6.0 → v1.20.2",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.20.2",
+      "date": "2026-12-08",
+      "title": "PyTorch 下载镜像与阶段进度优化",
+      "tags": [
+        "优化",
+        "本地增强"
+      ],
+      "summary": "CUDA 版 PyTorch 优先使用阿里云镜像；torch 与 torchvision 分开安装并增加阶段进度，38% 阶段明确提示 CUDA 包约 3.2GB，避免误以为卡死。"
+    },
     {
       "version": "1.20.1",
       "date": "2026-12-08",
@@ -2266,5 +2276,5 @@
       ]
     }
   ],
-  "signature": "ul7Arb/EIEiuTF0tbh7vqC+ETDgysD7z7m0eD/GYigsNv3vUzZbD1zMWTFxejazebUdGWF5t1aipvGivV0f+Cw=="
+  "signature": "10Do4q1FX5WnqSYxZygs3hmzcECyLRwxbD7YTvwCOJU0s7bM16Raw8Zj8OI1BuGqtleJCUCCbhuU8BIVdtcSCQ=="
 }
