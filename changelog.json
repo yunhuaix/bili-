@@ -1,8 +1,18 @@
 {
-  "current": "1.19.8",
-  "range": "v1.6.0 → v1.19.8",
+  "current": "1.19.9",
+  "range": "v1.6.0 → v1.19.9",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.19.9",
+      "date": "2026-12-08",
+      "title": "更新下载多镜像与分段提速",
+      "tags": [
+        "更新",
+        "下载"
+      ],
+      "summary": "更新包新增 5 条实测可用镜像，探测改为更完整收集，211 MB 大包按 24 段并发分摊到前 6 条线路；单段失败自动换源续传。"
+    },
     {
       "version": "1.19.8",
       "date": "2026-12-08",
@@ -2236,5 +2246,5 @@
       ]
     }
   ],
-  "signature": "s6hOSxnoo5FOJVjyvaCSFFizauxyxGjRSwG7vD03+EOkSYEZ2Xo0LG4WEPrKWoEdfwtQW8Qj7QQnzNcjeytvBg=="
+  "signature": "+QBbxi4MDlVMdwzXyMeJR615P9KeePg9zMfkLRSmIS/W+gLO8goFzOiyyMBBzfQJDTkR2LhzR0grTFW3uB0YDw=="
 }

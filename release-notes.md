@@ -1,3 +1,3 @@
-# BiliFetch 1.19.8
+# BiliFetch 1.19.9
 
-修复 Test-Path 条件缺少括号、-and 被 PowerShell 当成 cmdlet 参数并报 NamedParameterNotFound 的问题；安装版与便携版同版本发布。
+更新包新增 5 条实测可用镜像，探测改为更完整收集，211 MB 大包按 24 段并发分摊到前 6 条线路；单段失败自动换源续传。
