@@ -1,8 +1,18 @@
 {
-  "current": "1.19.4",
-  "range": "v1.6.0 → v1.19.4",
+  "current": "1.19.5",
+  "range": "v1.6.0 → v1.19.5",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.19.5",
+      "date": "2026-12-08",
+      "title": "本地增强环境可单独卸载",
+      "tags": [
+        "功能",
+        "本地增强"
+      ],
+      "summary": "照片修复和视频超清设置页新增「卸载运行环境」，只清理 Python/PyTorch 与就绪标记，保留模型权重和已生成文件；卸载后可重新配置。"
+    },
     {
       "version": "1.19.4",
       "date": "2026-12-08",
@@ -2196,5 +2206,5 @@
       ]
     }
   ],
-  "signature": "QZAaWts+rKCXrlv+u2LODF3lOPmhJL6raLsQVEC1c8Rs9YWScPr6N5OFD4oADFqPmKssO49IN/KqzNZOIRp0Bw=="
+  "signature": "HGpasd/8aQ2N6HjV943ANWUvI0irLluSRPDN35Ba6mJKtHx9KG7Z3L679iHR4Zn27tptyH9OF3g0aJilWSD3DQ=="
 }
