@@ -1,8 +1,18 @@
 {
-  "current": "1.19.5",
-  "range": "v1.6.0 → v1.19.5",
+  "current": "1.19.6",
+  "range": "v1.6.0 → v1.19.6",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.19.6",
+      "date": "2026-12-08",
+      "title": "修复本地增强环境配置脚本编码",
+      "tags": [
+        "修复",
+        "本地增强"
+      ],
+      "summary": "修复 Windows PowerShell 读取 setup_windows.ps1 时缺少 UTF-8 BOM 导致的解析失败，配置本地增强环境不再报行号错误。"
+    },
     {
       "version": "1.19.5",
       "date": "2026-12-08",
@@ -2206,5 +2216,5 @@
       ]
     }
   ],
-  "signature": "HGpasd/8aQ2N6HjV943ANWUvI0irLluSRPDN35Ba6mJKtHx9KG7Z3L679iHR4Zn27tptyH9OF3g0aJilWSD3DQ=="
+  "signature": "JyCSY3FtjplvEXQ34qoIuERl6jGfWi3ppdrHcEDmHhWiRpePJ4YuRH0ZDuPkmpJffmtR2IohTfjkEXHelZjsAA=="
 }
