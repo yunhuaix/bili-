@@ -1,8 +1,18 @@
 {
-  "current": "1.19.1",
-  "range": "v1.6.0 → v1.19.1",
+  "current": "1.19.2",
+  "range": "v1.6.0 → v1.19.2",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.19.2",
+      "date": "2026-12-08",
+      "title": "设置返回按钮吸顶",
+      "tags": [
+        "优化",
+        "界面"
+      ],
+      "summary": "设置详情页的「返回设置分类」按钮改为吸顶悬浮，往下滚动修改任何选项后都能直接返回分类首页。"
+    },
     {
       "version": "1.19.1",
       "date": "2026-12-08",
@@ -2166,5 +2176,5 @@
       ]
     }
   ],
-  "signature": "QrWhtLnzVqzezTzqyz9c0tGpct1ZxgutJLAoOh7WBuDtoLCTKKswLNR1UOlBGfcEJV5EUUrsL7i+gEj5R3NkDg=="
+  "signature": "qK3nIcj2pG72TAVoThtr704JDA83fjWAqMK3ThMhrGTTPf90110IbZe5kEr5XoWqo9XGjakUcfWS2L5gGzeSAg=="
 }
