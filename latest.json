@@ -2,11 +2,11 @@
   "version": "1.17.2",
   "published_at": "2026-12-08",
   "title": "卸载清理修复",
-  "notes": "模型卸载改为真实删除，并补齐软件卸载残留清理。",
+  "notes": "模型卸载改为真实删除，旧版假卸载残留可单独清理，并补齐软件卸载残留清理。",
   "files": {
     "patch": {
-      "size": 2176434,
-      "sha256": "6b11a2d93f67deae925e9685a2e2680aed50fba6105fba19ba01610d415e106e",
+      "size": 2176889,
+      "sha256": "8506aaa0dea8894835b2f1b8ece0a69667480900b1e18bf9e5a2c65e32c2d26a",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.17.2/BiliFetch-v1.17.2-patch.zip",
       "name": "BiliFetch-v1.17.2-patch.zip",
       "mirrors": [
@@ -76,8 +76,8 @@
       ]
     },
     "setup": {
-      "size": 206053992,
-      "sha256": "25021539f44b750f8c03d57e174701f85258b44ea4c76eb388c67d8a59c1b27c",
+      "size": 206054336,
+      "sha256": "60a397c36eb9f2dc6eb7c2f759df91586a111fedb0281226a4b80127f4bc36cc",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.17.2/BiliFetch-Setup-1.17.2.exe",
       "name": "BiliFetch-Setup-1.17.2.exe",
       "mirrors": [
@@ -87,8 +87,8 @@
       ]
     },
     "win64": {
-      "size": 206460508,
-      "sha256": "8033e72a17d57e14d45fe0eee52cf0d02bb2315ea8a8a336651a5551ea7e8207",
+      "size": 206460987,
+      "sha256": "117196b817dfa4fb9384f7fcc3753de1127f1877946997c94e4d58b4fac78019",
       "url": "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.17.2/BiliFetch-1.17.2-portable.zip",
       "name": "BiliFetch-1.17.2-portable.zip",
       "mirrors": [
@@ -100,5 +100,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/download/v1.17.2",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
-  "signature": "g5RNmtiG02gZ6X0Rdrk31XNw08hA3XfD/2bvepjXJ0CXmNSGHlPlj1tuMJXi7m8L/wz25hUFR0gzUHi7uIYQAQ=="
+  "signature": "N9bmz7UYSfsY+JQvsgDprfTOlHcQ9rDSgtUxP/2NU3G+7DnZUi8ERpmMVZKbMF5NSLX49D5bullGDinDz2F5AQ=="
 }
