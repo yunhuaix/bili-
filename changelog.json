@@ -1,8 +1,19 @@
 {
-  "current": "1.20.6",
-  "range": "v1.6.0 → v1.20.6",
+  "current": "1.20.7",
+  "range": "v1.6.0 → v1.20.7",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.20.7",
+      "date": "2026-12-09",
+      "title": "源码包、显卡检测、模型下载与磁盘预检",
+      "tags": [
+        "修复",
+        "安装",
+        "下载"
+      ],
+      "summary": "源码包补齐 real-esrgan-src 并可通过 npm test；无 N 卡自动改用 CPU 版 PyTorch；模型下载接入镜像、重试、断点续传与并行；安装环境前检查磁盘空间。"
+    },
     {
       "version": "1.20.6",
       "date": "2026-12-09",
@@ -2316,5 +2327,5 @@
       ]
     }
   ],
-  "signature": "+pNTIyUayDMDw+ok2wWvyQ7KZVpVIitew6ohimL0hlgr3v8BXfHtZbTmEMfLeyXkieKCYlw7ToGFqpezxSmWBg=="
+  "signature": "Q+azUurzi1pxC3cYRgiIPabGSEkO6Pn30LoVTaKqtQMV8tLBUD1tJKjmuJbtuSzIx1cBmR8wbigXOsH2tCu2BA=="
 }
