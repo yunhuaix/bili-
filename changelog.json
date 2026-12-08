@@ -1,8 +1,36 @@
 {
-  "current": "1.18.0",
-  "range": "v1.6.0 → v1.18.0",
+  "current": "1.18.1",
+  "range": "v1.6.0 → v1.18.1",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.18.1",
+      "date": "2026-12-08",
+      "title": "设置分类首页",
+      "tags": [
+        "优化",
+        "界面",
+        "设置"
+      ],
+      "summary": "设置页首页只显示系统、存储、界面、账号、关于五个分类入口，点进去才进入对应设置页，功能选项不再平铺在首页。",
+      "sections": [
+        {
+          "label": "交互",
+          "items": [
+            "打开设置先看到分类入口卡片，点击分类后进入独立设置详情页，详情页左上角可返回分类列表。",
+            "关于 BiliFetch 固定在分类列表最底部；不再自动恢复上次分类，每次打开设置都从分类首页开始。",
+            "存储分类进入后才统计硬盘占用；系统、界面、账号进入后只显示各自功能卡片。"
+          ]
+        },
+        {
+          "label": "视觉",
+          "items": [
+            "分类入口改为两列卡片，窄窗口自动变为单列，并保留深浅色适配。",
+            "详情页增加返回按钮，支持 Esc 返回分类首页。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.18.0",
       "date": "2026-12-08",
@@ -2098,5 +2126,5 @@
       ]
     }
   ],
-  "signature": "WPKm7Ocohy8qOsOYqwvaHDqPuOzLz12y6/r8QsoaJOwzvVTOS9f77TMLJapGq1I8+hi/hQTooov0De/Br7qpDg=="
+  "signature": "tIRv6lYTn5jmh34OC3ufENf1uSGGXq9jv6+WC8CsKTcMoOXvZ8kOQ+w5jK1bDSfafKPRgcTUDYi6xmzm+YSjBQ=="
 }
