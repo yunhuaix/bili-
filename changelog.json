@@ -1,8 +1,28 @@
 {
-  "current": "1.17.2",
-  "range": "v1.6.0 → v1.17.2",
+  "current": "1.17.3",
+  "range": "v1.6.0 → v1.17.3",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.17.3",
+      "date": "2026-12-08",
+      "title": "硬盘占用明细",
+      "tags": [
+        "新增",
+        "设置"
+      ],
+      "summary": "设置页新增本软件硬盘占用明细，按软件本体、运行环境和每个模型分别显示 MB 占用。",
+      "sections": [
+        {
+          "label": "设置",
+          "items": [
+            "新增“硬盘占用明细”卡片，显示总计、软件本体、本地增强运行环境和配置缓存。",
+            "照片修复、视频超清与 Upscayl 模型逐个列出单份大小；未安装模型显示“未安装”。",
+            "统计按实际文件大小去重，下载视频和超清输出不计入；支持重新统计。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.17.2",
       "date": "2026-12-08",
@@ -2050,5 +2070,5 @@
       ]
     }
   ],
-  "signature": "KFRH8NX+NXxVQQp8JZqFEHoc7HfzdBc1OQL95lbErbKS5ZokTTFw7BEF/PixRK5QD1J5Y0Gm5E1K05mQzzYXDg=="
+  "signature": "l16OnOPVeUmf3EmrwAVnZ4CfTfBWfJ1iUQe0202Dsg8At2Cx1pomfh+wQIo7sb32UWZE4ULaFn+GCbVqOHAWBg=="
 }
