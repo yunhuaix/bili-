@@ -1,8 +1,26 @@
 {
-  "current": "1.17.0",
-  "range": "v1.6.0 → v1.17.0",
+  "current": "1.17.1",
+  "range": "v1.6.0 → v1.17.1",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.17.1",
+      "date": "2026-12-08",
+      "title": "设置简约版",
+      "tags": [
+        "新增",
+        "设置"
+      ],
+      "summary": "设置页新增简约版开关。",
+      "sections": [
+        {
+          "label": "设置",
+          "items": [
+            "简约版隐藏「超清图片」「视频超清」「照片修复」，已下载模型保留。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.17.0",
       "date": "2026-12-08",
@@ -2013,5 +2031,5 @@
       ]
     }
   ],
-  "signature": "odhK6QvwoSDAoYXRawBa9mfxMMjdfzodOF7QYGYsZPv4IYNgxlHf95vm8NZ7vLThzSL6gMJaca4EcmE8gP2XCw=="
+  "signature": "PaDfb8ZABnlerxyXd5bORoh0RCNoEwsGOmeuzot9Y7k5d4vuApcpDX97eUUfCAJVa0eF6HOUufrjaN67PRAFDg=="
 }
