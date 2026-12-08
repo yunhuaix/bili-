@@ -1,8 +1,18 @@
 {
-  "current": "1.20.0",
-  "range": "v1.6.0 → v1.20.0",
+  "current": "1.20.1",
+  "range": "v1.6.0 → v1.20.1",
   "updated": "2026-12-08",
   "entries": [
+    {
+      "version": "1.20.1",
+      "date": "2026-12-08",
+      "title": "修复 pip 初始化卡在 22%",
+      "tags": [
+        "修复",
+        "本地增强"
+      ],
+      "summary": "pip 初始化改用国内镜像并增加多源回退，22% 阶段明确显示正在初始化 pip，不再长时间卡在 pypi.org。"
+    },
     {
       "version": "1.20.0",
       "date": "2026-12-08",
@@ -2256,5 +2266,5 @@
       ]
     }
   ],
-  "signature": "SISHgCoM8D6Tc6sxdG1bu+POSyFoShA57uIbUzUiYqHKjkM+ZD+xO188bYgE3aoYxdk9bQiT2SX64Vo9J05BCQ=="
+  "signature": "ul7Arb/EIEiuTF0tbh7vqC+ETDgysD7z7m0eD/GYigsNv3vUzZbD1zMWTFxejazebUdGWF5t1aipvGivV0f+Cw=="
 }
