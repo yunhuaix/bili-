@@ -1,8 +1,18 @@
 {
-  "current": "1.21.7",
-  "range": "v1.6.0 → v1.21.7",
+  "current": "1.21.8",
+  "range": "v1.6.0 → v1.21.8",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.21.8",
+      "date": "2026-12-09",
+      "title": "PyTorch 尾段限速修复",
+      "tags": [
+        "修复",
+        "下载"
+      ],
+      "summary": "PyTorch 3.2GB CUDA wheel 从固定 12 个大分片改为 12 路共享队列的 4MB 数据块，最后只剩少量数据时不会退化成单个 272MB 分片独占连接；单源低于 64KB/s 持续 12 秒自动换源，旧版 0.part 前缀直接复用，不重新下载。"
+    },
     {
       "version": "1.21.7",
       "date": "2026-12-09",
@@ -2427,5 +2437,5 @@
       ]
     }
   ],
-  "signature": "GG9LszBgHCaScAw/nyED3gGHFuUkTuPSFipK6LKVJ9SHAY0hHaezvO+8EpjdSPEYd0+rvYc/GTdPScexjL/nDA=="
+  "signature": "ThrEO+see3zueA9nka+PrGZZEhVVP2UdDSqLv8EhLwSmyiISeoeqGiNuTsR3EyE95oDxgzonZIy5pWZfRakFAg=="
 }
