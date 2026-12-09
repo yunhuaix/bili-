@@ -1,8 +1,20 @@
 {
-  "current": "1.23.1",
-  "range": "v1.6.0 → v1.23.1",
+  "current": "1.23.2",
+  "range": "v1.6.0 → v1.23.2",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.23.2",
+      "date": "2026-12-10",
+      "title": "全下载链路稳定性与下载提速",
+      "tags": [
+        "优化",
+        "下载速度",
+        "稳定性",
+        "本地增强"
+      ],
+      "summary": "统一补齐所有下载链路的卡死看门狗和慢速线路切换：更新包、B 站/YouTube/抖音视频、直播、运行环境、PyTorch、照片/视频模型与 Upscayl 引擎在长时间无数据或速度过低时会自动断开重试或换源，不再永久停在 0 KB/s；修复 yt-dlp 取消时不杀进程、分段下载失败时提前清理其他分片、更新包分段失败不回退单连接，以及照片/视频推理静默失败却显示完成等问题。失败任务新增一键重试。"
+    },
     {
       "version": "1.23.1",
       "date": "2026-12-10",
@@ -2578,5 +2590,5 @@
       ]
     }
   ],
-  "signature": "U/OmeGEot2LNAVeTYtF43rKVPbuOgmzWLbXeef9EGxXXXX+knX513K+Ph9VZQ+Wvm5is709K8W353OHXC+XgBw=="
+  "signature": "wpoHFNbfWHCTUkLswEHzeJkfEpMbNvQsHEGdnfrRu7hNRVxIaRrWXQgxIesswa9/rYcQ4tNbe9wqQ/W0pDc6DA=="
 }
