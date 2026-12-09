@@ -1,8 +1,18 @@
 {
-  "current": "1.20.7",
-  "range": "v1.6.0 → v1.20.7",
+  "current": "1.20.8",
+  "range": "v1.6.0 → v1.20.8",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.20.8",
+      "date": "2026-12-09",
+      "title": "本地增强安装进度与存储占用显示修复",
+      "tags": [
+        "修复",
+        "界面"
+      ],
+      "summary": "PyTorch 下载完成后明确显示安装阶段、已下载字节和进行中动画；安装过程中硬盘占用自动刷新，不再停留在旧缓存数字。"
+    },
     {
       "version": "1.20.7",
       "date": "2026-12-09",
@@ -2327,5 +2337,5 @@
       ]
     }
   ],
-  "signature": "Q+azUurzi1pxC3cYRgiIPabGSEkO6Pn30LoVTaKqtQMV8tLBUD1tJKjmuJbtuSzIx1cBmR8wbigXOsH2tCu2BA=="
+  "signature": "DmLmcZrH3OG9kx3k2vjg6VEV3C9sOz41m5f3C0sXiqF8AuCkQnyHrpzFBPZtm1fIiUQoIEHwntDESu8kc/BOBg=="
 }
