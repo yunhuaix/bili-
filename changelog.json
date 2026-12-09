@@ -1,8 +1,19 @@
 {
-  "current": "1.22.1",
-  "range": "v1.6.0 → v1.22.1",
+  "current": "1.22.2",
+  "range": "v1.6.0 → v1.22.2",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.22.2",
+      "date": "2026-12-09",
+      "title": "六种语言包接入",
+      "tags": [
+        "新增",
+        "设置",
+        "界面"
+      ],
+      "summary": "语言设置不再只保存偏好：新增 i18n 引擎，切换语言后主界面、设置、下载页和工具页标题/按钮立即更新；英文完整覆盖静态文案，俄语、法语、日语、韩语覆盖核心界面与操作，工具页长说明继续补齐。切回简体中文可完整还原原文，语言保存提示也随当前语言显示。"
+    },
     {
       "version": "1.22.1",
       "date": "2026-12-09",
@@ -2468,5 +2479,5 @@
       ]
     }
   ],
-  "signature": "neWpclf6DoQSxH8V32Fi803Ag+h09p1v2VooSCoxGdYmuDep23/kFic6VBB54jjTaR7DGQSZH5qRUv310gNTBg=="
+  "signature": "ODObC1Zd8H7JhjfiUJlJ5IoloIgqPoLIFCW25p9vWd8txYygtqaq8RWSqtKmZImpw6+5quEI/bFmGc6EvhAmCg=="
 }
