@@ -1,8 +1,18 @@
 {
-  "current": "1.21.2",
-  "range": "v1.6.0 → v1.21.2",
+  "current": "1.21.3",
+  "range": "v1.6.0 → v1.21.3",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.21.3",
+      "date": "2026-12-09",
+      "title": "更彻底的卸载清理",
+      "tags": [
+        "修复",
+        "卸载"
+      ],
+      "summary": "应用内卸载改为选择性清理数据目录：只保留下载和超清输出目录，登录态、设置、更新缓存、Upscayl 引擎等一并删除；外部 Real-ESRGAN 后端的模型和运行库也纳入清理（默认勾选，可取消），后端源码和用户自定义模型保留。Windows 标准卸载器同步支持选择性数据清理与外部后端清理。"
+    },
     {
       "version": "1.21.2",
       "date": "2026-12-09",
@@ -2377,5 +2387,5 @@
       ]
     }
   ],
-  "signature": "F+VDXD+NwxzniAERoJ018qaERsCF6CXjIBU1upBiny7QPtlG9XUPlCykSVLJfWwWJmtGGQUDEiYa/c6wxKs2DQ=="
+  "signature": "gD4U6SUW8bJ+85eX7pIWVSHbcHXS8QK7H3/zqWF4I3xmuG0DceuYKjRzn6kVw10IimSk6cGOGg8R3T0x33beDw=="
 }
