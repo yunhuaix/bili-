@@ -1,8 +1,19 @@
 {
-  "current": "1.22.3",
-  "range": "v1.6.0 → v1.22.3",
+  "current": "1.22.4",
+  "range": "v1.6.0 → v1.22.4",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.22.4",
+      "date": "2026-12-09",
+      "title": "运行环境安装与视频超分修复",
+      "tags": [
+        "修复",
+        "本地增强",
+        "稳定性"
+      ],
+      "summary": "修正 PyTorch 缓存 wheel 的 PEP 427 文件名并自动改名复用，已验证的 3.2GB 缓存不再触发重复下载；PyPI 镜像先测速再排序，跳过 403 的镜像；torchvision 补齐 pillow；视频超分自动使用随包 ffmpeg，缺少 ffprobe 时改用 OpenCV 读取视频元数据。"
+    },
     {
       "version": "1.22.3",
       "date": "2026-12-09",
@@ -2490,5 +2501,5 @@
       ]
     }
   ],
-  "signature": "u6hIM78NcBMwwm/vfbaGHRgoz4oWexBV6ZaysRJLw7WxXHRmbw4F919iypnIYPDdNXIj++SPOC6rO7Y6X40xCA=="
+  "signature": "ZFL+c3XDih2+oR8t3SHaIAs9Voma1SKvmAEAgTj/imuSAlKZTTmPRyfn5Z1a1HQYdlTB33km4KXotbC7kXPzBg=="
 }

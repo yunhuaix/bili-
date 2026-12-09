@@ -1,6 +1,7 @@
-# BiliFetch 1.22.3
+# BiliFetch 1.22.4
 
-- 运行环境配置到 torchvision 时改为三源分段直连下载兼容包，校验大小和 SHA-256 后本地安装。
-- pip 超时降到 45 秒、重试限制为 2 次，避免镜像连接卡住时长时间停在 48%。
-- 安装过程写入 `%LOCALAPPDATA%\BiliFetch\logs\runtime-setup.log`，下次卡住可直接查看阶段和报错。
-- 安装器与便携版继续使用同一版本号发布。
+- 修正 PyTorch 缓存 wheel 的 PEP 427 文件名，旧缓存原地改名复用，已验证的 3.2GB wheel 不再因文件名非法而重复下载。
+- PyPI 镜像先测速再排序，跳过返回 403 的镜像；依赖安装拆分到 68 / 70 / 74 / 78 阶段，进度条继续前进。
+- `requirements-runtime.txt` 补充 `pillow`，避免 torchvision 使用 `--no-deps` 安装后缺少依赖。
+- 视频超分自动解析随包 `ffmpeg.exe` 并加入 PATH；缺少 `ffprobe.exe` 时改用 OpenCV 读取宽高、帧率和帧数，不再直接崩溃。
+- 安装与便携版继续使用同一版本号发布。
