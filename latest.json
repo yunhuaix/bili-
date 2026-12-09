@@ -5,8 +5,8 @@
   "notes": "应用内卸载改为选择性清理数据目录，只保留下载和成片目录；外部 Real-ESRGAN 后端的模型与运行库可一并清理，源码和用户文件保留。Windows 标准卸载器同步升级。",
   "files": {
     "win64": {
-      "size": 211694550,
-      "sha256": "a918eba9f8fa59ed4c5436fb2b08717ce4571d7beb486542e5d64ec6a298991b",
+      "size": 211695028,
+      "sha256": "daa32fb55035250002cf1f06139599fa702f183278438e56f88b21294c61d756",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.21.3/BiliFetch-v1.21.3-win64.zip",
       "name": "BiliFetch-v1.21.3-win64.zip",
       "mirrors": [
@@ -21,8 +21,8 @@
       ]
     },
     "patch": {
-      "size": 7408250,
-      "sha256": "dc6e39680cbc844d3146c31962e760bbd7e35af8b96857f505be8af1c73259ad",
+      "size": 7408543,
+      "sha256": "d34bc19987fb6a58d71500f47974547c09d44d0930e599945eaeea30e6456dfb",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.21.3/BiliFetch-v1.21.3-patch.zip",
       "name": "BiliFetch-v1.21.3-patch.zip",
       "mirrors": [
@@ -40,8 +40,8 @@
       ]
     },
     "source": {
-      "size": 56798039,
-      "sha256": "790a51304305bf6df13cadb9edcd9322da8838160d9b96f15ab69cfa117a46f1",
+      "size": 56798224,
+      "sha256": "77f94efc9eca42f4d86690c17a549d678642824ef1f935ee6cb0a68951b411a1",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.21.3/BiliFetch-v1.21.3-source.zip",
       "name": "BiliFetch-v1.21.3-source.zip",
       "mirrors": [
@@ -56,8 +56,8 @@
       ]
     },
     "portable": {
-      "size": 211694550,
-      "sha256": "a918eba9f8fa59ed4c5436fb2b08717ce4571d7beb486542e5d64ec6a298991b",
+      "size": 211695028,
+      "sha256": "daa32fb55035250002cf1f06139599fa702f183278438e56f88b21294c61d756",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.21.3/BiliFetch-1.21.3-portable.zip",
       "name": "BiliFetch-1.21.3-portable.zip",
       "mirrors": [
@@ -72,8 +72,8 @@
       ]
     },
     "setup": {
-      "size": 211288224,
-      "sha256": "715c6fd2a4de9a748ff0b6fd7512532fda35e6d10b636bf3b00ae9d04f674d1f",
+      "size": 211289087,
+      "sha256": "fb265fc21f3ae5f7f2d49a269ff35a43bc7e926ebb8af1d48dfc0f646b73e186",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.21.3/BiliFetch-Setup-1.21.3.exe",
       "name": "BiliFetch-Setup-1.21.3.exe",
       "mirrors": [
@@ -90,5 +90,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.21.3",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
-  "signature": "Uif8hu7/R49/nVCGEP1mBAKRioy/PfO/nkonjfk3nxfdsf1FPhemVk+tM7GlRq1s/q8kRsQyY1KsQGj6t2eaBw=="
+  "signature": "yAAzdXByE4aVUliDLkt/qQxutjzpFyfGwfxOTza4t9ZzUD5tXDnvovipjk5CDUXn6V/4gGO5xsTKalCR5hYDCw=="
 }
