@@ -1,6 +1,5 @@
-# BiliFetch 1.21.8
+# BiliFetch 1.21.9
 
-- PyTorch 3.2GB CUDA wheel 改为 12 路共享队列的 4MB 数据块下载，尾段不再退化成单个大分片单连接。
-- 单个镜像低于 64KB/s 持续 12 秒时自动切换下一线路，并从已写入字节继续。
-- 旧版 0.part～11.part 前缀直接复用，不清理、不重新下载。
-- 12 个逻辑段仍用于最终校验和拼装，SHA-256 校验不变。
+- PyTorch wheel 缓存从程序目录迁到 `%LOCALAPPDATA%\BiliFetch\torch-cache`，升级或换便携版目录后仍能复用已有分片。
+- 旧版 `.runtime-cache` 里的 `0.part`～`11.part` 前缀会在首次配置时自动迁移到新缓存，继续下载，不清空。
+- 补丁更新后，app.asar 内置后端种子会按版本刷新 `setup_windows.ps1` 和下载器，patch 更新也能拿到后端修复。
