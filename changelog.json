@@ -1,8 +1,19 @@
 {
-  "current": "1.23.0",
-  "range": "v1.6.0 → v1.23.0",
+  "current": "1.23.1",
+  "range": "v1.6.0 → v1.23.1",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.23.1",
+      "date": "2026-12-10",
+      "title": "硬盘占用总计排版修复",
+      "tags": [
+        "修复",
+        "界面",
+        "存储"
+      ],
+      "summary": "硬盘占用环形图中心把总计拆成数值与单位两行显示，468.6 MB 这类数字不再被省略号截断；超长数字会自动缩小字号，窄窗口下也能完整显示。"
+    },
     {
       "version": "1.23.0",
       "date": "2026-12-10",
@@ -2567,5 +2578,5 @@
       ]
     }
   ],
-  "signature": "fQLONaGbAZ46f0v+6O4GPv965hebPKmAwOG5Ym9p4L+NVMaAG2j1s94zZjlHsYFWoPO3iVqbAmICe+1SNubRBQ=="
+  "signature": "U/OmeGEot2LNAVeTYtF43rKVPbuOgmzWLbXeef9EGxXXXX+knX513K+Ph9VZQ+Wvm5is709K8W353OHXC+XgBw=="
 }
