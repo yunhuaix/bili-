@@ -1,8 +1,19 @@
 {
-  "current": "1.22.4",
-  "range": "v1.6.0 → v1.22.4",
+  "current": "1.22.5",
+  "range": "v1.6.0 → v1.22.5",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.22.5",
+      "date": "2026-12-09",
+      "title": "视频超清进度与预览控件修复",
+      "tags": [
+        "修复",
+        "本地增强",
+        "界面"
+      ],
+      "summary": "视频超清任务进度改为识别 tqdm 的“inference: 42%|”输出，不再一直停在 0%；处理期间隐藏视频预览的原生播放控件，进度浮层不再与播放按钮、时间轴重叠。"
+    },
     {
       "version": "1.22.4",
       "date": "2026-12-09",
@@ -2501,5 +2512,5 @@
       ]
     }
   ],
-  "signature": "ZFL+c3XDih2+oR8t3SHaIAs9Voma1SKvmAEAgTj/imuSAlKZTTmPRyfn5Z1a1HQYdlTB33km4KXotbC7kXPzBg=="
+  "signature": "ss2WyP/rHSjr3x2UipX0+dsk+/tC6bJn0kCPttthO+gSP1pyzPSy75XLNELbRvBjqiGWrIzwHVOvV3g1K1zaDg=="
 }
