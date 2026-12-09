@@ -1,8 +1,18 @@
 {
-  "current": "1.21.4",
-  "range": "v1.6.0 → v1.21.4",
+  "current": "1.21.5",
+  "range": "v1.6.0 → v1.21.5",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.21.5",
+      "date": "2026-12-09",
+      "title": "PyTorch 多镜像分流",
+      "tags": [
+        "优化",
+        "下载"
+      ],
+      "summary": "PyTorch CUDA 包改为阿里云、SJTU、官方源共同分担 12 路分片；单个镜像变慢或失败时，分片保留已下载字节并自动切换下一个源，不再只依赖阿里云一条线路。"
+    },
     {
       "version": "1.21.4",
       "date": "2026-12-09",
@@ -2397,5 +2407,5 @@
       ]
     }
   ],
-  "signature": "FCvEddq1jD8Har8/PYApl7fFkc3TrvDiuadBXaSvB7xOQeQht34gVdBjeZZSpr26+Xd2DiaSdK3XABkGislwDw=="
+  "signature": "DItOG1oI28t99dzfMzkBcyKVMqA67j8SObZcET0vPWHFMdPRDKm9fTBXxKzhIzRsLClUg2cxduv1PpOLbPKiDw=="
 }
