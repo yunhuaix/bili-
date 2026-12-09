@@ -1,8 +1,18 @@
 {
-  "current": "1.22.0",
-  "range": "v1.6.0 → v1.22.0",
+  "current": "1.22.1",
+  "range": "v1.6.0 → v1.22.1",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.22.1",
+      "date": "2026-12-09",
+      "title": "运行环境依赖安装多源回退",
+      "tags": [
+        "修复",
+        "运行环境"
+      ],
+      "summary": "运行环境依赖安装改为清华、阿里云、官方 PyPI 三级自动回退，修复 numpy==1.26.4 在单一镜像找不到时 PyTorch 已安装却直接失败的问题；torchvision 继续完整安装依赖，避免缺少 Pillow。"
+    },
     {
       "version": "1.22.0",
       "date": "2026-12-09",
@@ -2458,5 +2468,5 @@
       ]
     }
   ],
-  "signature": "+VK+w0feYa+B3LvcRS3TT5N1iyyt5UhZdk3VFQjggNVKWUChKPXqikoiVBugckrPMf5O9WK2xoVj8fWJR7ujDw=="
+  "signature": "neWpclf6DoQSxH8V32Fi803Ag+h09p1v2VooSCoxGdYmuDep23/kFic6VBB54jjTaR7DGQSZH5qRUv310gNTBg=="
 }
