@@ -1,8 +1,18 @@
 {
-  "current": "1.21.5",
-  "range": "v1.6.0 → v1.21.5",
+  "current": "1.21.6",
+  "range": "v1.6.0 → v1.21.6",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.21.6",
+      "date": "2026-12-09",
+      "title": "PyTorch 下载器重写",
+      "tags": [
+        "修复",
+        "下载"
+      ],
+      "summary": "PyTorch CUDA 包改为 Node 流式分段下载，按实际写入字节统计进度和速度；非 206 响应直接拒绝，重试从分片真实长度继续，不再用 cmd 追加写文件。修复下载卡在 1021.6 MB、流量持续上涨但进度不动的问题，并复用已校验的 wheel 缓存。"
+    },
     {
       "version": "1.21.5",
       "date": "2026-12-09",
@@ -2407,5 +2417,5 @@
       ]
     }
   ],
-  "signature": "DItOG1oI28t99dzfMzkBcyKVMqA67j8SObZcET0vPWHFMdPRDKm9fTBXxKzhIzRsLClUg2cxduv1PpOLbPKiDw=="
+  "signature": "CrCIMC74yvMN1c9EhHwLr4QmjnQBWo6juHja1el8zqSrJKPuFJx+S4t6LdQu494P/wqMzBZopUMwpXq05q/dAA=="
 }
