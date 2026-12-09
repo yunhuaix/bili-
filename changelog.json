@@ -1,8 +1,19 @@
 {
-  "current": "1.22.2",
-  "range": "v1.6.0 → v1.22.2",
+  "current": "1.22.3",
+  "range": "v1.6.0 → v1.22.3",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.22.3",
+      "date": "2026-12-09",
+      "title": "运行环境 48% 卡住修复",
+      "tags": [
+        "修复",
+        "本地增强",
+        "稳定性"
+      ],
+      "summary": "运行环境配置到 torchvision 时不再让 pip 长时间等待镜像响应：兼容包改为阿里云、SJTU、官方源分段直连下载，校验大小和 SHA-256 后本地安装；pip 超时和重试收紧，安装过程写入日志，避免界面长时间停在 48%。"
+    },
     {
       "version": "1.22.2",
       "date": "2026-12-09",
@@ -2479,5 +2490,5 @@
       ]
     }
   ],
-  "signature": "ODObC1Zd8H7JhjfiUJlJ5IoloIgqPoLIFCW25p9vWd8txYygtqaq8RWSqtKmZImpw6+5quEI/bFmGc6EvhAmCg=="
+  "signature": "u6hIM78NcBMwwm/vfbaGHRgoz4oWexBV6ZaysRJLw7WxXHRmbw4F919iypnIYPDdNXIj++SPOC6rO7Y6X40xCA=="
 }
