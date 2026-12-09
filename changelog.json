@@ -1,8 +1,18 @@
 {
-  "current": "1.21.0",
-  "range": "v1.6.0 → v1.21.0",
+  "current": "1.21.1",
+  "range": "v1.6.0 → v1.21.1",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.21.1",
+      "date": "2026-12-09",
+      "title": "卸载清理边界加固",
+      "tags": [
+        "修复",
+        "卸载"
+      ],
+      "summary": "模型卸载只删白名单文件，不再递归清空模型目录；运行环境和模型卸载拒绝在系统根目录、Windows、Program Files、用户主目录等受保护位置执行；完整卸载只递归清理带 BiliFetch 后端标记的目录。"
+    },
     {
       "version": "1.21.0",
       "date": "2026-12-09",
@@ -2357,5 +2367,5 @@
       ]
     }
   ],
-  "signature": "dMJsF13Ou72eZnje05icxZulAEuYPHl+oU6UCr0T3kG0ZlnYhPKQ1gkc2sYPfxYvEzYXB5lBt0tZ8I0rQ3oVCA=="
+  "signature": "uB4uR1QmYfdrFxgBwyA993IBvA3T4zk5HL8yk/1oWiR4a7FJ7F5Pil5LpjaPqIRqdqtUi3GcLuyravAuQ5X6Aw=="
 }
