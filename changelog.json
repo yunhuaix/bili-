@@ -1,8 +1,18 @@
 {
-  "current": "1.21.1",
-  "range": "v1.6.0 → v1.21.1",
+  "current": "1.21.2",
+  "range": "v1.6.0 → v1.21.2",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.21.2",
+      "date": "2026-12-09",
+      "title": "禁止系统目录安装与卸载",
+      "tags": [
+        "修复",
+        "安装"
+      ],
+      "summary": "安装器和应用内卸载都会拒绝 Windows 系统目录；避免程序文件与系统文件混放，也避免卸载时误删同名系统文件。"
+    },
     {
       "version": "1.21.1",
       "date": "2026-12-09",
@@ -2367,5 +2377,5 @@
       ]
     }
   ],
-  "signature": "uB4uR1QmYfdrFxgBwyA993IBvA3T4zk5HL8yk/1oWiR4a7FJ7F5Pil5LpjaPqIRqdqtUi3GcLuyravAuQ5X6Aw=="
+  "signature": "F+VDXD+NwxzniAERoJ018qaERsCF6CXjIBU1upBiny7QPtlG9XUPlCykSVLJfWwWJmtGGQUDEiYa/c6wxKs2DQ=="
 }
