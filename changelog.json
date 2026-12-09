@@ -1,8 +1,19 @@
 {
-  "current": "1.22.5",
-  "range": "v1.6.0 → v1.22.5",
+  "current": "1.22.6",
+  "range": "v1.6.0 → v1.22.6",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.22.6",
+      "date": "2026-12-09",
+      "title": "运行环境 torchvision 卡 48% 修复",
+      "tags": [
+        "修复",
+        "本地增强",
+        "稳定性"
+      ],
+      "summary": "torchvision 的 7.6MB CUDA wheel 随包携带，配置运行环境时直接复用本地 wheel；本地 wheel 缺失时改用带 75 秒超时的单连接下载，再回退到分段下载，不再长时间卡在 46/48%。"
+    },
     {
       "version": "1.22.5",
       "date": "2026-12-09",
@@ -2512,5 +2523,5 @@
       ]
     }
   ],
-  "signature": "ss2WyP/rHSjr3x2UipX0+dsk+/tC6bJn0kCPttthO+gSP1pyzPSy75XLNELbRvBjqiGWrIzwHVOvV3g1K1zaDg=="
+  "signature": "poaGHEJGaw/ynkV7/Fyrz/TVMuq5Bj2rPxczWB8xT+T28xJxlIjt1E9kGQlAQm5kx/A/8Smqi9q4dKSFYZt+AQ=="
 }
