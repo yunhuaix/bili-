@@ -36,6 +36,7 @@
         "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.21.5/BiliFetch-v1.21.5-patch.zip"
       ],
       "from": [
+        "1.21.3",
         "1.21.4"
       ]
     },
@@ -90,5 +91,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.21.5",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
-  "signature": "uNoRdPHsqlR/sG3tBstaS2tr7IS8Z/ILmcOhN5uLmdVpvJDn11/T79i1O/3DIdyb3XV0tVlKp8XY+dSd81i8DQ=="
+  "signature": "z8Y9oAoVe5XB54sckx3OEJ6LV0YgzUXajN9W5Uz5eCSZT8OqR2LvY8pGgbg8ZAOlpE5mmQRNQruuME/WiaHsAQ=="
 }
