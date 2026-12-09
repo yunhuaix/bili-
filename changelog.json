@@ -1,8 +1,18 @@
 {
-  "current": "1.21.6",
-  "range": "v1.6.0 → v1.21.6",
+  "current": "1.21.7",
+  "range": "v1.6.0 → v1.21.7",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.21.7",
+      "date": "2026-12-09",
+      "title": "全链路进度条防护",
+      "tags": [
+        "修复",
+        "下载"
+      ],
+      "summary": "统一修正下载、合并、更新、PyTorch/模型安装、照片/视频处理的进度链路：进度只前进不回退，下载阶段最多到 99%，合并完成后再到 100%；解析跨数据块和回车换行的进度行；分片重试时按真实字节回落，不会停在旧百分比；合并阶段迟到的 100% 事件直接忽略；模型与 Upscayl 安装下载停滞时速度归零，避免界面一直显示旧速度。"
+    },
     {
       "version": "1.21.6",
       "date": "2026-12-09",
@@ -2417,5 +2427,5 @@
       ]
     }
   ],
-  "signature": "CrCIMC74yvMN1c9EhHwLr4QmjnQBWo6juHja1el8zqSrJKPuFJx+S4t6LdQu494P/wqMzBZopUMwpXq05q/dAA=="
+  "signature": "GG9LszBgHCaScAw/nyED3gGHFuUkTuPSFipK6LKVJ9SHAY0hHaezvO+8EpjdSPEYd0+rvYc/GTdPScexjL/nDA=="
 }
