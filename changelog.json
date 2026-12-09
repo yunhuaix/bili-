@@ -1,8 +1,18 @@
 {
-  "current": "1.20.9",
-  "range": "v1.6.0 → v1.20.9",
+  "current": "1.21.0",
+  "range": "v1.6.0 → v1.21.0",
   "updated": "2026-12-09",
   "entries": [
+    {
+      "version": "1.21.0",
+      "date": "2026-12-09",
+      "title": "共用运行环境防重复安装",
+      "tags": [
+        "修复",
+        "安装"
+      ],
+      "summary": "照片修复和视频超清共用同一套 Python/PyTorch 环境；已配置完成后再次点击安装会直接复用，不再下载第二遍 PyTorch。同时包含 PyTorch 分片低速超时、失败分片单独重试与断点保留。"
+    },
     {
       "version": "1.20.9",
       "date": "2026-12-09",
@@ -2347,5 +2357,5 @@
       ]
     }
   ],
-  "signature": "bJuOln7LIIMZj/dZa9+XtemQzfIb+w9JztfLOTQ3iB3ODuKmTECPloahtQF4Xh7wpIjlq2Swz9caJzhmheZBAw=="
+  "signature": "dMJsF13Ou72eZnje05icxZulAEuYPHl+oU6UCr0T3kG0ZlnYhPKQ1gkc2sYPfxYvEzYXB5lBt0tZ8I0rQ3oVCA=="
 }
