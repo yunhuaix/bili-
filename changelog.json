@@ -1,8 +1,19 @@
 {
-  "current": "1.24.6",
-  "range": "v1.6.0 → v1.24.6",
+  "current": "1.24.7",
+  "range": "v1.6.0 → v1.24.7",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.7",
+      "date": "2026-12-10",
+      "title": "照片修复补丁自包含",
+      "tags": [
+        "照片",
+        "修复",
+        "更新"
+      ],
+      "summary": "修复 1.24.6 在部分安装目录升级后提示 ModuleNotFoundError: No module named image_io 的问题：照片推理脚本改为自带 Unicode 读写函数，不再依赖单独新增的 image_io.py；中文、空格和 # 路径支持、读取失败提示以及屏蔽 PyTorch 弃用警告都保留。"
+    },
     {
       "version": "1.24.6",
       "date": "2026-12-10",
@@ -2753,5 +2764,5 @@
       ]
     }
   ],
-  "signature": "Fj4Ig/cMvCqmN5WQUJVzt/m/8dv17e2Totq3T5nsCsnbYF8tqfROwFCe9yBuEMTLTwrfWqw2+mlpt15VELByDA=="
+  "signature": "SuLSsRt9XW7UiaVGQLgR1axzKg8mURbyuBWghVNkhuHm89JdwubVT2J0y/GxxYqrdVX3EcYKjWFAJRibJptbDw=="
 }
