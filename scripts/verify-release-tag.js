@@ -71,6 +71,27 @@ if (manifestName === 'latest.json') {
     }
   }
 
+  // 补丁包门禁：客户端只认 from 命中或 universal:true。
+  // 1.23.7–1.24.1 的清单在模板重写时丢了 from，连续 5 个版本补丁被拒，
+  // 每次都退回 219MB 完整包；这里必须把字段缺失挡在发布前。
+  const patch = manifest.files && manifest.files.patch;
+  if (!patch) {
+    failures.push('latest.json: 缺少 files.patch');
+  } else {
+    const from = patch.from;
+    const fromOk = Array.isArray(from) && from.length > 0
+      && from.every((item) => typeof item === 'string' && /^\d+\.\d+\.\d+$/.test(item));
+    if (from !== undefined && !fromOk) {
+      failures.push('latest.json: files.patch.from 必须是非空版本号数组');
+    }
+    if (!fromOk && patch.universal !== true) {
+      failures.push('latest.json: files.patch 需要非空 from 或 universal:true，否则客户端会拒绝补丁');
+    }
+    if (patch.universal !== undefined && patch.universal !== true) {
+      failures.push('latest.json: files.patch.universal 只能写成布尔 true');
+    }
+  }
+
   let changelog;
   try {
     changelog = readJson('changelog.json');

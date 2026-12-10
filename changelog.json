@@ -1,8 +1,19 @@
 {
-  "current": "1.24.1",
-  "range": "v1.6.0 → v1.24.1",
+  "current": "1.24.2",
+  "range": "v1.6.0 → v1.24.2",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.2",
+      "date": "2026-12-10",
+      "title": "补丁包恢复可用",
+      "tags": [
+        "更新",
+        "修复",
+        "发布"
+      ],
+      "summary": "修复更新清单缺少 from 字段导致 1.23.7 起补丁包被客户端拒绝、每次退回完整包的问题：清单恢复适用版本白名单并标记 universal，客户端同时接受 from 命中或 universal: true；发布校验新增补丁元数据断言，npm test 加入测试清单守卫和遗漏的两条用例。"
+    },
     {
       "version": "1.24.1",
       "date": "2026-12-10",
@@ -2698,5 +2709,5 @@
       ]
     }
   ],
-  "signature": "inwPAd9gfH2ZRf1LCkwxisQMAKF7GZqT7pN17I/AokVMNSg5e9/hsv1ejDVjnwosfbXFhADE6g4jdHtKZ5f4CA=="
+  "signature": "4FHgt61q7EFqBjnDTvJOtscCdFTlMzxx7UPzn/KlkQ8hiuJ7yv0LDI6nMCWv1s0ub3yCo3yKbUQIdUVQzTtQCQ=="
 }
