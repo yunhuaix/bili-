@@ -1,8 +1,32 @@
 {
-  "current": "1.25.4",
-  "range": "v1.6.0 → v1.25.4",
-  "updated": "2026-12-10",
+  "current": "1.25.5",
+  "range": "v1.6.0 → v1.25.5",
+  "updated": "2026-12-11",
   "entries": [
+    {
+      "version": "1.25.5",
+      "date": "2026-12-11",
+      "title": "动态文案跟随语言",
+      "tags": [
+        "国际化",
+        "界面",
+        "修复",
+        "体验"
+      ],
+      "summary": "英文及其他语言界面里的动态中文改为跟随当前语言显示，包括超清/修复引擎状态、更新提示、保存提示、设置里的运行状态与存储分类、账号状态和更新日志标签；以后新增动态状态也会走同一套语言包。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "超清图片、视频超清和照片修复的引擎状态、模型数量/体积、安装状态改为按当前语言显示。",
+            "更新页的新版本提示、补丁包/完整包名称和下载按钮随当前语言显示。",
+            "设置页“已自动保存”等保存状态，更新日志的当前/标签/查看详情和摘要改为按当前语言显示。",
+            "新增英文兜底，俄语、法语、日语、韩语缺少对应翻译时不再回退到中文。",
+            "设置里的运行状态、存储分类/占用说明和账号状态也随当前语言显示。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.25.4",
       "date": "2026-12-10",
@@ -2915,5 +2939,5 @@
       ]
     }
   ],
-  "signature": "maIhicGMgRodiD/Kh5nwkXhFj3qPfOjoZUSA4BK2YpBKEc9tnCKdDOpo25X6S4tSw17JjhEtGt+ESIAjj23LDA=="
+  "signature": "VHzRca59ymkdb0tA/ztCEm5iTJmZ7HEHUVmMNsKWWT+RDHGDWo8kstDXNFyKQ1MEiEFoDY0/gLaJXIkPuTglCw=="
 }
