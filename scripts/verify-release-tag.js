@@ -49,6 +49,28 @@ if (manifest.version !== expected) {
 }
 
 if (manifestName === 'latest.json') {
+  // name 不是客户端下载时使用的字段，但手工下载、镜像脚本和第三方工具
+  // 会直接按 name 拼地址。清单模板跨版本复制时很容易只改 version/url，
+  // 忘记改这五个文件名，所以这里一并校验。
+  const expectedNames = {
+    win64: `BiliFetch-v${expected}-win64.zip`,
+    patch: `BiliFetch-v${expected}-patch.zip`,
+    source: `BiliFetch-v${expected}-source.zip`,
+    portable: `BiliFetch-${expected}-portable.zip`,
+    setup: `BiliFetch-Setup-${expected}.exe`
+  };
+  for (const [key, expectedName] of Object.entries(expectedNames)) {
+    const file = manifest.files && manifest.files[key];
+    if (!file) continue;
+    if (file.name !== expectedName) {
+      failures.push(`${manifestName}: files.${key}.name=${file.name}，期望 ${expectedName}`);
+    }
+    const urlName = String(file.url || '').split('/').pop().split('?')[0];
+    if (urlName && urlName !== expectedName) {
+      failures.push(`${manifestName}: files.${key}.url 文件名=${urlName}，期望 ${expectedName}`);
+    }
+  }
+
   let changelog;
   try {
     changelog = readJson('changelog.json');
