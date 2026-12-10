@@ -1,8 +1,19 @@
 {
-  "current": "1.24.3",
-  "range": "v1.6.0 → v1.24.3",
+  "current": "1.24.4",
+  "range": "v1.6.0 → v1.24.4",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.4",
+      "date": "2026-12-10",
+      "title": "存储明细更清爽",
+      "tags": [
+        "界面",
+        "存储",
+        "优化"
+      ],
+      "summary": "设置 → 存储的分类明细改成整行点击展开：默认只保留分类名、一句说明、占比和大小，点开后才显示用途、实际路径、最大文件、模型列表和清理/卸载按钮；顶部图例去掉两行构成明细，并移除全局「查看明细」开关，减少视觉层级。PyTorch 卸载和安装包清理入口收进对应分类详情底部。"
+    },
     {
       "version": "1.24.3",
       "date": "2026-12-10",
@@ -2720,5 +2731,5 @@
       ]
     }
   ],
-  "signature": "5+h096RkgfrilltZaIhZdXnRtbxut/ikrFY9QzT+Ez++iairKjnnf46hEW+xggoJ4ubROTDmdky3OhSSCExRDA=="
+  "signature": "njX0iO5e1NgqKUWq+8Fyz6OIEOcxIdtnaYiFVP0dJTGb84V/4tMHTLCIn0BYoqxoNGqIsnPV5wKx2LruzEDGAA=="
 }
