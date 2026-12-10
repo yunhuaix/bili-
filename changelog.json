@@ -1,8 +1,19 @@
 {
-  "current": "1.24.0",
-  "range": "v1.6.0 → v1.24.0",
+  "current": "1.24.1",
+  "range": "v1.6.0 → v1.24.1",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.1",
+      "date": "2026-12-10",
+      "title": "硬盘占用说明更清楚",
+      "tags": [
+        "设置",
+        "存储",
+        "优化"
+      ],
+      "summary": "设置 → 存储的硬盘占用明细改成「每一类是什么、在哪个目录、能不能删」：顶部直接给出最大占用项，图例标出每个分组的构成，分类里补上用途说明、实际路径、最大的文件和清理提示。PyTorch 与自带的 CUDA 库单独列为「PyTorch 运行库」，6GB 左右的占用可以直接对应到 torch，不再混在运行环境里。"
+    },
     {
       "version": "1.24.0",
       "date": "2026-12-10",
@@ -2687,5 +2698,5 @@
       ]
     }
   ],
-  "signature": "BJ6M0mcvNufLMZkO/xvqtQASVH/bX/iMfwqGIO5aV+5B4lFUUxlszijreZ3Wq13U6L5GGCsy+37Y/ozm57FeDA=="
+  "signature": "inwPAd9gfH2ZRf1LCkwxisQMAKF7GZqT7pN17I/AokVMNSg5e9/hsv1ejDVjnwosfbXFhADE6g4jdHtKZ5f4CA=="
 }
