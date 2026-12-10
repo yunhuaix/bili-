@@ -1,8 +1,20 @@
 {
-  "current": "1.23.7",
-  "range": "v1.6.0 → v1.23.7",
+  "current": "1.23.8",
+  "range": "v1.6.0 → v1.23.8",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.23.8",
+      "date": "2026-12-10",
+      "title": "i18n 单一消息目录",
+      "tags": [
+        "重构",
+        "维护",
+        "国际化",
+        "i18n"
+      ],
+      "summary": "把 en / ru / fr / ja / ko 五套独立字典合并为单一 MESSAGES 目录：每条源文案只出现一次，英文必填，其余语言缺译时回退英文；新增文案只改一处。运行时仍用 TreeWalker 和属性翻译，语言切换行为不变。"
+    },
     {
       "version": "1.23.7",
       "date": "2026-12-10",
@@ -2653,5 +2665,5 @@
       ]
     }
   ],
-  "signature": "SlO92Jl9F96d3OTBtCmXXiRvkxMoEEo1sMR5PtjgnExXulzYoDEdc9wwAQCZmjvKZtqsVpUNzAe8p9kskOu8BA=="
+  "signature": "oLpN31ZGqEQzs5dEPCw+wlmu7Lk3R1DCQNRRbxVPDJqxU2V51Y1o/oodMPuNQWWdl51aLsWx9m8BAjgN/6bZAQ=="
 }
