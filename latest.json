@@ -1,7 +1,7 @@
 {
   "version": "1.23.4",
   "published_at": "2026-12-10",
-  "title": "视频解析稳定性专项 2",
+  "title": "视频解析稳定性专项",
   "notes": "B 站原生 view + playurl 优先仅在应用内登录态存在时使用，未登录或浏览器 Cookie 模式仍先走 yt-dlp，避免解析提速反而降画质；原生接口与 yt-dlp 任一方的 SSL 证书错误都会保留安全确认标记；此前的空壳结果拦截、抖音短链/页面读取超时、重复解析锁、yt-dlp 输出上限和旧结果清理全部保留。",
   "files": {
     "win64": {
@@ -110,5 +110,5 @@
   },
   "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.23.4",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
-  "signature": "ELt/pdvUS8ORoUjTVLeofosNmhigm0PIhnJUwfswWLVCkP3PV+sv/l0c6n1KIxWwYRROHwm+aNCIZBnQPdfuCQ=="
+  "signature": "gaBARiBpTqzgNlfgJ3wcJ+174ptv/jLjlAPY8CTz3UnRkI/51HiZ132HE4IgM+t/xAEuYAiWJsb9o0hl/YHzDQ=="
 }
