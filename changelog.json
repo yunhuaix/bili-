@@ -1,8 +1,31 @@
 {
-  "current": "1.25.5",
-  "range": "v1.6.0 → v1.25.5",
+  "current": "1.25.6",
+  "range": "v1.6.0 → v1.25.6",
   "updated": "2026-12-11",
   "entries": [
+    {
+      "version": "1.25.6",
+      "date": "2026-12-11",
+      "title": "抖音登录改为内嵌卡片",
+      "tags": [
+        "抖音",
+        "登录",
+        "界面",
+        "体验"
+      ],
+      "summary": "抖音登录不再打开 1000×820 的完整抖音首页窗口，改为在主窗口内直接裁出官方登录卡片，只显示二维码、手机号验证码和密码登录；扫码成功自动收起，点卡片右上角 ×、遮罩或按 Esc 也可关闭。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "登录抖音改为应用内紧凑登录卡片，不再弹出完整抖音首页大窗口。",
+            "保留官方二维码、验证码登录和密码登录页签，登录态仍写入原抖音分区。",
+            "登录成功后自动关闭面板并刷新账号状态；卡片右上角 ×、遮罩和 Esc 均可关闭。",
+            "已登录时切换账号会先退出当前抖音登录，再打开新的登录卡片。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.25.5",
       "date": "2026-12-11",
@@ -2939,5 +2962,5 @@
       ]
     }
   ],
-  "signature": "VHzRca59ymkdb0tA/ztCEm5iTJmZ7HEHUVmMNsKWWT+RDHGDWo8kstDXNFyKQ1MEiEFoDY0/gLaJXIkPuTglCw=="
+  "signature": "0s5Be0rJ1qr0VPr03/5wGVh8SzGsFBwSEpObsBbcPcR5DIdqFAzvEQPkuJVYcK4xDIlFRvhlYD/IbXSroOtrBA=="
 }
