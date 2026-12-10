@@ -1,8 +1,19 @@
 {
-  "current": "1.24.5",
-  "range": "v1.6.0 → v1.24.5",
+  "current": "1.24.6",
+  "range": "v1.6.0 → v1.24.6",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.6",
+      "date": "2026-12-10",
+      "title": "照片修复支持中文路径",
+      "tags": [
+        "照片",
+        "修复",
+        "兼容"
+      ],
+      "summary": "照片修复不再因为输入或输出路径含中文、空格、# 而失败：后端改用字节流读取并由 Pillow 兜底，写出同样走二进制编码；读取失败会直接提示「图片无法读取」，不再只留下 global loadsave.cpp。照片子进程同时屏蔽 PyTorch 弃用警告，真实错误更容易看到。"
+    },
     {
       "version": "1.24.5",
       "date": "2026-12-10",
@@ -2742,5 +2753,5 @@
       ]
     }
   ],
-  "signature": "4C8orkALBm55V7xmD5ewQBIdvRmTs02oKlpchepSk3EGww2i218+nRiLoe6TCDn4yIUb4F9i5bkrbvMJvubPBA=="
+  "signature": "Fj4Ig/cMvCqmN5WQUJVzt/m/8dv17e2Totq3T5nsCsnbYF8tqfROwFCe9yBuEMTLTwrfWqw2+mlpt15VELByDA=="
 }
