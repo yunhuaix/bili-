@@ -1,8 +1,20 @@
 {
-  "current": "1.23.5",
-  "range": "v1.6.0 → v1.23.5",
+  "current": "1.23.6",
+  "range": "v1.6.0 → v1.23.6",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.23.6",
+      "date": "2026-12-10",
+      "title": "渲染层模块化拆分",
+      "tags": [
+        "重构",
+        "维护",
+        "稳定性",
+        "渲染层"
+      ],
+      "summary": "把 4528 行的 ui/app.js 拆成 core.js、7 个页面模块和 233 行入口：状态、格式化、主题、语言、账号等基础能力收进 core，导航/解析/下载/设置/账号/更新日志/超清图片/本地增强/更新按页面归位；保留唯一 window.BiliUI 命名空间和原有调用顺序，页面行为不变。新增渲染层源码聚合读取、文件行数预算、模块结构与语法护栏，避免后续维护重新堆回单文件。"
+    },
     {
       "version": "1.23.5",
       "date": "2026-12-10",
@@ -2629,5 +2641,5 @@
       ]
     }
   ],
-  "signature": "sJG3hZ0otR++OhSrKS4XOZZSkFVZpoyU+dcAZMkF2n7obNN4x94jC+Mh85buIOj3TjpyAcTg7eousoqcufFwCg=="
+  "signature": "UR6PNeAQk5D5jwzbWSYKu64u9OWHiOBI/6Dm40HK99fcBcH1KN/tkeVpdGVh6MFbeH/nIOvyDVrICgIexgguAA=="
 }
