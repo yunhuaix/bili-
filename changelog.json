@@ -1,8 +1,21 @@
 {
-  "current": "1.23.3",
-  "range": "v1.6.0 → v1.23.3",
+  "current": "1.23.4",
+  "range": "v1.6.0 → v1.23.4",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.23.4",
+      "date": "2026-12-10",
+      "title": "B 站解析画质与证书兜底",
+      "tags": [
+        "修复",
+        "解析",
+        "画质",
+        "B站",
+        "稳定性"
+      ],
+      "summary": "原生 B 站接口只在应用内登录态存在时优先使用；未登录或使用浏览器 Cookie 模式时仍先交给 yt-dlp，避免解析提速反而只拿到 720P。原生接口和 yt-dlp 任意一侧出现 SSL 证书错误时都会保留 SSL_CERTIFICATE 标记，证书安全确认不会因为回退合并而丢失。"
+    },
     {
       "version": "1.23.3",
       "date": "2026-12-10",
@@ -2603,5 +2616,5 @@
       ]
     }
   ],
-  "signature": "WwxOUjGtv5Ar1dLl9Nnu1SGtW0hRx7WkDsWSVK/b8G3hpgGFDwWCb/SebWFImSHazqGDNOKyBt0nFA0MSmUVBA=="
+  "signature": "MX2GU67iPVTrBVEaZzfDNdJQewiiDD0ANLwpgYEs5z97nP8/FXNy76mrSgNr9t5cL1b/a4GgIGDIuzNQOyfiCw=="
 }
