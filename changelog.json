@@ -1,8 +1,21 @@
 {
-  "current": "1.23.4",
-  "range": "v1.6.0 → v1.23.4",
+  "current": "1.23.5",
+  "range": "v1.6.0 → v1.23.5",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.23.5",
+      "date": "2026-12-10",
+      "title": "解析提速与 B 站短链",
+      "tags": [
+        "优化",
+        "解析",
+        "速度",
+        "B站",
+        "抖音"
+      ],
+      "summary": "B 站 b23.tv/bili2233.cn 分享短链在应用内登录态存在时先展开为 BV，再走原生 view + playurl，省掉 yt-dlp 整页解析；展开超时或失败自动回退原路径。抖音首屏读取从 900ms 提前到 700ms，并在启动后预建图文临时会话，缩短第一次解析等待；所有新增动作都有超时/回退，不改变下载链路。"
+    },
     {
       "version": "1.23.4",
       "date": "2026-12-10",
@@ -2616,5 +2629,5 @@
       ]
     }
   ],
-  "signature": "MX2GU67iPVTrBVEaZzfDNdJQewiiDD0ANLwpgYEs5z97nP8/FXNy76mrSgNr9t5cL1b/a4GgIGDIuzNQOyfiCw=="
+  "signature": "sJG3hZ0otR++OhSrKS4XOZZSkFVZpoyU+dcAZMkF2n7obNN4x94jC+Mh85buIOj3TjpyAcTg7eousoqcufFwCg=="
 }
