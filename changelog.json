@@ -1,8 +1,29 @@
 {
-  "current": "1.25.3",
-  "range": "v1.6.0 → v1.25.3",
+  "current": "1.25.4",
+  "range": "v1.6.0 → v1.25.4",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.25.4",
+      "date": "2026-12-10",
+      "title": "对比方向修正",
+      "tags": [
+        "照片",
+        "对比",
+        "体验"
+      ],
+      "summary": "照片修复和超清图片的拖动对比改为 0% 完整原图、100% 完整修复/超清结果；之前 0% 是修复后、100% 是原图，和滑杆方向相反。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "照片修复拖动对比改为 0% 完整原图，100% 完整修复结果。",
+            "超清图片的效果对比同步改为 0% 原图，100% 超清后，两个页面手势一致。",
+            "拖动时修复/超清层从右往左覆盖，左侧原图、右侧结果；回到 0% 或 100% 时隐藏另一侧角标，避免标错。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.25.3",
       "date": "2026-12-10",
@@ -2894,5 +2915,5 @@
       ]
     }
   ],
-  "signature": "MMulYbEMhmr7h+FdFnfbBu0c/ECC9fvXiQysLDT1q59GVcCyNRzE3vzFBehUR7IburQyeolxY3XC0mhyjjwSDw=="
+  "signature": "maIhicGMgRodiD/Kh5nwkXhFj3qPfOjoZUSA4BK2YpBKEc9tnCKdDOpo25X6S4tSw17JjhEtGt+ESIAjj23LDA=="
 }
