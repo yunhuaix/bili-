@@ -1,8 +1,30 @@
 {
-  "current": "1.24.9",
-  "range": "v1.6.0 → v1.24.9",
+  "current": "1.25.0",
+  "range": "v1.6.0 → v1.25.0",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.25.0",
+      "date": "2026-12-10",
+      "title": "抖音解析 3 秒级",
+      "tags": [
+        "抖音",
+        "解析",
+        "优化"
+      ],
+      "summary": "普通视频优先打开作品页 /video/{id}，详情接口和播放器脚本通常 3 秒左右同时返回视频流和清晰度；作品页 5 秒没有媒体数据会自动切回精选页 modal_id 兜底，视频流先到但清晰度未到时最多再等 0.9 秒。1.24.9 的预热窗复用、60 秒保留和页面读取超时继续生效。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "普通视频首条解析路径从精选页 modal_id 改为作品页 /video/{id}，减少一次页面跳转；实测同一公开视频从 5.95 秒降到 2.58 秒。",
+            "作品页 5 秒没有拿到视频流或图集时，自动切换到精选页 modal_id 兜底，不需要用户重新粘贴链接。",
+            "看到视频流但清晰度定义还没到时最多再等 0.9 秒，避免只显示一条“原画”；超过等待时间按现有流返回。",
+            "继续保留 1.24.9 的修复：预热窗正常中止不再误判失败、成功后窗口留作下一次预热、预热保留 60 秒、单次页面读取 8 秒硬超时和阶段耗时日志。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.24.9",
       "date": "2026-12-10",
@@ -2807,5 +2829,5 @@
       ]
     }
   ],
-  "signature": "GyGTm4L5auE450UiBp2yio16KFFivwTxWLGufSo9NU/1dKCiu8JPxOZel1rM29LU6la5HbBqyEDhNhqJ17b4AA=="
+  "signature": "1uWK5SUokHuSMGKGkW9uH0aZMxMorkYuXlWji0NfPL1qpwI7On+timFunKKd73RsXYpYosY4CgrUmWLN79RJDQ=="
 }
