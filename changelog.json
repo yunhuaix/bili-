@@ -1,8 +1,19 @@
 {
-  "current": "1.24.2",
-  "range": "v1.6.0 → v1.24.2",
+  "current": "1.24.3",
+  "range": "v1.6.0 → v1.24.3",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.3",
+      "date": "2026-12-10",
+      "title": "PyTorch 可单独卸载",
+      "tags": [
+        "更新",
+        "存储",
+        "发布"
+      ],
+      "summary": "设置 → 存储的 PyTorch 运行库分类新增卸载按钮：只删除 torch、torchvision、torchaudio 与 CUDA 库及元数据，保留 Python 环境、numpy/opencv 等依赖和模型权重，通常释放 5–7GB；卸载后状态回到运行库未配置，下次配置本地增强时重新安装，安装包缓存可复用。清理动作同步拆到独立模块，避免存储页继续膨胀。"
+    },
     {
       "version": "1.24.2",
       "date": "2026-12-10",
@@ -2709,5 +2720,5 @@
       ]
     }
   ],
-  "signature": "4FHgt61q7EFqBjnDTvJOtscCdFTlMzxx7UPzn/KlkQ8hiuJ7yv0LDI6nMCWv1s0ub3yCo3yKbUQIdUVQzTtQCQ=="
+  "signature": "5+h096RkgfrilltZaIhZdXnRtbxut/ikrFY9QzT+Ez++iairKjnnf46hEW+xggoJ4ubROTDmdky3OhSSCExRDA=="
 }
