@@ -1,8 +1,30 @@
 {
-  "current": "1.24.8",
-  "range": "v1.6.0 → v1.24.8",
+  "current": "1.24.9",
+  "range": "v1.6.0 → v1.24.9",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.9",
+      "date": "2026-12-10",
+      "title": "抖音解析提速",
+      "tags": [
+        "抖音",
+        "解析",
+        "优化"
+      ],
+      "summary": "修复抖音预热窗接管时把正常导航中止误判为加载失败的问题，第一次解析不再空等一轮失败后整轮重试；解析成功后的隐藏窗留作下一次预热窗，连续解析不再重复冷启动；预热窗保留时间延长到 60 秒，单次页面读取增加 8 秒硬超时。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "接管仍在加载的预热窗时，不再把 Chromium 的 ERR_ABORTED(-3) 当作加载失败；第一次解析直接进入页面读取，不再先失败再整轮重试。",
+            "视频解析成功后的隐藏窗留作下一次的预热窗，连续解析多条视频时复用同一套 Chromium 会话和脚本缓存。",
+            "预热窗保留时间从 30 秒延长到 60 秒；单次页面读取最多等待 8 秒，验证页或风控页不会把解析无限拖住。",
+            "解析日志新增总耗时、短链耗时和是否复用预热窗，后续排查慢解析时可以直接定位阶段。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.24.8",
       "date": "2026-12-10",
@@ -2785,5 +2807,5 @@
       ]
     }
   ],
-  "signature": "msFah7Xy5VhrQQiMDzYVVHt0yzw7lN/Mth0dt3tfRLVkJ6y7nYB+dmUOYKEmbtLhdQQ60/4tJbDsGxRvsizPDA=="
+  "signature": "GyGTm4L5auE450UiBp2yio16KFFivwTxWLGufSo9NU/1dKCiu8JPxOZel1rM29LU6la5HbBqyEDhNhqJ17b4AA=="
 }
