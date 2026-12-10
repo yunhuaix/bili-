@@ -1,8 +1,30 @@
 {
-  "current": "1.25.2",
-  "range": "v1.6.0 → v1.25.2",
+  "current": "1.25.3",
+  "range": "v1.6.0 → v1.25.3",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.25.3",
+      "date": "2026-12-10",
+      "title": "照片预计时间校准",
+      "tags": [
+        "照片",
+        "预计",
+        "体验"
+      ],
+      "summary": "照片修复的预计时间改为按「模型装载 + 单图推理」计算：800×600 这类小图不再估成 4 秒；模型真正加载完时会用实际启动耗时校正，完成后记住本机开销，下一次更接近真实耗时。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "照片修复预计时间加入 Python/PyTorch 与模型装载开销，小图不再只按几秒推理时间低估。",
+            "Real-ESRGAN 打出 Testing 0 后，用实际模型加载耗时加推理时间重新校正剩余时间。",
+            "完成后按模型、加速方式和人脸增强记录本机装载开销，后续任务自动沿用，越用越接近实际。",
+            "保留「已用 / 预计剩余」MM:SS 格式和超时后的“仍在处理…”提示。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.25.2",
       "date": "2026-12-10",
@@ -2872,5 +2894,5 @@
       ]
     }
   ],
-  "signature": "VSkdCOPD8PCUtkCK/+JgyMh7Yolk3F44IKDiczFpknkVxRmgcPLSMaDKF1+bwy4tsmm+2fFVHRQbyJ8X0eJ9CA=="
+  "signature": "MMulYbEMhmr7h+FdFnfbBu0c/ECC9fvXiQysLDT1q59GVcCyNRzE3vzFBehUR7IburQyeolxY3XC0mhyjjwSDw=="
 }
