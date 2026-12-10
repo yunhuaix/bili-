@@ -1,8 +1,19 @@
 {
-  "current": "1.23.9",
-  "range": "v1.6.0 → v1.23.9",
+  "current": "1.24.0",
+  "range": "v1.6.0 → v1.24.0",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.0",
+      "date": "2026-12-10",
+      "title": "PyTorch 暂停即时反馈",
+      "tags": [
+        "体验",
+        "优化",
+        "运行环境"
+      ],
+      "summary": "配置运行环境下载 PyTorch 时，点击暂停先立即显示「暂停中…」、冻结速度与进度，挂起完成后再显示「继续」；继续操作同样即时反馈。进程控制改为先挂起配置主进程，再枚举和挂起子进程，减少点击后的等待；失败会自动恢复按钮和状态。"
+    },
     {
       "version": "1.23.9",
       "date": "2026-12-10",
@@ -2676,5 +2687,5 @@
       ]
     }
   ],
-  "signature": "jejUcSqnl0kkfh5gfWYiwp9nisXwxDr9+IQ03/iKMxvohLohehHa8wcy0+x9+6v33FhHHAC2X8S+FVw4RW9NAA=="
+  "signature": "BJ6M0mcvNufLMZkO/xvqtQASVH/bX/iMfwqGIO5aV+5B4lFUUxlszijreZ3Wq13U6L5GGCsy+37Y/ozm57FeDA=="
 }
