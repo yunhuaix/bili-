@@ -1,8 +1,21 @@
 {
-  "current": "1.23.2",
-  "range": "v1.6.0 → v1.23.2",
+  "current": "1.23.3",
+  "range": "v1.6.0 → v1.23.3",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.23.3",
+      "date": "2026-12-10",
+      "title": "视频解析稳定性专项",
+      "tags": [
+        "修复",
+        "解析",
+        "稳定性",
+        "B站",
+        "抖音"
+      ],
+      "summary": "视频解析链路按“先原生、后 yt-dlp”的顺序加固：B 站单个稿件优先用 view + playurl 公开接口，绕开网页初始化数据缺失，失败再回退 yt-dlp；空壳 JSON、B 站只有音频没有视频的解析结果不再冒充成功；抖音短链展开和隐藏页读取都增加硬超时，正常跳转产生的 ERR_ABORTED 不再被误判为页面加载失败；连续重复解析会被拦截，避免多个 yt-dlp 和隐藏窗争抢资源；yt-dlp 输出增加内存上限；新链接开始解析即清除旧结果，防止解析失败时误下载上一个视频。"
+    },
     {
       "version": "1.23.2",
       "date": "2026-12-10",
@@ -2590,5 +2603,5 @@
       ]
     }
   ],
-  "signature": "wpoHFNbfWHCTUkLswEHzeJkfEpMbNvQsHEGdnfrRu7hNRVxIaRrWXQgxIesswa9/rYcQ4tNbe9wqQ/W0pDc6DA=="
+  "signature": "WwxOUjGtv5Ar1dLl9Nnu1SGtW0hRx7WkDsWSVK/b8G3hpgGFDwWCb/SebWFImSHazqGDNOKyBt0nFA0MSmUVBA=="
 }
