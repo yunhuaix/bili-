@@ -1,8 +1,20 @@
 {
-  "current": "1.23.6",
-  "range": "v1.6.0 → v1.23.6",
+  "current": "1.23.7",
+  "range": "v1.6.0 → v1.23.7",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.23.7",
+      "date": "2026-12-10",
+      "title": "渲染层拆分收口",
+      "tags": [
+        "重构",
+        "维护",
+        "稳定性",
+        "渲染层"
+      ],
+      "summary": "在 1.23.6 的拆分基础上把账号渲染从 core 下沉到 account 视图，七个视图统一 init / show / render / hide 生命周期，switchView 只负责路由；updateCenter 延迟到 init 内创建，入口 app.js 降到 217 行。新增 ui-budgets.json 行数预算、视图生命周期护栏和 docs/ui-smoke.md 冒烟清单。"
+    },
     {
       "version": "1.23.6",
       "date": "2026-12-10",
@@ -2641,5 +2653,5 @@
       ]
     }
   ],
-  "signature": "UR6PNeAQk5D5jwzbWSYKu64u9OWHiOBI/6Dm40HK99fcBcH1KN/tkeVpdGVh6MFbeH/nIOvyDVrICgIexgguAA=="
+  "signature": "SlO92Jl9F96d3OTBtCmXXiRvkxMoEEo1sMR5PtjgnExXulzYoDEdc9wwAQCZmjvKZtqsVpUNzAe8p9kskOu8BA=="
 }
