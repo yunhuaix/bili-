@@ -1,8 +1,30 @@
 {
-  "current": "1.25.0",
-  "range": "v1.6.0 → v1.25.0",
+  "current": "1.25.1",
+  "range": "v1.6.0 → v1.25.1",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.25.1",
+      "date": "2026-12-10",
+      "title": "本地增强进度统一",
+      "tags": [
+        "照片",
+        "视频",
+        "体验"
+      ],
+      "summary": "超清图片、视频超清和照片修复的任务进度统一为「已用 MM:SS / 预计剩余 MM:SS」；照片修复按图片尺寸、模型、人脸增强和 GPU/CPU 估算总耗时，处理中每秒刷新预计剩余。任务开始时如果进度浮层在窗口外，会自动滚入可见区域。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "照片修复新增预计修复时间：按图片像素、模型、人脸增强和本机加速方式估算总耗时，运行中每秒刷新预计剩余。",
+            "超清图片、视频超清和照片修复统一使用 MM:SS 计时和「已用 / 预计剩余」字段，不再出现“单张处理”“本地逐帧处理”“等待中”三套写法。",
+            "照片队列在真实百分比为 0 时显示“处理中”，不再显示容易误解的 0%。",
+            "任务开始时如果进度浮层在窗口可视区域外，会自动滚到可见位置；估算超时后显示“仍在处理…”，不会一直停在“即将完成”。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.25.0",
       "date": "2026-12-10",
@@ -2829,5 +2851,5 @@
       ]
     }
   ],
-  "signature": "1uWK5SUokHuSMGKGkW9uH0aZMxMorkYuXlWji0NfPL1qpwI7On+timFunKKd73RsXYpYosY4CgrUmWLN79RJDQ=="
+  "signature": "PZSYuwa6+yW7AWPPduyzuV3yaYwYGvgb1ApUSOKJ7JqE5AyJzYU86VlWj1k8awQU0Yw4SavTACdAlB+1mI3vBA=="
 }
