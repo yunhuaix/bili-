@@ -1,8 +1,29 @@
 {
-  "current": "1.24.7",
-  "range": "v1.6.0 → v1.24.7",
+  "current": "1.24.8",
+  "range": "v1.6.0 → v1.24.8",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.8",
+      "date": "2026-12-10",
+      "title": "照片修复显示耗时",
+      "tags": [
+        "照片",
+        "体验",
+        "优化"
+      ],
+      "summary": "照片修复处理中改为移动进度条，并每秒显示已用时间，不再一直停在 0%、预计时间停在「正在估算」；完成后在预览下方保留本次「用时 N 秒」，完成提示也带耗时。视频超清的百分比和预计剩余时间保持不变。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "照片单图推理没有逐块百分比时，处理中显示持续移动的进度条和每秒更新的已用时间。",
+            "照片修复完成后保留本次耗时，预览下方显示「用时 N 秒」，完成提示同步带耗时。",
+            "视频超清仍按真实进度计算百分比和预计剩余时间，不受照片样式影响。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.24.7",
       "date": "2026-12-10",
@@ -2764,5 +2785,5 @@
       ]
     }
   ],
-  "signature": "SuLSsRt9XW7UiaVGQLgR1axzKg8mURbyuBWghVNkhuHm89JdwubVT2J0y/GxxYqrdVX3EcYKjWFAJRibJptbDw=="
+  "signature": "msFah7Xy5VhrQQiMDzYVVHt0yzw7lN/Mth0dt3tfRLVkJ6y7nYB+dmUOYKEmbtLhdQQ60/4tJbDsGxRvsizPDA=="
 }
