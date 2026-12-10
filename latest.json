@@ -1,41 +1,41 @@
 {
-  "version": "1.24.4",
+  "version": "1.24.5",
   "published_at": "2026-12-10",
-  "title": "存储明细更清爽",
-  "notes": "设置 → 存储的分类明细改为整行点击展开：默认只显示分类、一句说明、占比和大小，展开后才看用途、路径、最大文件、模型和清理/卸载按钮；顶部图例去掉构成小字，并移除全局「查看明细」开关，减少视觉层级。",
-  "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.24.4",
+  "title": "视频预览修复黑屏",
+  "notes": "视频超清完成后预览不再黑屏：输出文件名含 #、空格、中文或 ? 时，本地播放地址会逐段编码，避免 # 被当成 URL 片段截断；没有可用输出时恢复空状态。处理中新增预计剩余时间，按已有进度和处理耗时动态估算，封装阶段显示「正在封装输出…」。",
+  "release_url": "https://github.com/yunhuaix/bili-/releases/tag/v1.24.5",
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
   "files": {
     "win64": {
-      "size": 219371666,
-      "sha256": "27dfca55a8d2cf2850db36cf7e79fec1c521b4aa3c9d815e6b162a3a8770bedc",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip",
-      "name": "BiliFetch-v1.24.4-win64.zip",
+      "size": 219373067,
+      "sha256": "d96a8dd4ab4cb813de6bb9a5a04ec67cc76bd09b21a4f6933bb5f3785edb07c6",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip",
+      "name": "BiliFetch-v1.24.5-win64.zip",
       "mirrors": [
-        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip",
-        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip",
-        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip",
-        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip",
-        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-win64.zip"
+        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip",
+        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip",
+        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip",
+        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-win64.zip"
       ]
     },
     "patch": {
-      "size": 15080816,
-      "sha256": "2e0f9fa5cc7d6f9688ca9db65748fa994cec662c99d55735a1a82cc2ada57189",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip",
-      "name": "BiliFetch-v1.24.4-patch.zip",
+      "size": 15082044,
+      "sha256": "d8e0de30d2e3e105a21486d2e428f0ca8f7cb498625aae4b37d3ea1200752103",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip",
+      "name": "BiliFetch-v1.24.5-patch.zip",
       "mirrors": [
-        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip",
-        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip",
-        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip",
-        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip",
-        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-patch.zip"
+        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip",
+        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip",
+        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip",
+        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-patch.zip"
       ],
       "from": [
         "1.21.3",
@@ -68,58 +68,59 @@
         "1.24.0",
         "1.24.1",
         "1.24.2",
-        "1.24.3"
+        "1.24.3",
+        "1.24.4"
       ],
       "universal": true
     },
     "source": {
-      "size": 56889048,
-      "sha256": "ca2cd735f3b3a9d38bb62ac2b5b7c84e5a4af65eed788e7420e3edb121f02a3b",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip",
-      "name": "BiliFetch-v1.24.4-source.zip",
+      "size": 56891583,
+      "sha256": "bedc90e9dad15b95375c7527cfebcb6e9a856c618a76c44f1074dce13d444366",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip",
+      "name": "BiliFetch-v1.24.5-source.zip",
       "mirrors": [
-        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip",
-        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip",
-        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip",
-        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip",
-        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-v1.24.4-source.zip"
+        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip",
+        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip",
+        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip",
+        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-v1.24.5-source.zip"
       ]
     },
     "portable": {
-      "size": 219371666,
-      "sha256": "27dfca55a8d2cf2850db36cf7e79fec1c521b4aa3c9d815e6b162a3a8770bedc",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip",
-      "name": "BiliFetch-1.24.4-portable.zip",
+      "size": 219373067,
+      "sha256": "d96a8dd4ab4cb813de6bb9a5a04ec67cc76bd09b21a4f6933bb5f3785edb07c6",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip",
+      "name": "BiliFetch-1.24.5-portable.zip",
       "mirrors": [
-        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip",
-        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip",
-        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip",
-        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip",
-        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-1.24.4-portable.zip"
+        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip",
+        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip",
+        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip",
+        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-1.24.5-portable.zip"
       ]
     },
     "setup": {
-      "size": 219093700,
-      "sha256": "1515f54ca2938524a46d54810f037561ce90cecf260c6c4d49029f14712c3bc0",
-      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe",
-      "name": "BiliFetch-Setup-1.24.4.exe",
+      "size": 219094659,
+      "sha256": "525fd046326178f143c9f82aac7507af9b890ab25f70b36395ae95271402e89d",
+      "url": "https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe",
+      "name": "BiliFetch-Setup-1.24.5.exe",
       "mirrors": [
-        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe",
-        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe",
-        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe",
-        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe",
-        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe",
-        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe",
-        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.4/BiliFetch-Setup-1.24.4.exe"
+        "https://ghp.keleyaa.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe",
+        "https://gh.chjina.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe",
+        "https://github.boki.moe/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe",
+        "https://cdn.crashmc.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe",
+        "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe",
+        "https://githubproxy.cc/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe",
+        "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/v1.24.5/BiliFetch-Setup-1.24.5.exe"
       ]
     }
   },
-  "signature": "s481Rw4eQwOZ6S1IqX0+4UCzdVxsNnzNq6X+7MiHIjGWjp9EuuP+ATUGQI5ovehsNiUw2h6h4k0b7cr934ShCg=="
+  "signature": "1f77UPKefpkoiHXpsxPzes5Dh1tuq17Not/i7oGIFZmfKgm6OV+RMjFNb9AFDrWnMyCkWzkvc38G3rZqv/gzCg=="
 }

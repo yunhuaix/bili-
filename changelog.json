@@ -1,8 +1,19 @@
 {
-  "current": "1.24.4",
-  "range": "v1.6.0 → v1.24.4",
+  "current": "1.24.5",
+  "range": "v1.6.0 → v1.24.5",
   "updated": "2026-12-10",
   "entries": [
+    {
+      "version": "1.24.5",
+      "date": "2026-12-10",
+      "title": "视频预览修复黑屏",
+      "tags": [
+        "视频",
+        "修复",
+        "体验"
+      ],
+      "summary": "视频超清完成后预览不再黑屏：输出文件名含 #、空格、中文或 ? 时，本地播放地址会逐段编码，避免 # 被当成 URL 片段截断；没有可用输出时恢复空状态，不再保留黑色播放器。处理中新增预计剩余时间，按已有进度和处理耗时动态估算，封装阶段显示「正在封装输出…」。"
+    },
     {
       "version": "1.24.4",
       "date": "2026-12-10",
@@ -2731,5 +2742,5 @@
       ]
     }
   ],
-  "signature": "njX0iO5e1NgqKUWq+8Fyz6OIEOcxIdtnaYiFVP0dJTGb84V/4tMHTLCIn0BYoqxoNGqIsnPV5wKx2LruzEDGAA=="
+  "signature": "4C8orkALBm55V7xmD5ewQBIdvRmTs02oKlpchepSk3EGww2i218+nRiLoe6TCDn4yIUb4F9i5bkrbvMJvubPBA=="
 }
