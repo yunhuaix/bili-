@@ -1,8 +1,31 @@
 {
-  "current": "1.26.0",
-  "range": "v1.6.0 → v1.26.0",
+  "current": "1.26.1",
+  "range": "v1.6.0 → v1.26.1",
   "updated": "2026-12-11",
   "entries": [
+    {
+      "version": "1.26.1",
+      "date": "2026-12-11",
+      "title": "抖音登录验证页与速度修复",
+      "tags": [
+        "抖音",
+        "登录",
+        "体验",
+        "修复"
+      ],
+      "summary": "修复手机号验证码登录后“使用原设备扫码”页只闪一下就被收起的问题；登录卡片改为启动后预热并原地复用，打开时不再重新加载完整抖音首页；关闭主窗口增加退出兜底，不再长时间留在后台。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "主进程看到登录 Cookie 后先等待安全验证状态，渲染层在验证页出现期间压住登录层，验证结束后再收起；“使用原设备扫码”页不会再只显示一秒。",
+            "抖音登录卡片在应用启动后预热到桌面尺寸，打开登录面板时直接复用已加载页面和二维码，不再每次新建 webview 重新加载完整首页。",
+            "登录卡片右上角只保留一个关闭按钮，官方卡片自带的重复 × 已隐藏，裁切边缘保持纯白。",
+            "关闭主窗口时增加 1.5 秒退出兜底，避免隐藏预热窗或残留子进程把应用拖在后台。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.26.0",
       "date": "2026-12-11",
@@ -3050,5 +3073,5 @@
       ]
     }
   ],
-  "signature": "yRLG+5XzmJBAiaf/k7v0MwRLJYafsE0lO1tN9c8gJbHJYuJJKnsq4bH6XL0DcGdP/6mEbmnT1ItJkUEnJe0cDw=="
+  "signature": "/jqyD+MTbXAixdBIP2YFtbxlB50aeeAr8hYVQpc8Wx4EHAgT8jyKkVexr3VSyoI/0q6YYlBefB5fBTQzOmoAAQ=="
 }
