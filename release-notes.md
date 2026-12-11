@@ -1,12 +1,10 @@
-## BiliFetch 1.26.6 · 更新镜像与补丁下载提速
+## BiliFetch 1.26.7 · 抖音登录卡片边缘黑边修复
 
-整理更新镜像列表，移除近期持续失灵的代理，补入实测可用的新线路；补丁包按体积使用更轻量的测速采样，减少下载前等待。
+修复抖音登录卡片在“使用原设备扫码”等页面四周残留 1px 黑边的问题：裁切时清理卡片外层的全屏黑色遮罩，并按卡片边框和圆角重新计算尺寸。
 
 ### 本次更新
 
-- 移除 ghp.keleyaa.com、gh.chjina.com、cdn.crashmc.com、gh-proxy.com 等持续返回 429、404 或 Content-Range 异常的更新代理。
-- 新增 github-proxy.lixxing.top、github.1ms.xx.kg、github.880824.xyz、github.ihnic.com、github.tianrld.top、gh.jjj.gv.uy、cfgh.ikgy.top 等实测可用的下载镜像。
-- 检查更新清单新增 gh-proxy.org、github-proxy.lixxing.top、github.1ms.xx.kg 回退源。
-- 小于 32MB 的补丁包把筛速采样从 256KB 降到 128KB，深度测速从 5 条线路/2MB 降到 2 条/512KB，下载前少消耗约 6–10MB 探测流量。
-- 完整包继续沿用 24 段并发；补丁包仍按实测吞吐分配分段，单段失败自动换源续传。
+- 登录卡片裁切时同步清理卡片外层的全屏 fixed 黑色遮罩，并把遮罩改成白色，避免圆角抗锯齿处透出黑边。
+- 登录卡片宽高扣除 modal 的 1px 边框，frame 与卡片严格同宽同高；外层圆角改为跟随抖音卡片实际圆角。
+- 对遮罩淡入延迟补做 300ms / 900ms / 1800ms 三次清理，并注入长效白底样式，验证页切换后不再回黑。
 - 安装版与便携版继续使用同一版本号同步发布。

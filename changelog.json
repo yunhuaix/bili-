@@ -1,8 +1,30 @@
 {
-  "current": "1.26.6",
-  "range": "v1.6.0 → v1.26.6",
+  "current": "1.26.7",
+  "range": "v1.6.0 → v1.26.7",
   "updated": "2026-12-12",
   "entries": [
+    {
+      "version": "1.26.7",
+      "date": "2026-12-12",
+      "title": "抖音登录卡片边缘黑边修复",
+      "tags": [
+        "抖音",
+        "登录",
+        "界面",
+        "修复"
+      ],
+      "summary": "修复抖音登录卡片在“使用原设备扫码”等页面四周残留 1px 黑边的问题：裁切时清理卡片外层的全屏黑色遮罩，并按卡片边框和圆角重新计算尺寸。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "登录卡片裁切时同步清理卡片外层的全屏 fixed 黑色遮罩，并把遮罩改成白色，避免圆角抗锯齿处透出黑边。",
+            "登录卡片宽高扣除 modal 的 1px 边框，frame 与卡片严格同宽同高；外层圆角改为跟随抖音卡片实际圆角。",
+            "对遮罩淡入延迟补做 300ms / 900ms / 1800ms 三次清理，并注入长效白底样式，验证页切换后不再回黑。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.26.6",
       "date": "2026-12-12",
@@ -3188,5 +3210,5 @@
       ]
     }
   ],
-  "signature": "7zbtB/QMB6jr7SJrGk1k3Wp5q2WpPIspQh7bKgAJbxOGbapm3lnRI6TwWPOyu5tSE+FjZbCrsnS0fwbiTp/ODw=="
+  "signature": "Y7lbYM6zN6aBgKYdq8NW9Fdt4Xz/bGrwHwSU97czk/YChkt10doFRtX43MjHcx0ZcE/GeNp/gG0Qs2eCqZs4Bw=="
 }
