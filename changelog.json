@@ -1,8 +1,30 @@
 {
-  "current": "1.25.6",
-  "range": "v1.6.0 → v1.25.6",
+  "current": "1.25.7",
+  "range": "v1.6.0 → v1.25.7",
   "updated": "2026-12-11",
   "entries": [
+    {
+      "version": "1.25.7",
+      "date": "2026-12-11",
+      "title": "更新日志全量英文",
+      "tags": [
+        "i18n",
+        "更新日志",
+        "界面",
+        "修复"
+      ],
+      "summary": "更新日志里的 163 个历史版本全部补齐英文标题、摘要、标签和详情；切到 English 后不再只有最近几个版本是英文，其余仍是中文。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "v1.6.0 到 v1.25.6 的标题、摘要、标签、分组和详情全部补齐英文，英文界面不再混入历史中文条目。",
+            "繁体中文同步补齐全量历史日志译文；俄语、法语、日语、韩语继续按现有规则回退英文。",
+            "新增更新日志翻译覆盖率测试，后续版本缺少英文会直接让 npm test 失败。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.25.6",
       "date": "2026-12-11",
@@ -2962,5 +2984,5 @@
       ]
     }
   ],
-  "signature": "0s5Be0rJ1qr0VPr03/5wGVh8SzGsFBwSEpObsBbcPcR5DIdqFAzvEQPkuJVYcK4xDIlFRvhlYD/IbXSroOtrBA=="
+  "signature": "nXOrsJnwqL93KPrDYss5uZyauvOozInwOg6Tggd2tdxhfw4XXBEosF4voz08fmGclN8X6k3NTZvEMa6pFdviAw=="
 }
