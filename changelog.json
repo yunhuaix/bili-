@@ -1,8 +1,31 @@
 {
-  "current": "1.26.1",
-  "range": "v1.6.0 → v1.26.1",
+  "current": "1.26.2",
+  "range": "v1.6.0 → v1.26.2",
   "updated": "2026-12-11",
   "entries": [
+    {
+      "version": "1.26.2",
+      "date": "2026-12-11",
+      "title": "抖音登录预热按需释放",
+      "tags": [
+        "抖音",
+        "登录",
+        "体验",
+        "修复"
+      ],
+      "summary": "抖音登录页不再在启动后常驻后台：只有进入账号页或鼠标移到登录按钮时才预热，60 秒未打开自动释放，手动关闭后缓存最多 5 分钟；不登录时不再多占一个抖音页面。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "启动时不再创建隐藏抖音登录页；进入账号页、鼠标移到“登录抖音”或键盘聚焦按钮时才触发预热。",
+            "预热后 60 秒内没有打开登录面板就自动销毁，回到不占后台内存的状态。",
+            "手动关闭登录面板后保留页面 5 分钟，方便连续扫码；超时自动释放。",
+            "登录面板打开期间不会被计时器关闭，验证码登录和安全验证流程保持原来的保持逻辑。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.26.1",
       "date": "2026-12-11",
@@ -3073,5 +3096,5 @@
       ]
     }
   ],
-  "signature": "/jqyD+MTbXAixdBIP2YFtbxlB50aeeAr8hYVQpc8Wx4EHAgT8jyKkVexr3VSyoI/0q6YYlBefB5fBTQzOmoAAQ=="
+  "signature": "JdcAXPTD4ZMLvF5ZV1AOaRkHV4AkjeLP3fTNONSarzr/5cfFJPBZ/+ghF0FrOnNf1krhztpbvs6YLAZxTwD9BA=="
 }
