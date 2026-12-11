@@ -1,8 +1,31 @@
 {
-  "current": "1.26.2",
-  "range": "v1.6.0 → v1.26.2",
+  "current": "1.26.3",
+  "range": "v1.6.0 → v1.26.3",
   "updated": "2026-12-11",
   "entries": [
+    {
+      "version": "1.26.3",
+      "date": "2026-12-11",
+      "title": "抖音登录加载卡死修复",
+      "tags": [
+        "抖音",
+        "登录",
+        "体验",
+        "修复"
+      ],
+      "summary": "修复打开抖音登录面板后一直停在“正在加载抖音登录…”的问题：登录页面在切换时脚本可能不返回，现在探测、裁切和预热点击都带超时，失败会自动重试，不再无限转圈。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "登录卡片探测和裁切增加 1.8–2.6 秒超时；页面切换导致脚本不返回时自动重试，不再清掉探测后一直转圈。",
+            "探测过程不再重叠执行；连续裁切失败会显示明确提示，不会无限停在加载文案。",
+            "预热阶段的“登录”点击也带超时和防重叠，预热完成后打开登录面板实测约 57 毫秒。",
+            "首页加载超过约 6 秒时显示“抖音页面加载较慢，正在继续…”，慢网络下也能看出仍在工作。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.26.2",
       "date": "2026-12-11",
@@ -3096,5 +3119,5 @@
       ]
     }
   ],
-  "signature": "JdcAXPTD4ZMLvF5ZV1AOaRkHV4AkjeLP3fTNONSarzr/5cfFJPBZ/+ghF0FrOnNf1krhztpbvs6YLAZxTwD9BA=="
+  "signature": "fifTea0J9e9FWrM6JU0rfpZGH1jfNFq3mkCxngQCMeqDpxStkBW1N4TNwdUVwW36WyadCAiTIH5PqnseQ/51Dw=="
 }
