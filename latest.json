@@ -11,8 +11,8 @@
   "manifest": "https://github.com/yunhuaix/bili-/releases/latest/download/latest.json",
   "files": {
     "win64": {
-      "size": 219484652,
-      "sha256": "140be279e398df25126a540d03e3d2e1add232bc5c96d4853abb8ea57fd0c604",
+      "size": 219484650,
+      "sha256": "a479f5e75e464d84b0ce4986e31a3273f7e2f4b47c65fd53cb272987eaad8fe4",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.25.7/BiliFetch-v1.25.7-win64.zip",
       "name": "BiliFetch-v1.25.7-win64.zip",
       "mirrors": [
@@ -27,8 +27,8 @@
       ]
     },
     "patch": {
-      "size": 15192152,
-      "sha256": "c2cb2628216dc3c9d9d512e9f5fa00253d703f29181b352e81ed3f999ea081aa",
+      "size": 15192150,
+      "sha256": "7c6524b0825fe6fdad10e7196ff36e3e013e25d8752ec5ba8a7a7967fe5d66ac",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.25.7/BiliFetch-v1.25.7-patch.zip",
       "name": "BiliFetch-v1.25.7-patch.zip",
       "from": [
@@ -90,8 +90,8 @@
       ]
     },
     "source": {
-      "size": 57013403,
-      "sha256": "85215f9e1931c4f9165d6c26c1a758865a4612f40fc5a6d01e38547d12481088",
+      "size": 57013476,
+      "sha256": "12d68eceee0350d8fcb8f44380c1b7242957a34e538e0760f1429a8af673823d",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.25.7/BiliFetch-v1.25.7-source.zip",
       "name": "BiliFetch-v1.25.7-source.zip",
       "mirrors": [
@@ -106,8 +106,8 @@
       ]
     },
     "portable": {
-      "size": 219484652,
-      "sha256": "140be279e398df25126a540d03e3d2e1add232bc5c96d4853abb8ea57fd0c604",
+      "size": 219484650,
+      "sha256": "a479f5e75e464d84b0ce4986e31a3273f7e2f4b47c65fd53cb272987eaad8fe4",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.25.7/BiliFetch-1.25.7-portable.zip",
       "name": "BiliFetch-1.25.7-portable.zip",
       "mirrors": [
@@ -122,8 +122,8 @@
       ]
     },
     "setup": {
-      "size": 219146724,
-      "sha256": "42e5f0b4911d81d3cda90b1620fc972d07999f6237693a4e0a0895d7f1cb34b4",
+      "size": 219146720,
+      "sha256": "95d2a5824c65d734cd81437bb9885ed0406f4de3985f8ddf78818e42319c878a",
       "url": "https://github.com/yunhuaix/bili-/releases/download/v1.25.7/BiliFetch-Setup-1.25.7.exe",
       "name": "BiliFetch-Setup-1.25.7.exe",
       "mirrors": [
@@ -138,5 +138,5 @@
       ]
     }
   },
-  "signature": "wLPf4u8p1ZBBzmeEgOHAx5SIRpT4L4x7q+QFWetwjvuFjD4Jcp0ulVivH7TJT9Qsmt4A2S/QK/bcEelgPnP0DQ=="
+  "signature": "bvqEUsAOwtpoiVUT0gTxkvMCkgt4GBcT2ZjFUT0LZ4K/yKdGUVbnTbr+ayssjPSrw43/mSRoPf+0Pp02GUCADA=="
 }
