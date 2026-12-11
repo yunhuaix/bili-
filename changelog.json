@@ -1,8 +1,29 @@
 {
-  "current": "1.26.7",
-  "range": "v1.6.0 → v1.26.7",
+  "current": "1.26.8",
+  "range": "v1.6.0 → v1.26.8",
   "updated": "2026-12-12",
   "entries": [
+    {
+      "version": "1.26.8",
+      "date": "2026-12-12",
+      "title": "更新进度条宽度稳定",
+      "tags": [
+        "更新",
+        "界面",
+        "修复"
+      ],
+      "summary": "更新下载时，速度文字出现或消失不再挤压进度条；右侧状态信息改为固定宽度列，进度条长度保持稳定。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "更新页的下载进度条改为固定布局：右侧状态信息单独占一列，KB/s、MB/s 或无速度文本切换时，进度条长度不再变化。",
+            "状态文字使用等宽数字并保持单行，文件大小或速度位数变化时不会把进度条挤短。",
+            "保留原有的下载、暂停、断点续传、自动测速和校验逻辑，本次只调整更新页布局。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.26.7",
       "date": "2026-12-12",
@@ -3210,5 +3231,5 @@
       ]
     }
   ],
-  "signature": "Y7lbYM6zN6aBgKYdq8NW9Fdt4Xz/bGrwHwSU97czk/YChkt10doFRtX43MjHcx0ZcE/GeNp/gG0Qs2eCqZs4Bw=="
+  "signature": "2McBXZaGsZ82OnYD9FGklRxvYBm96YNAnHP/p9bLvdzBQNe5fKV710rbSR1RMk1KWMEdyoaig8ht/dEJzOSZBg=="
 }
