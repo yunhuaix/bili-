@@ -1,8 +1,31 @@
 {
-  "current": "1.25.9",
-  "range": "v1.6.0 → v1.25.9",
+  "current": "1.26.0",
+  "range": "v1.6.0 → v1.26.0",
   "updated": "2026-12-11",
   "entries": [
+    {
+      "version": "1.26.0",
+      "date": "2026-12-11",
+      "title": "抖音登录稳定修复",
+      "tags": [
+        "抖音",
+        "登录",
+        "界面",
+        "修复"
+      ],
+      "summary": "修复验证码登录后二维码只闪一下、随即空白并跳回验证码登录页的问题；登录卡片现在只认当前可见的二维码容器，安全验证页会原地重新裁切，不再误裁隐藏的旧登录卡片。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "登录卡片只从当前真正可见的二维码容器向上裁切，验证码登录后留在 DOM 里的隐藏旧卡片不会再被选中。",
+            "进入“使用原设备扫码”安全验证页时原地重新测量卡片，不再把 webview 透明度归零或显示加载层；重新测量失败也保持当前画面，不会闪成空白。",
+            "安全验证页重建 DOM 时不再误点“登录”按钮，避免二维码闪一下又跳回验证码登录页。",
+            "关闭监听改为连续三次看不到卡片才收起，页面切换期间不会误关登录层；初始扫码页固定白底，去掉残留黑边。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.25.9",
       "date": "2026-12-11",
@@ -3027,5 +3050,5 @@
       ]
     }
   ],
-  "signature": "cSsa35Kx7CN/K/nX+HNAt3TyhREuWGk50bKEioFQqH/B+nsStVzTMpZm17Y73r7fvjzER089V1geAtXqp6XfDQ=="
+  "signature": "yRLG+5XzmJBAiaf/k7v0MwRLJYafsE0lO1tN9c8gJbHJYuJJKnsq4bH6XL0DcGdP/6mEbmnT1ItJkUEnJe0cDw=="
 }
