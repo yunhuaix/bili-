@@ -1,8 +1,30 @@
 {
-  "current": "1.26.4",
-  "range": "v1.6.0 → v1.26.4",
-  "updated": "2026-12-11",
+  "current": "1.26.5",
+  "range": "v1.6.0 → v1.26.5",
+  "updated": "2026-12-12",
   "entries": [
+    {
+      "version": "1.26.5",
+      "date": "2026-12-12",
+      "title": "抖音登录风控页修复",
+      "tags": [
+        "抖音",
+        "登录",
+        "修复",
+        "体验"
+      ],
+      "summary": "修复打开抖音登录面板后一直停在“抖音页面加载较慢，正在继续…”、二维码不出现的问题：首次访问遇到抖音风控挑战页会自动重载一次，登录入口改用热榜页，正常网络下可继续复用预热好的登录卡片。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "首次打开遇到抖音返回的 JS 风控挑战页时自动重载一次，不再停在空白页或“Please wait…”提示。",
+            "抖音登录入口从首页改为热榜页，避开首页偶发的风控壳；热榜页顶部登录按钮可直接打开扫码/验证码登录卡片。",
+            "风控页重载最多两次，正常页面和已预热卡片仍按原逻辑复用，不会反复刷新。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.26.4",
       "date": "2026-12-11",
@@ -3142,5 +3164,5 @@
       ]
     }
   ],
-  "signature": "M8kjZpeliuv/PXrTLEshg+mO3gOPKS8tO/6TokYCAvIlFarLuQwyu9zQvC49IQTpBHWEgHPgeO9Ntgmt0q90DQ=="
+  "signature": "1CslZ58FetQyB80jj0xXRD1z6KSa6B7xYSM4LYmYRY0UNDp5FuwzJrIVIf+PqiJ++gJGjcudKA1/rkg/ojbdAg=="
 }
