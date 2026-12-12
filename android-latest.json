@@ -1,23 +1,23 @@
 {
-  "version": "1.2.1",
-  "versionCode": 4,
-  "published_at": "2026-12-06T19:45:00+08:00",
-  "announcement": "BiliFetch Android 1.2.1：修复 1.2.0 解析大概率失败，补 WBI、412 与移动页兜底，保留 4K/HDR/8K。",
-  "notes": "1. 修复 1.2.0 把播流 data 对象当成完整响应、导致解析直接报“播流数据为空”的问题。\n2. 修正 WBI 64 位混淆表，登录态请求不再因为签名错误被判定为风控。\n3. 解析改为旧播流接口优先，登录态再用 WBI 补 4K/HDR/杜比/8K。\n4. 遇到 412 自动刷新访客标识、补浏览器 Cookie 后重试，并增加移动页 720P 兜底。\n5. 某一路视频流地址为空时自动换编码或下一档，durl 多条地址逐条查找。\n6. 继续支持 8K、杜比视界、HDR、4K，默认“最高画质”。",
+  "version": "1.3.0",
+  "versionCode": 5,
+  "published_at": "2026-12-12T16:58:00+08:00",
+  "announcement": "BiliFetch Android 1.3.0：重做链接识别，完整分享文案、无协议短链和纯视频 ID 都能直接解析，并支持从其他 App 分享导入。",
+  "notes": "1. 新增统一链接提取，能从“标题 + 表情 + 口令 + 短链”的完整分享文案里只取真正的 URL。\n2. 支持省略 https:// 的链接，例如 v.douyin.com/xxx、b23.tv/xxx、t.me/channel/123。\n3. 抖音修复分享文案被当成 URL、导致提示“没有识别到视频 ID”的问题，补齐短链跳转、页面脚本 ID、纯数字 ID 和 aweme_id。\n4. B 站优先使用视频 URL 里的 BV 号，避免分享文案里的推荐卡片抢走正片；补齐 p= 分P、av、ep、ss 和 b23 短链。\n5. 新增系统分享入口：在抖音、B 站、浏览器等 App 里分享到 BiliFetch，会自动带入链接并解析。\n6. 链接变化时自动切换平台；修复抖音多档画质排序，默认最高画质不再选到最低档。\n7. 1.3.0 更换了发布证书，已安装 1.2.1 或更早版本需要先卸载旧版再安装。",
   "apk": {
-    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk",
+    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.0/BiliFetch-Android-1.3.0.apk",
     "urls": [
-      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk",
-      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk",
-      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk",
-      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.2.1/BiliFetch-Android-1.2.1.apk"
+      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.0/BiliFetch-Android-1.3.0.apk",
+      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.0/BiliFetch-Android-1.3.0.apk",
+      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.0/BiliFetch-Android-1.3.0.apk",
+      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.0/BiliFetch-Android-1.3.0.apk"
     ],
-    "size": 5947134,
-    "sha256": "431d420ff1f30fd44e5f659a97e0ea7ca4160807b15c4f9b2b9552c0b94a0c5b"
+    "size": 5952958,
+    "sha256": "a9973d6e5a83c62002062646e0da46c70cd8737f183cc4b11c123053476773f1"
   },
   "source": {
-    "name": "BiliFetch-Android-1.2.1-source.zip",
-    "size": 507351,
-    "sha256": "881ae93b25443e05e5e261abc6d4e737748eeb3eccf11ceb03d9b5110cdf0a0f"
+    "name": "BiliFetch-Android-1.3.0-source.zip",
+    "size": 518161,
+    "sha256": "a50a77161a6d03a57b0e449289ca1e0dfa9ba2ccaf63925af907781ae88b6905"
   }
 }
