@@ -1,23 +1,23 @@
 {
-  "version": "1.3.5",
-  "versionCode": 10,
-  "published_at": "2026-12-12T19:00:20+08:00",
-  "announcement": "BiliFetch Android 1.3.5：抖音图文/幻灯片作品支持逐张保存原图到系统相册，不打包 ZIP。",
-  "notes": "1. 抖音图文/幻灯片作品支持解析，结果页显示“N 张图片”。\n2. 下载按钮变为“保存图片”，图片按原图逐张保存，不打包 ZIP。\n3. 图片保存到系统相册 Pictures/BiliFetch，可在手机相册直接查看。\n4. 下载队列显示图片数量和进度，任务完成后可打开第一张图片。\n5. 普通抖音视频保持原逻辑，保存到 Movies/BiliFetch。\n6. 支持 v.douyin.com 短链、iesdouyin.com/share/slides/ 分享页和纯作品 ID。\n7. 保留 1.3.4 的视频相册保存和旧下载迁移。\n8. 1.3.5 与 1.3.0 到 1.3.4 同签名，可以直接覆盖安装；1.2.1 及更早版本仍需先卸载旧版。",
+  "version": "1.3.6",
+  "versionCode": 11,
+  "published_at": "2026-12-12T19:43:41+08:00",
+  "announcement": "BiliFetch Android 1.3.6：抖音图文作品可以把图片和原声合成 MP4，保存到相册就能播放会动的视频。",
+  "notes": "1. 抖音图文/幻灯片作品结果页新增“合成视频（带原声）”，与“保存图片”并列。\n2. 逐张读取原图，生成 1080×1920 竖屏画面，每张图片约 4 秒。\n3. 每张图片带缓慢推拉和轻微平移，合成后的视频不再是静止幻灯片。\n4. 自动读取作品原声并循环铺满视频；原声地址不可用时仍会生成无声视频。\n5. 输出 H.264 + AAC 的 MP4，保存到系统相册 Movies/BiliFetch，可直接播放和分享。\n6. 图文作品的“保存图片”保持不变，仍逐张保存原图到 Pictures/BiliFetch，不打包 ZIP。\n7. 下载队列显示“图文视频 · N 张图片”和准备、合成、保存进度。\n8. 普通抖音视频、B 站、YouTube、Telegram 下载逻辑不变；1.3.6 与 1.3.0 到 1.3.5 同签名，可以直接覆盖安装。",
   "apk": {
-    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.5/BiliFetch-Android-1.3.5.apk",
+    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk",
     "urls": [
-      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.5/BiliFetch-Android-1.3.5.apk",
-      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.5/BiliFetch-Android-1.3.5.apk",
-      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.5/BiliFetch-Android-1.3.5.apk",
-      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.5/BiliFetch-Android-1.3.5.apk"
+      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk",
+      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk",
+      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk",
+      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk"
     ],
-    "size": 5972386,
-    "sha256": "56913522ae87a9849a11033910460f3ab20db97848256c56f8562d1dd85e6134"
+    "size": 8112672,
+    "sha256": "c736aab92689789273498b52cd42dda536ff638e12f286afe9b8df954d61c405"
   },
   "source": {
-    "name": "BiliFetch-Android-1.3.5-source.zip",
-    "size": 585780,
-    "sha256": "646520e7619eb8da336b50083e9964c474070fa8cbcc2207a5a0ec8ed8c2a13d"
+    "name": "BiliFetch-Android-1.3.6-source.zip",
+    "size": 429790,
+    "sha256": "8b1758e367d65dd77dd86b3a4bfe5faee53d42724dae2e7676c6455a0f2f84e8"
   }
 }
