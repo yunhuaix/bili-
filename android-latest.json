@@ -1,23 +1,23 @@
 {
-  "version": "1.3.6",
-  "versionCode": 11,
-  "published_at": "2026-12-12T19:43:41+08:00",
-  "announcement": "BiliFetch Android 1.3.6：抖音图文作品可以把图片和原声合成 MP4，保存到相册就能播放会动的视频。",
-  "notes": "1. 抖音图文/幻灯片作品结果页新增“合成视频（带原声）”，与“保存图片”并列。\n2. 逐张读取原图，生成 1080×1920 竖屏画面，每张图片约 4 秒。\n3. 每张图片带缓慢推拉和轻微平移，合成后的视频不再是静止幻灯片。\n4. 自动读取作品原声并循环铺满视频；原声地址不可用时仍会生成无声视频。\n5. 输出 H.264 + AAC 的 MP4，保存到系统相册 Movies/BiliFetch，可直接播放和分享。\n6. 图文作品的“保存图片”保持不变，仍逐张保存原图到 Pictures/BiliFetch，不打包 ZIP。\n7. 下载队列显示“图文视频 · N 张图片”和准备、合成、保存进度。\n8. 普通抖音视频、B 站、YouTube、Telegram 下载逻辑不变；1.3.6 与 1.3.0 到 1.3.5 同签名，可以直接覆盖安装。",
+  "version": "1.3.7",
+  "versionCode": 12,
+  "published_at": "2026-12-12T20:34:54+08:00",
+  "announcement": "BiliFetch Android 1.3.7：抖音图文作品里的动态图片会被识别成真实视频，保存图片时一并保存对应的 MP4。",
+  "notes": "1. 修复抖音图文/幻灯片作品中“第二张图片其实是动态视频”却只保存静态图的问题。\n2. 解析时同时读取页面图集数据和 note 页 DOM，把动态图片对应的真实 MP4 地址和图片位置对齐。\n3. 图文作品如果包含动态图片，结果页按钮显示“保存图片和动态”，不再只显示“保存图片”。\n4. 保存时逐张保存原图，并把动态图片另存为 02_动态.mp4 一类的 MP4，统一放到系统相册 Movies/BiliFetch。\n5. 下载队列显示“图文 · N 图 · M 动态”，打开任务时优先播放动态视频。\n6. 纯静态图文仍保留 1.3.6 的“合成视频（带原声）”，不打包 ZIP。\n7. 普通抖音视频、B 站、YouTube、Telegram 下载逻辑不变；1.3.7 与 1.3.0 到 1.3.6 同签名，可以直接覆盖安装。",
   "apk": {
-    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk",
+    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.7/BiliFetch-Android-1.3.7.apk",
     "urls": [
-      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk",
-      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk",
-      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk",
-      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.6/BiliFetch-Android-1.3.6.apk"
+      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.7/BiliFetch-Android-1.3.7.apk",
+      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.7/BiliFetch-Android-1.3.7.apk",
+      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.7/BiliFetch-Android-1.3.7.apk",
+      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.7/BiliFetch-Android-1.3.7.apk"
     ],
-    "size": 8112672,
-    "sha256": "c736aab92689789273498b52cd42dda536ff638e12f286afe9b8df954d61c405"
+    "size": 8119424,
+    "sha256": "f1662403470254cf57140aae7142829ef056096ca85615251f5f8e7e2b00ec91"
   },
   "source": {
-    "name": "BiliFetch-Android-1.3.6-source.zip",
-    "size": 429790,
-    "sha256": "8b1758e367d65dd77dd86b3a4bfe5faee53d42724dae2e7676c6455a0f2f84e8"
+    "name": "BiliFetch-Android-1.3.7-source.zip",
+    "size": 604989,
+    "sha256": "1a6392b25b3ae5aa4ae516f4cc623c568c0bd0eb294c6a37cb5760d5cdcd8a5d"
   }
 }
