@@ -12,12 +12,12 @@
       "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.1/BiliFetch-Android-1.3.1.apk",
       "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.1/BiliFetch-Android-1.3.1.apk"
     ],
-    "size": 5961962,
-    "sha256": "1aefcaf2f58d6a37c479b8606c5efeedeed50703979802d76caa9bf32122d2dd"
+    "size": 5961582,
+    "sha256": "0ea6768462e8819be63a39f4206b3f80a0b45fbd3124df423c011286b04fe5b4"
   },
   "source": {
     "name": "BiliFetch-Android-1.3.1-source.zip",
-    "size": 536389,
-    "sha256": "ef8705a7bdec761cab09ac11218f04421e0c3db54d1fbfcdaa8724f922beb4ea"
+    "size": 536452,
+    "sha256": "ae189b0998014429abde62610181220bffba16b804d3bbd2d312dd937fbe0427"
   }
 }
