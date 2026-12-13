@@ -1,23 +1,23 @@
 {
-  "version": "1.3.10",
-  "versionCode": 15,
-  "published_at": "2026-12-13T00:20:00+08:00",
-  "announcement": "BiliFetch Android 1.3.10：首页移除平台选择，粘贴链接自动识别；图文作品的动态视频现在能单独保存成 MP4，和静态图片一起进相册。",
-  "notes": "1. 首页删除 B 站、抖音、YouTube、Telegram 平台选择标签，粘贴链接后自动识别平台。\n2. 压缩首页顶部介绍区，标题和说明各保留一行，减少首屏占用。\n3. 修复图文作品中第二张动态图片只有视频、没有独立封面时，只保存一张静态图的问题。\n4. 解析时会保留只有视频的轮播位置，并从页面视频元素和已加载资源中兜底查找 douyinvod 视频。\n5. 保存时先逐张保存静态原图，再独立保存动态视频，不再依赖图片下载槽位。\n6. 结果页和队列显示“图文 · N 图 · M 动态”，按钮显示“保存图片和动态”。\n7. 静态原图保存到 Pictures/BiliFetch，动态视频保存到 Movies/BiliFetch，不打包 ZIP。\n8. 普通抖音视频、B 站、YouTube、Telegram 下载逻辑不变。\n9. 1.3.10 与 1.3.0 到 1.3.9 同签名，可以直接覆盖安装。",
+  "version": "1.4.0",
+  "versionCode": 16,
+  "published_at": "2026-12-13T02:05:00+08:00",
+  "announcement": "BiliFetch Android 1.4.0：设置页新增外观卡片，支持跟随系统/浅色/深色和 6 套强调色。",
+  "notes": "1. 设置页新增“外观”卡片，集中管理深浅模式和强调色。\n2. 深浅模式支持跟随系统、浅色、深色，切换后立即生效，重启后保留。\n3. 强调色提供海盐蓝、原野绿、暮光紫、珊瑚橙、玫瑰粉、石墨蓝 6 套预设，默认海盐蓝。\n4. 强调色同步应用到按钮、输入框描边、首页渐变、图标、步骤数字、状态文字和账号胶囊。\n5. 深色模式补齐全套背景、卡片、分隔线、说明文字、任务封面渐变和提示色。\n6. 状态栏与导航栏图标随明暗切换。\n7. 默认“跟随系统 + 海盐蓝”，不改变老用户当前观感。\n8. 链接识别、解析、下载、图文动态视频保存和更新检查逻辑不变。\n9. 1.4.0 与 1.3.0 到 1.3.10 同签名，可以直接覆盖安装。",
   "apk": {
-    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.10/BiliFetch-Android-1.3.10.apk",
+    "url": "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.4.0/BiliFetch-Android-1.4.0.apk",
     "urls": [
-      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.10/BiliFetch-Android-1.3.10.apk",
-      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.10/BiliFetch-Android-1.3.10.apk",
-      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.10/BiliFetch-Android-1.3.10.apk",
-      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.3.10/BiliFetch-Android-1.3.10.apk"
+      "https://ghfast.top/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.4.0/BiliFetch-Android-1.4.0.apk",
+      "https://ghproxy.net/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.4.0/BiliFetch-Android-1.4.0.apk",
+      "https://gh-proxy.com/https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.4.0/BiliFetch-Android-1.4.0.apk",
+      "https://github.com/yunhuaix/bili-/releases/download/BiliFetch-Android-v1.4.0/BiliFetch-Android-1.4.0.apk"
     ],
-    "size": 8119292,
-    "sha256": "9266dc72b166c8527e62d73da48d4b7927787c262a0959c0d7b789fa25611c76"
+    "size": 8130088,
+    "sha256": "0b5ec2159344aed1dc29f57c66e15708f8c93e91ece6a36643859f0f4eb447cd"
   },
   "source": {
-    "name": "BiliFetch-Android-1.3.10-source.zip",
-    "size": 620448,
-    "sha256": "9cc6e228ffefe673274f024deba7211943e72e1d6f7eea63fd7a85b9d5b2a4c2"
+    "name": "BiliFetch-Android-1.4.0-source.zip",
+    "size": 469244,
+    "sha256": "89cc791726c2d1c63429f164cc27ec2a296317438e39b8b1647452cc7ca107b2"
   }
 }
