@@ -1,8 +1,29 @@
 {
-  "current": "1.27.4",
-  "range": "v1.6.0 → v1.27.4",
+  "current": "1.27.5",
+  "range": "v1.6.0 → v1.27.5",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.27.5",
+      "date": "2026-12-15",
+      "title": "包体瘦身与更新日志按需加载",
+      "tags": [
+        "安装包",
+        "启动速度",
+        "更新日志"
+      ],
+      "summary": "安装包只保留界面实际使用的 Chromium 语言包，体积明显下降；更新日志数据和历史翻译改为首次进入更新日志页时再加载，启动时不再读取约 2MB 脚本。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "Windows 包体只保留简中、繁中、英语、日语、韩语、俄语和法语对应的 Chromium 语言包，其余语言文件在打包阶段删除。",
+            "更新日志数据与历史翻译不再随主界面启动同步加载，首次进入更新日志页时才读取；加载完成后同一会话内复用。",
+            "更新日志页在资源读取期间显示加载状态，读取失败会提示检查安装文件，不再出现空白列表。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.27.4",
       "date": "2026-12-15",
@@ -3370,5 +3391,5 @@
       ]
     }
   ],
-  "signature": "HSjkPLYgimnmAgQV8kiQechYI4YeMjjMpjvWl4xXxSeUhpBsTPkxsvvj2Ur2LB1SpAcE1aixawvlXXjahitVAw=="
+  "signature": "Rl6me0I9rTRluBT/0SJW9qQm626ZPapGfpxO8+3k1EdL/77FyOPa4j1qbAyEV5Ah9xs3JDQIQRQ9l8p95iIHBQ=="
 }
