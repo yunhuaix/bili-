@@ -1,8 +1,32 @@
 {
-  "current": "1.27.2",
-  "range": "v1.6.0 → v1.27.2",
+  "current": "1.27.3",
+  "range": "v1.6.0 → v1.27.3",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.27.3",
+      "date": "2026-12-15",
+      "title": "窗口记忆与下载空间预检",
+      "tags": [
+        "窗口",
+        "下载",
+        "磁盘空间",
+        "修复"
+      ],
+      "summary": "主窗口会记住上次的位置、大小和最大化状态；下载开始前先检查目标磁盘剩余空间，空间不足时不会启动任务，并提示更换目录或清理磁盘。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "主窗口关闭时保存位置、大小和最大化状态，下次启动自动恢复；显示器接法变化或窗口落在屏幕外时自动回到主屏居中。",
+            "支持多屏和负坐标，窗口尺寸限制在主屏工作区内，避免恢复后超出可用区域。",
+            "下载任务记录清晰度对应的预计大小，启动前检查目标磁盘可用空间，并额外预留 1GB 给合并和临时文件。",
+            "空间不足时不启动下载进程，任务直接显示需要的空间和当前可用空间，提示更换下载目录或清理磁盘。",
+            "续传任务如果临时目录还在，只检查剩余大小；临时文件已被清理的重试仍按完整大小检查。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.27.2",
       "date": "2026-12-15",
@@ -3323,5 +3347,5 @@
       ]
     }
   ],
-  "signature": "rCBEwjvPGryyMPLDkxDFyv/DUrE5sEKyYng+7kz83NSl+vwBaOrH3bpZAXt7a/vwDkFzChfUi8N95+EJGgeaDQ=="
+  "signature": "kCoIzsNosikek1FGW1YLfvHouXNqYh2ZOGxv+1qeqTcdIxkzxKbg7O/YwKUIF0Z2QJbZIsgGSWTlb9AA3VPKAQ=="
 }
