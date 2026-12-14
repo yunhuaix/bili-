@@ -1,8 +1,32 @@
 {
-  "current": "1.27.0",
-  "range": "v1.6.0 → v1.27.0",
-  "updated": "2026-12-12",
+  "current": "1.27.1",
+  "range": "v1.6.0 → v1.27.1",
+  "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.27.1",
+      "date": "2026-12-15",
+      "title": "关闭下载保护与便携配置",
+      "tags": [
+        "修复",
+        "窗口",
+        "主题",
+        "便携版"
+      ],
+      "summary": "修复关闭主窗口时未完成任务被静默取消、最小窗口侧栏被裁切、照片修复/视频超清工具窗不跟随主题和语言、便携版配置仍写 LocalAppData 四项问题。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "关闭主窗口时若有未完成任务，会弹出确认框，可选择“后台继续下载”“退出并取消任务”或“取消”；托盘菜单退出也会二次确认。",
+            "最小窗口尺寸改为按屏幕可用工作区收紧，侧栏导航区独立滚动，底部账号卡和版本号保持可见，不再被裁切。",
+            "照片修复和视频超清工具窗跟随主界面的深色/浅色主题、主题色与语言；在主界面修改设置后，已打开的工具窗实时更新。",
+            "便携版检测到 exe 同级 portable.flag 时，把配置和登录态写入软件目录 data；首次启动会从 %LOCALAPPDATA%\\BiliFetch 迁移旧配置和登录态。",
+            "安装版继续使用 %LOCALAPPDATA%\\BiliFetch，更新、卸载和登录态加密逻辑不变。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.27.0",
       "date": "2026-12-12",
@@ -3275,5 +3299,5 @@
       ]
     }
   ],
-  "signature": "+aGrjVDZBK7DGpi3tjjSruxcHazO+pqU9/uzn+bj5H7gToBKm5/kD44Fb2jTV8Yytx1XZt4ZYrrxYWs9+F4dDw=="
+  "signature": "H2r//RrFPr3Yd6P9MT+0h/84r8DGIEJ8f4jNc1Pdvd69GK4MQpLy7pYcpBIVumyXNlXfFHnEycbTRUKWv4ckCA=="
 }
