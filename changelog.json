@@ -1,8 +1,29 @@
 {
-  "current": "1.31.0",
-  "range": "v1.6.0 → v1.31.0",
+  "current": "1.32.0",
+  "range": "v1.6.0 → v1.32.0",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.0",
+      "date": "2026-12-15",
+      "title": "手机取件与下载统计",
+      "tags": [
+        "新增",
+        "工具",
+        "下载"
+      ],
+      "summary": "同一 Wi-Fi 下用手机扫码，就能把电脑上已完成的视频直接下载到手机；新增下载统计，今日、本周和累计的完成量、成功率与平均速度一目了然。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "新增“手机取件”：在工具页开启本地取件服务后，用手机扫描二维码即可浏览并下载电脑上已完成的文件；只在同一局域网内可用，关闭服务立即停止访问。",
+            "取件码每次开启都会重新生成，下载支持断点续传；文件不会上传到云端，也不会把电脑上的任意路径暴露给手机。",
+            "新增“下载统计”：按今日、本周和全部查看完成任务数、下载量、成功率与平均速度，并保留最近 20 条完成、失败和取消记录；清理下载队列不会清掉统计。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.31.0",
       "date": "2026-12-15",
@@ -3575,5 +3596,5 @@
       ]
     }
   ],
-  "signature": "6Ny5Y3kMsBI1ERQSZBcqj5xoDzGKdKJYIOWEIYL5/dU0Ysgvddke5UkbEsC8sp0oCoweP2nWnAbrO+jtxLoaBg=="
+  "signature": "IUzeommwTwYccqQtqmVXFl6V8rZAuFN3b+aNuiC5emrCwg1Y/GQCojD+WijlZVpIZLFmfWh8ztWorbT6ac/VCg=="
 }
