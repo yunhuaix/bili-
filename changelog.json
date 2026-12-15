@@ -1,8 +1,28 @@
 {
-  "current": "1.33.3",
-  "range": "v1.6.0 → v1.33.3",
+  "current": "1.33.4",
+  "range": "v1.6.0 → v1.33.4",
   "updated": "2026-12-16",
   "entries": [
+    {
+      "version": "1.33.4",
+      "date": "2026-12-16",
+      "title": "解析后按需开启取件服务",
+      "tags": [
+        "改进",
+        "手机取件"
+      ],
+      "summary": "手机取件服务不再随应用启动，改为解析视频成功后按需开启；不解析、不用手机取件的用户启动时完全不启动局域网监听，打开“手机取件”页仍会自动开启。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "取消应用启动时自动开启取件服务，减少不必要时的后台监听和启动诊断。",
+            "解析视频成功后自动开启取件服务，不阻塞解析结果返回。",
+            "打开“手机取件”页仍会自动开启，手动使用不受影响。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.33.3",
       "date": "2026-12-16",
@@ -3866,5 +3886,5 @@
       ]
     }
   ],
-  "signature": "CrIMQy4+2pf34b9hFB1241iY9dJH9htN3pFGUo2ojeJeH3Eqjr+PMLvsZ8kbEUvBDVO6Qx2s573EDUb41mamCA=="
+  "signature": "ULbHpd/miZOATneBtYFAu9126oOQcP3fmKeHD66aIIPfymEiHkF/nGrW98SD+pbL+sNQZWrF1bucw32SFsAoBA=="
 }
