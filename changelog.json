@@ -1,8 +1,29 @@
 {
-  "current": "1.32.6",
-  "range": "v1.6.0 → v1.32.6",
+  "current": "1.32.7",
+  "range": "v1.6.0 → v1.32.7",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.7",
+      "date": "2026-12-15",
+      "title": "弹幕可直接导出 ASS",
+      "tags": [
+        "新增",
+        "弹幕",
+        "字幕"
+      ],
+      "summary": "B 站弹幕新增外挂 ASS 导出：下载完成后生成与视频同名的 .danmaku.ass，可直接用 PotPlayer、VLC、mpv 等播放器加载；保留 XML 和 ASS + XML 两种可选格式。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "解析结果新增“弹幕”格式选择：ASS 弹幕、XML、ASS + XML，默认生成外挂 ASS。",
+            "ASS 弹幕按 B 站时间轴还原滚动、顶部、底部和逆向弹幕，并保留字号和颜色。",
+            "弹幕文件与视频同名落盘，播放器加载字幕后即可显示，不需要重新编码视频。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.32.6",
       "date": "2026-12-15",
@@ -3719,5 +3740,5 @@
       ]
     }
   ],
-  "signature": "xSSMBazr/RVSu7xHhFgb9WL9QJZlaAx7eq+Nk8gMjC3aXoHud98mTAXogEl4ID0+1gxeEMxazRi/WMyJ2nvDCg=="
+  "signature": "88P1jeYZoifWERB7DKR+uvhm6LgNRxnEd7OVV/DM3IDZg8Xbvg995ZA6GM6WL/vvWVBMOtV4WhdMg120ATocDA=="
 }
