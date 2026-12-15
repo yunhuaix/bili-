@@ -1,8 +1,30 @@
 {
-  "current": "1.29.1",
-  "range": "v1.6.0 → v1.29.1",
+  "current": "1.30.0",
+  "range": "v1.6.0 → v1.30.0",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.30.0",
+      "date": "2026-12-15",
+      "title": "下载进度与命名增强",
+      "tags": [
+        "新增",
+        "下载",
+        "进度",
+        "体验"
+      ],
+      "summary": "任务栏和托盘可直接看到总进度与速度；文件名支持变量模板并实时预览；链接可直接拖进窗口或按 Ctrl+Shift+V 解析。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "任务栏显示总下载进度，托盘提示同步显示任务数、百分比和总速度；暂停时保留进度。",
+            "新增文件名模板，支持 {title}、{id}、{quality}、{date}、{up}、{part}，设置页可实时预览。",
+            "支持把链接文本拖进主窗口直接解析，新增 Ctrl+Shift+V 从剪贴板解析。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.29.1",
       "date": "2026-12-15",
@@ -3532,5 +3554,5 @@
       ]
     }
   ],
-  "signature": "e6CDRudCPKblXN8+mOld+UCIpfYlvIxraC+MYYtnSZkVbMqz9zupkjvpHLwIeDmcKHkzs+BbXnRyMqm/culZAg=="
+  "signature": "ywo6JXR91mG+XR70TrfZmYLLpHglaNFRai08T0e2GmyJPhwTYTrJti6OFf91lXl6zn+SKWP2mojQsGRwVkuDDA=="
 }
