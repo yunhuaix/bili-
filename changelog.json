@@ -1,8 +1,29 @@
 {
-  "current": "1.30.0",
-  "range": "v1.6.0 → v1.30.0",
+  "current": "1.31.0",
+  "range": "v1.6.0 → v1.31.0",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.31.0",
+      "date": "2026-12-15",
+      "title": "归档、预览与查重",
+      "tags": [
+        "新增",
+        "下载",
+        "体验"
+      ],
+      "summary": "下载后可自动按 UP 主、合集或日期归档；解析结果可直接预览；新增重复文件检测，避免重复占用空间。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "设置新增“自动归档”，可按 UP 主、合集或日期建立子文件夹；默认关闭，不影响已有任务。",
+            "解析结果新增预览按钮，B 站和 YouTube 使用官方嵌入播放器，抖音直链用内置播放器；合集支持逐集预览。",
+            "加入下载前会按标题与时长或大小查重，发现重复时询问是否仍要下载；已完成文件被删除后可重新下载。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.30.0",
       "date": "2026-12-15",
@@ -3554,5 +3575,5 @@
       ]
     }
   ],
-  "signature": "ywo6JXR91mG+XR70TrfZmYLLpHglaNFRai08T0e2GmyJPhwTYTrJti6OFf91lXl6zn+SKWP2mojQsGRwVkuDDA=="
+  "signature": "6Ny5Y3kMsBI1ERQSZBcqj5xoDzGKdKJYIOWEIYL5/dU0Ysgvddke5UkbEsC8sp0oCoweP2nWnAbrO+jtxLoaBg=="
 }
