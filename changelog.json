@@ -1,8 +1,29 @@
 {
-  "current": "1.32.5",
-  "range": "v1.6.0 → v1.32.5",
+  "current": "1.32.6",
+  "range": "v1.6.0 → v1.32.6",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.6",
+      "date": "2026-12-15",
+      "title": "视频预览改用独立播放器",
+      "tags": [
+        "修复",
+        "性能",
+        "预览"
+      ],
+      "summary": "B 站视频预览改用独立 webview 加载，直接复用应用里的登录态，不再受 file:// iframe 的第三方 Cookie 限制；打开预览先显示封面和加载提示，首帧出现后自动淡出，黑屏等待明显缩短。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "B 站预览从 iframe 改为独立 webview，复用应用里的 B 站登录态，减少播放器初始化等待。",
+            "预览打开时先显示视频封面和“正在加载播放器…”提示，检测到首帧后自动淡出。",
+            "webview 不可用时自动回退到 iframe；播放器加载失败会给出明确提示，仍可在浏览器打开原页面。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.32.5",
       "date": "2026-12-15",
@@ -3698,5 +3719,5 @@
       ]
     }
   ],
-  "signature": "uMEZt613hDYlxqOMZj8GUg/yTpG5AtbhiEG9YAvEV3q9expcb0f8WVQuUes2iaVxA+YM3/qRn12Dv37JHDHyBw=="
+  "signature": "xSSMBazr/RVSu7xHhFgb9WL9QJZlaAx7eq+Nk8gMjC3aXoHud98mTAXogEl4ID0+1gxeEMxazRi/WMyJ2nvDCg=="
 }
