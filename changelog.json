@@ -1,8 +1,28 @@
 {
-  "current": "1.32.7",
-  "range": "v1.6.0 → v1.32.7",
+  "current": "1.32.8",
+  "range": "v1.6.0 → v1.32.8",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.8",
+      "date": "2026-12-15",
+      "title": "修复密集弹幕叠字",
+      "tags": [
+        "修复",
+        "弹幕"
+      ],
+      "summary": "外挂 ASS 弹幕在弹幕爆发场景按可用轨道限流，超出的弹幕自动跳过，不再把多条弹幕叠在同一行；同时收窄字号和行距，并为长弹幕预留更安全的宽度，减少相邻弹幕追尾。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "弹幕密集时按画面轨道分配，轨道占满后跳过溢出弹幕，避免同一行叠字。",
+            "滚动弹幕按时间排序后再排版，字号和行距调整为更接近播放器默认观感。",
+            "长弹幕预留额外宽度，降低中英文混排时前后弹幕追尾的概率。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.32.7",
       "date": "2026-12-15",
@@ -3740,5 +3760,5 @@
       ]
     }
   ],
-  "signature": "88P1jeYZoifWERB7DKR+uvhm6LgNRxnEd7OVV/DM3IDZg8Xbvg995ZA6GM6WL/vvWVBMOtV4WhdMg120ATocDA=="
+  "signature": "8bE/A4xBmcwvPrv0LFZXeoIPJ5abCNpe/M12wftU97e6wp922vvhoG2OEApLq+4tIYbFG2HHOvvN/Bo45u9iCg=="
 }
