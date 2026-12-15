@@ -1,8 +1,29 @@
 {
-  "current": "1.32.2",
-  "range": "v1.6.0 → v1.32.2",
+  "current": "1.32.3",
+  "range": "v1.6.0 → v1.32.3",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.3",
+      "date": "2026-12-15",
+      "title": "手机取件自动避开虚拟网卡",
+      "tags": [
+        "修复",
+        "手机取件",
+        "网络"
+      ],
+      "summary": "修复手机取件把 WSL、Hyper-V 等虚拟网卡的 /32 地址当成局域网地址，导致手机访问超时的问题；新增电脑地址选择，可手动切换 Wi-Fi 或有线地址。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "自动排除 255.255.255.255 点对点地址，以及 WSL、Hyper-V、VPN 等虚拟网卡，优先选择 Wi-Fi 或有线网卡。",
+            "手机取件页新增“电脑地址”下拉框，可手动切换地址；切换后二维码和访问地址同步更新。",
+            "没有检测到可用局域网地址时会明确提示，不再生成手机无法访问的地址和二维码。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.32.2",
       "date": "2026-12-15",
@@ -3636,5 +3657,5 @@
       ]
     }
   ],
-  "signature": "rdRau/qtTr9DfyTMS5l8JMPKpGdgeaSNfsGBL1kZaRQhIi8U5hbsvjHdNRb7k3NQEo3uKczAIld6/a0xEtPKDg=="
+  "signature": "fieSQuB3lFOUz7gJZuYiqkVXnsJb7SCiRZ72UMfZ5NE52V4ncsGHt6gNt1RT2mtZnxj1bO9Y5vDtHrDOAiW8CQ=="
 }
