@@ -1,8 +1,28 @@
 {
-  "current": "1.32.4",
-  "range": "v1.6.0 → v1.32.4",
+  "current": "1.32.5",
+  "range": "v1.6.0 → v1.32.5",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.5",
+      "date": "2026-12-15",
+      "title": "修复解析状态文字旋转",
+      "tags": [
+        "修复",
+        "界面",
+        "解析"
+      ],
+      "summary": "修复解析时“正在读取视频信息”被写进旋转的加载圈、文字跟着一起转的问题；状态文字现在固定在加载圈右侧显示。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "解析状态文案改为独立节点更新，不再命中加载圈的 span。",
+            "加载圈只负责旋转，并增加溢出裁剪和 aria-hidden，异常情况下也不会把文字带进圈里。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.32.4",
       "date": "2026-12-15",
@@ -3678,5 +3698,5 @@
       ]
     }
   ],
-  "signature": "Xrwe3bCH2mbITL1ETm18hDlgvSRcodYpRih7rTtIF2CdZtvAYXBldHABFe8C2fBzt6Nl1whyupycjIewpOKFDg=="
+  "signature": "uMEZt613hDYlxqOMZj8GUg/yTpG5AtbhiEG9YAvEV3q9expcb0f8WVQuUes2iaVxA+YM3/qRn12Dv37JHDHyBw=="
 }
