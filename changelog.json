@@ -1,8 +1,28 @@
 {
-  "current": "1.32.1",
-  "range": "v1.6.0 → v1.32.1",
+  "current": "1.32.2",
+  "range": "v1.6.0 → v1.32.2",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.2",
+      "date": "2026-12-15",
+      "title": "修复设置自动保存失败",
+      "tags": [
+        "修复",
+        "设置",
+        "稳定"
+      ],
+      "summary": "修复设置页修改后提示 applyElectronProxy is not defined 的问题；设置可以正常保存，代理配置也会立即应用。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "把代理应用函数移到主进程模块作用域，设置保存、启动恢复和代理切换都能正常调用。",
+            "设置页不再反复弹出“设置自动保存失败”，修改外观、下载、网络等选项后会按原逻辑自动保存。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.32.1",
       "date": "2026-12-15",
@@ -3616,5 +3636,5 @@
       ]
     }
   ],
-  "signature": "NwB2Uk+Mahe6KxQ9A/KoOIrxaov9ynQC5xrY3DE1hdeLNgmhwgjCfohgYKHJKpgQIrBJQsJnfmxnHZ1dt6mkCQ=="
+  "signature": "rdRau/qtTr9DfyTMS5l8JMPKpGdgeaSNfsGBL1kZaRQhIi8U5hbsvjHdNRb7k3NQEo3uKczAIld6/a0xEtPKDg=="
 }
