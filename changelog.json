@@ -1,8 +1,28 @@
 {
-  "current": "1.32.0",
-  "range": "v1.6.0 → v1.32.0",
+  "current": "1.32.1",
+  "range": "v1.6.0 → v1.32.1",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.1",
+      "date": "2026-12-15",
+      "title": "精简模式覆盖手机取件与下载统计",
+      "tags": [
+        "界面",
+        "工具",
+        "体验"
+      ],
+      "summary": "精简模式新增“手机取件”和“下载统计”两个独立开关；关闭手机取件时会同时停止正在运行的局域网服务。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "设置 → 界面 → 精简模式新增“关闭「手机取件」”和“关闭「下载统计」”，两个入口可分别隐藏，互不影响。",
+            "关闭手机取件时立即停止正在运行的取件服务，避免入口隐藏后仍可被手机访问；关闭下载统计只隐藏入口，已有统计和最近记录保留。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.32.0",
       "date": "2026-12-15",
@@ -3596,5 +3616,5 @@
       ]
     }
   ],
-  "signature": "IUzeommwTwYccqQtqmVXFl6V8rZAuFN3b+aNuiC5emrCwg1Y/GQCojD+WijlZVpIZLFmfWh8ztWorbT6ac/VCg=="
+  "signature": "NwB2Uk+Mahe6KxQ9A/KoOIrxaov9ynQC5xrY3DE1hdeLNgmhwgjCfohgYKHJKpgQIrBJQsJnfmxnHZ1dt6mkCQ=="
 }
