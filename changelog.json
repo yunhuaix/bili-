@@ -1,8 +1,28 @@
 {
-  "current": "1.33.2",
-  "range": "v1.6.0 → v1.33.2",
+  "current": "1.33.3",
+  "range": "v1.6.0 → v1.33.3",
   "updated": "2026-12-16",
   "entries": [
+    {
+      "version": "1.33.3",
+      "date": "2026-12-16",
+      "title": "缓存取件二维码",
+      "tags": [
+        "改进",
+        "手机取件"
+      ],
+      "summary": "手机取件二维码按取件 URL 缓存；任务进度、页面轮询和 lan:update 刷新时不再重复生成同一张二维码，只在地址、端口或取件码变化时重算。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "二维码按 URL 缓存，同一地址重复刷新直接复用，避免每次页面刷新重画 PNG。",
+            "并发刷新只生成一次；切换地址、换端口或重新开启后自动重算。",
+            "空 URL 或生成失败不写缓存，下次仍会重试。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.33.2",
       "date": "2026-12-16",
@@ -3846,5 +3866,5 @@
       ]
     }
   ],
-  "signature": "jLBRja4ZJPkzLhO+ixhHie5gv7SBW3srpaPNsqec6plgTlAfPimveh8NRidqfasx8sRCwRYwRZD+PGfrwSFpBA=="
+  "signature": "CrIMQy4+2pf34b9hFB1241iY9dJH9htN3pFGUo2ojeJeH3Eqjr+PMLvsZ8kbEUvBDVO6Qx2s573EDUb41mamCA=="
 }
