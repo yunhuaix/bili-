@@ -1,8 +1,29 @@
 {
-  "current": "1.33.0",
-  "range": "v1.6.0 → v1.33.0",
+  "current": "1.33.1",
+  "range": "v1.6.0 → v1.33.1",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.33.1",
+      "date": "2026-12-15",
+      "title": "手机取件自动开启",
+      "tags": [
+        "改进",
+        "手机取件"
+      ],
+      "summary": "进入手机取件页自动启动服务，先返回二维码再后台检测防火墙；首次检测到拦截时自动请求一次授权，连接检查新增服务请求计数。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "进入手机取件页自动开启服务，不再每次手动点“开启服务”。",
+            "启动时先返回二维码和地址，防火墙与自检转到后台，减少等待。",
+            "首次检测到防火墙拦截时自动请求管理员权限修复，不用再自己找按钮。",
+            "连接检查新增“服务请求”计数；手机访问后数字不增加，说明请求没有到达 BiliFetch。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.33.0",
       "date": "2026-12-15",
@@ -3802,5 +3823,5 @@
       ]
     }
   ],
-  "signature": "33soB3pZ1NGD0EkB3JqqCcxr/iIGPtxkr0kOLJb9MnQe334+KPvk29RA2YprQgRqdpwo6NapbPjO/gAmBgo4DA=="
+  "signature": "x7FObsqrsktT3KW1K9qNMVMSBDeKDCu7dpIJ57mlrKaNUQmyHYMDgNafPRbZYbYTjX5gS4zP7v0HrIhMDVnxBg=="
 }
