@@ -1,8 +1,31 @@
 {
-  "current": "1.33.1",
-  "range": "v1.6.0 → v1.33.1",
-  "updated": "2026-12-15",
+  "current": "1.33.2",
+  "range": "v1.6.0 → v1.33.2",
+  "updated": "2026-12-16",
   "entries": [
+    {
+      "version": "1.33.2",
+      "date": "2026-12-16",
+      "title": "手机取件一页出码",
+      "tags": [
+        "改进",
+        "修复",
+        "手机取件"
+      ],
+      "summary": "手机取件改为监听所有网卡并随应用自动开启，打开页面直接出二维码；切换地址不再重启服务，同时修复中文路径导致防火墙规则匹配失败。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "手机取件改为监听 0.0.0.0，Wi-Fi 切换、VPN/虚拟网卡并存时也能收到手机请求。",
+            "应用启动后静默开启取件服务；打开页面直接出二维码，不再需要点“开启服务”。",
+            "切换电脑地址只更新二维码和链接，不再停服重启，手机扫码立即生效。",
+            "修复中文安装路径下 PowerShell 输出乱码导致防火墙规则匹配失败；端口规则里的 Any 按通配处理。",
+            "页面重做：二维码直接展示，连接检查折叠，检测到拦截时显示“立即放行”，状态通过 lan:update 实时推送。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.33.1",
       "date": "2026-12-15",
@@ -3823,5 +3846,5 @@
       ]
     }
   ],
-  "signature": "x7FObsqrsktT3KW1K9qNMVMSBDeKDCu7dpIJ57mlrKaNUQmyHYMDgNafPRbZYbYTjX5gS4zP7v0HrIhMDVnxBg=="
+  "signature": "jLBRja4ZJPkzLhO+ixhHie5gv7SBW3srpaPNsqec6plgTlAfPimveh8NRidqfasx8sRCwRYwRZD+PGfrwSFpBA=="
 }
