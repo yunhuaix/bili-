@@ -1,8 +1,29 @@
 {
-  "current": "1.32.3",
-  "range": "v1.6.0 → v1.32.3",
+  "current": "1.32.4",
+  "range": "v1.6.0 → v1.32.4",
   "updated": "2026-12-15",
   "entries": [
+    {
+      "version": "1.32.4",
+      "date": "2026-12-15",
+      "title": "手机取件连接自检",
+      "tags": [
+        "手机取件",
+        "网络",
+        "Windows 防火墙"
+      ],
+      "summary": "手机取件优先使用 Windows 默认路由所在网卡，虚拟网卡按系统描述排除；新增连接检查，可查看专用/公用网络和防火墙状态，并一键放行 BiliFetch。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "优先使用系统默认路由所在网卡，虚拟网卡按系统描述排除，不再只靠网段和网卡名猜测。",
+            "手机取件页新增连接检查：显示专用/公用网络和 Windows 防火墙状态，可一键放行 BiliFetch（需要管理员授权）。",
+            "防火墙可能拦截时给出手机关机、同网段和 VPN 排查提示；安装版和便携版同步更新。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.32.3",
       "date": "2026-12-15",
@@ -3657,5 +3678,5 @@
       ]
     }
   ],
-  "signature": "fieSQuB3lFOUz7gJZuYiqkVXnsJb7SCiRZ72UMfZ5NE52V4ncsGHt6gNt1RT2mtZnxj1bO9Y5vDtHrDOAiW8CQ=="
+  "signature": "Xrwe3bCH2mbITL1ETm18hDlgvSRcodYpRih7rTtIF2CdZtvAYXBldHABFe8C2fBzt6Nl1whyupycjIewpOKFDg=="
 }
