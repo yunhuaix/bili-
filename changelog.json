@@ -1,8 +1,30 @@
 {
-  "current": "1.33.5",
-  "range": "v1.6.0 → v1.33.5",
+  "current": "1.33.6",
+  "range": "v1.6.0 → v1.33.6",
   "updated": "2026-12-16",
   "entries": [
+    {
+      "version": "1.33.6",
+      "date": "2026-12-16",
+      "title": "更新下载尾段提速",
+      "tags": [
+        "修复",
+        "性能",
+        "更新"
+      ],
+      "summary": "更新包下载改为 4MB 共享分块队列，最后 16MB 细分为 512KB 小块；慢速线路自动换源，减少临近完成时掉到几十 KB/s 的卡顿。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "更新包下载改为固定并发共享分块队列，主体每块 4MB，最后 16MB 细分为 512KB 小块，避免约 10MB 的最后一段独占一条慢连接。",
+            "单段速度低于探测吞吐的 25%（上限 128KB/s）持续 8 秒自动保留已下字节并切换备用源，不再只认 8KB/s 阈值。",
+            "探测吞吐不到最快线路 30% 且低于 256KB/s 的慢源只作备用，不再分配主分块；分段归属轮转排列，慢源分段不会堆在队尾。",
+            "暂停/继续沿用新版分块记录，续传时按实际落盘字节恢复；暂停不会再把正常更新源计为故障。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.33.5",
       "date": "2026-12-16",
@@ -3910,5 +3932,5 @@
       ]
     }
   ],
-  "signature": "cu+E7L9gmNXxG7ulwuTE1mqUVi+0h2rXoAoSu8/0uTN7N/uWETUD9+BvOZwluGdwaQYRIlWJb4gxOcJHvXpdDA=="
+  "signature": "ekPb8TNYuwBlGIxMpsKwAcRRcID3X9gXWIzAmdQiB6CCtIh2rCcW7l/MnNVkh3qvS733uvZXsY+BXIEpwpvvDw=="
 }
