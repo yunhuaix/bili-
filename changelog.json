@@ -1,8 +1,32 @@
 {
-  "current": "1.33.4",
-  "range": "v1.6.0 → v1.33.4",
+  "current": "1.33.5",
+  "range": "v1.6.0 → v1.33.5",
   "updated": "2026-12-16",
   "entries": [
+    {
+      "version": "1.33.5",
+      "date": "2026-12-16",
+      "title": "弹幕烧录进视频与显卡加速",
+      "tags": [
+        "新增",
+        "弹幕",
+        "性能"
+      ],
+      "summary": "解析结果新增“烧录进视频”弹幕选项，支持微软雅黑粗体与原始字号；内置 ffmpeg 升级到 8.1 并接入 NVENC 硬件编码，长视频按帧分段并行烧录，速度大幅提升。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "解析结果的弹幕格式新增“烧录进视频”，可将滚动、顶部、底部弹幕直接压入画面，同时保留“仅外挂 ASS”“仅 XML”“外挂 ASS + XML”三种外挂方式。",
+            "弹幕样式改为微软雅黑粗体，字号按弹幕原始字号等比缩放，描边随字号自动调整。",
+            "内置 ffmpeg 升级到 8.1，新增 H.264 / HEVC / AV1 的 NVENC 硬件编码支持；检测不到显卡编码时自动回退 CPU 编码。",
+            "烧录时保留源视频的编码类型，长视频按帧号切成最多 10 段并行处理，再无损拼接并与音频合成，进度与时长保持准确。",
+            "任务列表新增“正在烧录弹幕进画面”状态；烧录失败会自动回退为普通合并并提示，仅音频模式会提示切换下载模式。",
+            "补丁包同步包含新版 ffmpeg，通过补丁更新的用户也能直接使用显卡加速。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.33.4",
       "date": "2026-12-16",
@@ -3886,5 +3910,5 @@
       ]
     }
   ],
-  "signature": "ULbHpd/miZOATneBtYFAu9126oOQcP3fmKeHD66aIIPfymEiHkF/nGrW98SD+pbL+sNQZWrF1bucw32SFsAoBA=="
+  "signature": "cu+E7L9gmNXxG7ulwuTE1mqUVi+0h2rXoAoSu8/0uTN7N/uWETUD9+BvOZwluGdwaQYRIlWJb4gxOcJHvXpdDA=="
 }
