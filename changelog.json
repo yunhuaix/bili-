@@ -1,8 +1,30 @@
 {
-  "current": "1.33.6",
-  "range": "v1.6.0 → v1.33.6",
+  "current": "1.33.7",
+  "range": "v1.6.0 → 1.33.7",
   "updated": "2026-12-16",
   "entries": [
+    {
+      "version": "1.33.7",
+      "date": "2026-12-16",
+      "title": "更新补丁按需打包",
+      "tags": [
+        "改进",
+        "更新",
+        "性能"
+      ],
+      "summary": "更新补丁改为按上一版本文件差异生成，普通小版本只携带变化文件；1.33.6 升级到 1.33.7 的补丁包约 5MB，更早版本自动使用完整包。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "补丁包按上一版本文件差异生成，只打包 app.asar 和发生变化的资源文件，不再重复携带未变化的 ffmpeg 与本地增强后端。",
+            "更新清单使用 from 白名单标明适用版本，最近两个版本优先使用小补丁，更早版本自动下载完整包。",
+            "每次打包保存当前版本的文件基线，后续发版自动计算差异；检测到文件删除等无法安全覆盖的情况时回退为完整补丁。",
+            "1.33.6 升级到 1.33.7 只需下载约 5MB 补丁包，安装版、便携版与完整包保持原有发布方式。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.33.6",
       "date": "2026-12-16",
@@ -3932,5 +3954,5 @@
       ]
     }
   ],
-  "signature": "ekPb8TNYuwBlGIxMpsKwAcRRcID3X9gXWIzAmdQiB6CCtIh2rCcW7l/MnNVkh3qvS733uvZXsY+BXIEpwpvvDw=="
+  "signature": "xonN9Z3jOU+s5oC2fPDujb/F7/r4+Y9OJnaXWwGP1CHt+NYTs6SpmCSeglroNWtaDB0vD+W/zXs5sVrGk8kSBw=="
 }
