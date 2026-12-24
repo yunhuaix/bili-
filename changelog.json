@@ -1,8 +1,28 @@
 {
-  "current": "1.34.0",
-  "range": "v1.6.0 → 1.34.0",
+  "current": "1.34.1",
+  "range": "v1.6.0 → 1.34.1",
   "updated": "2026-12-24",
   "entries": [
+    {
+      "version": "1.34.1",
+      "date": "2026-12-24",
+      "title": "封面缩略图显示修复",
+      "tags": [
+        "修复",
+        "界面"
+      ],
+      "summary": "修复解析结果封面偶尔只显示首字、没有画面的问题，并让缩略图在封面地址不可用时自动切换备用地址重试。",
+      "sections": [
+        {
+          "label": "本次更新",
+          "items": [
+            "修复抖音解析结果偶尔只显示标题首字、封面图片不显示的问题，解析完成后会稳定读取视频封面。",
+            "解析结果、任务队列、批量解析和视频预览的缩略图加载失败时，会自动尝试备用封面地址并重试一次，减少破图和空白。",
+            "修复下载队列缩略图被首字占位块挤出显示区域的问题，封面加载成功后可以完整显示。"
+          ]
+        }
+      ]
+    },
     {
       "version": "1.34.0",
       "date": "2026-12-24",
@@ -4020,5 +4040,5 @@
       ]
     }
   ],
-  "signature": "pOf7znyAp41Ixzz2xGG2ym/I+fKilX5g1IJVTatxpqioPmrdwjOWEQKGuD+qTtFdDJrJ0/e9X47IzupOZHoSCw=="
+  "signature": "iEhNmzT+vba/+NBrTgbTRbPPkLzPy3d6LscB3nkSR9ixJUEvo9g7q4oQRZtxSAriERGEjjhZsSMlGNiMTRkfAQ=="
 }
