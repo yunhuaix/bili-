@@ -229,4 +229,4 @@ BiliFetch 仅用于下载你有权保存的视频，例如自己的内容、已�
 
 ---
 
-<p align="center"><sub>BiliFetch · v1.33.9</sub></p>
+<p align="center"><sub>BiliFetch · v1.34.0</sub></p>
